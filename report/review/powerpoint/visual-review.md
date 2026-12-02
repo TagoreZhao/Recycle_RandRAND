@@ -8,7 +8,7 @@ than linked to local files. The application slide has two animations; the
 diffusion case-study slide has latitude banding. Every slide includes notes.
 
 Visually inspected the reconstructed main and backup slide montages, all
-16 slide layouts, six animation samples each for slides 2 and 5, and full-size
+16 slide layouts, six animation samples each for slides 2 and 4, and full-size
 views of both animated slides. Headlines, captions, equations, citations,
 tables and plot legends retain the reviewed PDF layout. The mesh inset remains
 visible. The animated image bounds preserve the poster layout and leave the

@@ -1,10 +1,10 @@
 {
   "filename": "01-uiuc-theme-overleaf.zip",
-  "sha256": "bf665090ac9956f29daaf96e092cf2fb12780461a9a95c0117b6a9b32b58b581",
-  "bytes": 10236919,
+  "sha256": "6e303d56499de99eea5224ede4aad3ade11d0b8e9ee63d50c45970c20ad56197",
+  "bytes": 10236947,
   "files": {
     "01-uiuc-theme-animated.tex": "1aab57b5e5e287daedf97227c825e7a45b5b66e77a80d4584f0e5f9eaa4e1380",
-    "01-uiuc-theme.tex": "ebcb2486e765d1bd3e3e2483ba14f7a9e4c05b21ffe952796d478adcfd8e7cca",
+    "01-uiuc-theme.tex": "d3dd80ba2deee49711ec63e4adbb658d01221f6a3b63aa63b8df9eb4dde5d551",
     "README-OVERLEAF.txt": "ada21373b5e89a965b53205812fe77f62457fb80790567a5d2ea7ada9a05ac4f",
     "assets/beamer_animation/config.tex": "42556c9b81778e2d92e4e3f780699b0c587ea72d9d7f3124509fc64a46f2e8c5",
     "assets/beamer_animation/gp_animation/frame_000.png": "39e3b6f299a3a91214e338c31600e869db79e14b9dcbc64768ee6e6c7fff04b8",
@@ -260,7 +260,7 @@
     "assets/sphere_mesh/plot.png": "a15a4258bb90390cca89c66bd878085477b9ff9adfb5fcd84b71884a8f6f36b7",
     "assets/subspace_quality/capture.pdf": "1c422e243f27d18407c71e41c97f285900a6007bbcc3622d3b7f1c66e448cfb3",
     "assets/subspace_quality/residual.pdf": "959b4c22a92d4e1270f151511401cc8993897ceda153ebe20ff0c53440ee7fbc",
-    "presenter-notes.md": "4f6dade64f0765f990ac18387da293700570698adec9306c2207c9643b0d9e4d",
+    "presenter-notes.md": "0a941c80286ef10fbaa4f0630e98c23a4bc6e8ffbee0b747c0252b47fef156ff",
     "references.bib": "5a1e2f09f44676d41b4670c7890bba58fdfba81e184b0ed41658b87d9b0269c9"
   }
 }

@@ -57,7 +57,7 @@ Preparation code, copied caches and browser review evidence are in
 The PowerPoint preserves the PDF artwork at 2560×1440 per slide. Text and
 equations are images; edit them in the LaTeX source. The GIFs are separate
 picture objects: PDE solution and GP covariance on slide 2,
-and latitude diffusivity on slide 5. The diffusivity caption is time-independent
+and latitude diffusivity on slide 4. The diffusivity caption is time-independent
 so it also describes animation playback.
 
 Upload the `.pptx` to Google Drive, open it with Google Slides, and check
@@ -161,7 +161,7 @@ while the lower tail improves substantially.
 
 In the contrast sweep, diffusivity limits scale as C^(-1/2) and C^(1/2).
 Consecutive matrix differences therefore scale with sqrt(C)-1/sqrt(C), which
-explains the left caption on page 4. The realized max/min need not equal C.
+explains the left caption on page 5. The realized max/min need not equal C.
 
 On quasi-uniform meshes with fixed geometry and bounded positive diffusivity,
 mass conditioning is bounded and stiffness scales as h^(-2) relative to mass.

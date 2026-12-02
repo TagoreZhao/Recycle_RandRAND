@@ -170,7 +170,7 @@ def review_presentation() -> dict:
                       "pictures_inside_slide": True})
     montage(previews[:8], REVIEW / "main-slides.png")
     montage(previews[8:], REVIEW / "backup-slides.png")
-    for number in (2, 5):
+    for number in sorted({config["slide"] for config in ANIMATIONS.values()}):
         sequence = []
         for fraction in (0, .1, .2, .35, .5, .75):
             preview = slide_image(presentation, presentation.slides[number - 1], fraction)

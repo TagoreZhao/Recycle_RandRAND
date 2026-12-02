@@ -9,19 +9,19 @@
     12192000,
     6858000
   ],
-  "pptx_sha256": "dbe7cbcd060ca5b4a5cbb164a6092857e1eaabeed1fa4fb6fd180b8bf72e3939",
+  "pptx_sha256": "da32f18b1e986f485f8012244ad8a842936684c01938e2ecb417720aea36b232",
   "inputs": {
     "data/source.pdf": {
       "source": "01-uiuc-theme.pdf",
-      "sha256": "95ec50bdbd078bf5aa877180af9aa8b7e1242a579b62513f306b549a090ac3b0"
+      "sha256": "a864fd32fabb5966b78de2f7f4c5db7f8df409b5b9e0a76142cd878c7f61a374"
     },
     "data/source.tex": {
       "source": "01-uiuc-theme.tex",
-      "sha256": "ebcb2486e765d1bd3e3e2483ba14f7a9e4c05b21ffe952796d478adcfd8e7cca"
+      "sha256": "d3dd80ba2deee49711ec63e4adbb658d01221f6a3b63aa63b8df9eb4dde5d551"
     },
     "data/presenter-notes.md": {
       "source": "presenter-notes.md",
-      "sha256": "4f6dade64f0765f990ac18387da293700570698adec9306c2207c9643b0d9e4d"
+      "sha256": "0a941c80286ef10fbaa4f0630e98c23a4bc6e8ffbee0b747c0252b47fef156ff"
     },
     "data/pde_solution/animation.gif": {
       "source": "assets/pde_solution/animation.gif",
@@ -428,7 +428,7 @@
       ]
     },
     "latitude_banding": {
-      "slide": 5,
+      "slide": 4,
       "label": "Latitude diffusivity",
       "position": "middle",
       "crop_px": [
@@ -642,8 +642,8 @@
     }
   },
   "code_sha256": {
-    "build.py": "17adeaff6feb98ef51788240fa4d8ba8c2ba6d947a4f844a978fbbd0791cf991",
-    "review.py": "cbdc09a9b15da93494d8b8d6f447ed5219a75374e259c2021cf81e4c7e35ce2e"
+    "build.py": "ddacb6a17a73d90c497d9e1a153f8ff62dac20b3c487f23b2ac7dbd16bb42729",
+    "review.py": "de18862c21fd9cdbaa67ac3ed0ad892d7bb7d16a6d8142ea7561df6d1eef2338"
   },
   "dependencies": {
     "python-pptx": "1.0.2",
@@ -674,17 +674,17 @@
     },
     {
       "slide": 4,
-      "artwork_sha256": "01c7794691a31ca0993854c98eed65da990a7ba51354670e4d9db9767f75f9e7",
-      "animations": [],
-      "notes_characters": 968
-    },
-    {
-      "slide": 5,
-      "artwork_sha256": "a3127c298ae53a5aea42c20cc7ce13804012b9c657539d372cf5704df6d2b06b",
+      "artwork_sha256": "89b4c81eae316be387beb9e64b56d21ff03940f6f6ef915eb7ebb094841fac13",
       "animations": [
         "latitude_banding"
       ],
-      "notes_characters": 792
+      "notes_characters": 819
+    },
+    {
+      "slide": 5,
+      "artwork_sha256": "30dc9b58752ce82d4c1409c6b393d9a48c77dade4285880476b59dc4092f140d",
+      "animations": [],
+      "notes_characters": 1010
     },
     {
       "slide": 6,

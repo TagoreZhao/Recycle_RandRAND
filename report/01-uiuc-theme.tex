@@ -111,21 +111,7 @@ Algebraic Multigrid;\\
 \takeaway{Deflation corrects a selected spectral subspace.}
 \source{Preconditioning: Saad (2003). Randomized Range Deflation: Balabanov et al. (2025).}
 \end{frame}
-% 4 — 90 seconds
-\begin{frame}{Recycling and refinement challenge standard preconditioners}
-\begin{columns}[T,onlytextwidth]
-\column{.49\textwidth}\textbf{Changing coefficient contrast}\\[1mm]
-\plot{contrast/plot.pdf}{\linewidth}{36mm}\par\vspace{2mm}
-{\small Larger contrast amplifies consecutive changes $\|A_{j+1}-A_j\|$.}
-\column{.49\textwidth}\textbf{Increasing mesh resolution}\\[1mm]
-\plot{mesh_refinement/plot.pdf}{\linewidth}{36mm}\par\vspace{2mm}
-{\small Smaller edges: $n=O(h^{-2})$ on a surface;\\$\cond(A_j)=O(1+\Delta t\,h^{-2})$.}
-\end{columns}
-\takeaway{A stale inverse can deteriorate; a recycled subspace can remain useful.}
-\source{Quasi-uniform meshes, bounded diffusivity: Kamenski et al. (2014); Huang et al. (2021).\\
-Cholesky factor frozen; Incomplete Cholesky and Algebraic Multigrid rebuilt each step.}
-\end{frame}
-% 5 — 85 seconds
+% 4 — 85 seconds
 \begin{frame}{Time-varying diffusion produces related SPD systems}
 \vspace{-1mm}
 {\small On the sphere: $\partial_tu=\nabla_{\!\Gamma}\!\cdot(\kappa\nabla_{\!\Gamma}u)+\sigma\dot W$.\\
@@ -144,6 +130,20 @@ Backward Euler--Maruyama: $A_j=M+\Delta tK(t_j)$. \citeinline{Lord et al., 2014}
 $\Delta t=1$, $\sigma=0.3$, 10 noise modes; relative residual tolerance $10^{-8}$.}
 \takeaway{Build the expensive deflation basis once and reuse it.}
 \source{Zhao (2026), supplied report: 99 solves. Closed sphere: $K\succeq0$, $M+\Delta tK\succ0$.}
+\end{frame}
+% 5 — 90 seconds
+\begin{frame}{Recycling and refinement challenge standard preconditioners}
+\begin{columns}[T,onlytextwidth]
+\column{.49\textwidth}\textbf{Changing coefficient contrast}\\[1mm]
+\plot{contrast/plot.pdf}{\linewidth}{36mm}\par\vspace{2mm}
+{\small Larger contrast amplifies consecutive changes $\|A_{j+1}-A_j\|$.}
+\column{.49\textwidth}\textbf{Increasing mesh resolution}\\[1mm]
+\plot{mesh_refinement/plot.pdf}{\linewidth}{36mm}\par\vspace{2mm}
+{\small Smaller edges: $n=O(h^{-2})$ on a surface;\\$\cond(A_j)=O(1+\Delta t\,h^{-2})$.}
+\end{columns}
+\takeaway{A stale inverse can deteriorate; a recycled subspace can remain useful.}
+\source{Quasi-uniform meshes, bounded diffusivity: Kamenski et al. (2014); Huang et al. (2021).\\
+Cholesky factor frozen; Incomplete Cholesky and Algebraic Multigrid rebuilt each step.}
 \end{frame}
 % 6 — 90 seconds
 \begin{frame}{Reusing the small-mode subspace preserves spectral information}\relax

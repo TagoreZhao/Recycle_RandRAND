@@ -129,3 +129,12 @@ motion, full-screen mode and navigation passed for the three remaining GIFs.
 The PowerPoint package preserves their decoded pixels and playback timing.
 Both PDF variants compile from the 259-file Overleaf ZIP in isolation. The
 portfolio assets remain archived, outside the current presentation packages.
+
+## Slide order revision
+
+Swapped slides 4 and 5: the diffusion case study now precedes the contrast
+and mesh-refinement comparison. Updated presenter-note order, timing and
+animation placements. `slide-order-review.json` confirms that every frame's
+content, takeaway and rendered body is identical to its previous slide;
+only the order and footer numbering change. Both PDF variants and all exports
+were rebuilt, with the latitude animation now on slide 4.

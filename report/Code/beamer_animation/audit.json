@@ -189,7 +189,7 @@
       ]
     },
     "latitude_banding": {
-      "slide": 5,
+      "slide": 4,
       "frames": 88,
       "crop_px": [
         65,
@@ -300,7 +300,7 @@
   },
   "browser": {
     "file": "01-uiuc-theme-browser.html",
-    "sha256": "dd84cd593320d8731993e2aac16c57588774fbef3bb968cb2e69b492a524a7c9",
+    "sha256": "dc16865026df1af3195e3f117b45b1e2806f11966953ad96acd89f2002e3d31a",
     "bytes": 14613233,
     "slides": 16,
     "graphics": "Native PDF paths exported to inline SVG; GIFs are separate overlays",
@@ -308,13 +308,13 @@
     "external_resources": 0
   },
   "numerical_experiments_rerun": 0,
-  "source_pdf_sha256": "95ec50bdbd078bf5aa877180af9aa8b7e1242a579b62513f306b549a090ac3b0",
+  "source_pdf_sha256": "a864fd32fabb5966b78de2f7f4c5db7f8df409b5b9e0a76142cd878c7f61a374",
   "dependencies": {
     "PyMuPDF": "1.27.2.2",
     "Pillow": "12.2.0"
   },
   "code_sha256": {
-    "build.py": "b756f1c2230a13445abf6657af9cb6214cbfa2dacc2f0f768a5b440d8e3f0dc0",
-    "review_browser.py": "17fb68b2f296cc282532bdaf85ce9da70171e63cc5a4f8576ed856fc62f907d3"
+    "build.py": "9a9387220433a9b6216f67ef810c8dccae969b307285df10ada93631ad25131b",
+    "review_browser.py": "229a1bf98d8f481056be85aa6c82ab8de5ddcb0beea0ce83b6505f5754fca597"
   }
 }

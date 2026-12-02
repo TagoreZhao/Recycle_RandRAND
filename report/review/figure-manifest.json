@@ -1,6 +1,6 @@
 {
-  "pdf_sha256": "95ec50bdbd078bf5aa877180af9aa8b7e1242a579b62513f306b549a090ac3b0",
-  "source_sha256": "ebcb2486e765d1bd3e3e2483ba14f7a9e4c05b21ffe952796d478adcfd8e7cca",
+  "pdf_sha256": "a864fd32fabb5966b78de2f7f4c5db7f8df409b5b9e0a76142cd878c7f61a374",
+  "source_sha256": "d3dd80ba2deee49711ec63e4adbb658d01221f6a3b63aa63b8df9eb4dde5d551",
   "main_slides": 8,
   "reference_and_backup_slides": 8,
   "original_benchmark_reruns": 0,
@@ -11,7 +11,7 @@
       "inputs": {
         "data/source.pdf": {
           "source": "01-uiuc-theme.pdf",
-          "sha256": "95ec50bdbd078bf5aa877180af9aa8b7e1242a579b62513f306b549a090ac3b0"
+          "sha256": "a864fd32fabb5966b78de2f7f4c5db7f8df409b5b9e0a76142cd878c7f61a374"
         },
         "data/pde_solution/animation.gif": {
           "source": "assets/pde_solution/animation.gif",
@@ -241,7 +241,7 @@
             ]
           },
           "latitude_banding": {
-            "slide": 5,
+            "slide": 4,
             "frames": 88,
             "crop_px": [
               65,
@@ -352,7 +352,7 @@
         },
         "browser": {
           "file": "01-uiuc-theme-browser.html",
-          "sha256": "dd84cd593320d8731993e2aac16c57588774fbef3bb968cb2e69b492a524a7c9",
+          "sha256": "dc16865026df1af3195e3f117b45b1e2806f11966953ad96acd89f2002e3d31a",
           "bytes": 14613233,
           "slides": 16,
           "graphics": "Native PDF paths exported to inline SVG; GIFs are separate overlays",
@@ -360,19 +360,19 @@
           "external_resources": 0
         },
         "numerical_experiments_rerun": 0,
-        "source_pdf_sha256": "95ec50bdbd078bf5aa877180af9aa8b7e1242a579b62513f306b549a090ac3b0",
+        "source_pdf_sha256": "a864fd32fabb5966b78de2f7f4c5db7f8df409b5b9e0a76142cd878c7f61a374",
         "dependencies": {
           "PyMuPDF": "1.27.2.2",
           "Pillow": "12.2.0"
         },
         "code_sha256": {
-          "build.py": "b756f1c2230a13445abf6657af9cb6214cbfa2dacc2f0f768a5b440d8e3f0dc0",
-          "review_browser.py": "17fb68b2f296cc282532bdaf85ce9da70171e63cc5a4f8576ed856fc62f907d3"
+          "build.py": "9a9387220433a9b6216f67ef810c8dccae969b307285df10ada93631ad25131b",
+          "review_browser.py": "229a1bf98d8f481056be85aa6c82ab8de5ddcb0beea0ce83b6505f5754fca597"
         }
       },
       "code_sha256": {
-        "build.py": "b756f1c2230a13445abf6657af9cb6214cbfa2dacc2f0f768a5b440d8e3f0dc0",
-        "review_browser.py": "17fb68b2f296cc282532bdaf85ce9da70171e63cc5a4f8576ed856fc62f907d3"
+        "build.py": "9a9387220433a9b6216f67ef810c8dccae969b307285df10ada93631ad25131b",
+        "review_browser.py": "229a1bf98d8f481056be85aa6c82ab8de5ddcb0beea0ce83b6505f5754fca597"
       },
       "derived_data": {},
       "generation_data": {},
@@ -524,7 +524,7 @@
         "latitude_banding/frame_085.png": "b51b19c0ef375744adde15b5a35db4e44f48bf653966efa0722dd80d8146eae5",
         "latitude_banding/frame_086.png": "20a570768dff95068dc4bc6cdf153bafd5670a9bb9e297c2ae0f6fdeb3c0a77c",
         "latitude_banding/frame_087.png": "fe5fef469029498ffc9c4c52ac061e2d8fde0695c4433733a067f61ae77c4095",
-        "manifest.json": "e3733b3dc8ccdc03d9c338b1d96e6de8c3da30e511b35d3075a8b2079763e541",
+        "manifest.json": "398570bf750a6d93cd36c5ebf1ab55aa298d368dc8134dab0dcd55b975ee7659",
         "pde_solution/frame_000.png": "e772c45272eb3581370b9e97b5607ad04378bb52f24cdd0e2573b78d34d3e57c",
         "pde_solution/frame_001.png": "6584daedd8e05d1920b02dcb47576b8ae5d74d10623d4073f890728275686698",
         "pde_solution/frame_002.png": "e13e7460db6d38814f72788bed1b30f4a1094fd91fb59790eb792cae55af1b3c",
@@ -704,8 +704,8 @@
         "slides/slide-01.svg": "e269e80677385e9874fe038388aa1245fc9f5aefc7b4c19c2fe4647b5f2d71ea",
         "slides/slide-02.svg": "b512daa79d9e668d4b257a347fb032fad08bf36225e5463c3d4d38287279dbd8",
         "slides/slide-03.svg": "4e26145b04317f617dd889cf79e117a1f5a26bac2689b11bd31432fca420d5c7",
-        "slides/slide-04.svg": "4cfd7b7279d4b9620e1658a14a7d3eb6a2314a19ac62067cf8add9f7b5aa5ad5",
-        "slides/slide-05.svg": "99331b9d3cf5c3a56fe4ee59851c4121bec371b0968dd9cffc457b784c34f6b4",
+        "slides/slide-04.svg": "e17d478ca330d9bb2a88ff4e9ffdbc9920ae49506cbc0018b56796d02b66ee91",
+        "slides/slide-05.svg": "9b7b54995b7e566ce117bc35fc8a3164b0157187263ca88ed5509ae3d36d5912",
         "slides/slide-06.svg": "ea2650f813455d9f4b55b503be85a58772585868c32b4654f6186eeae1b83ea0",
         "slides/slide-07.svg": "19a69ba705aa95f6b2309cc392438587923eaf1f47658c795c8093d5f6333de7",
         "slides/slide-08.svg": "30156cd6a4409b875b6bcf480941e2bea19ebfb4ca462be4609308c43d5ee3a4",
@@ -4261,15 +4261,15 @@
       "inputs": {
         "data/source.pdf": {
           "source": "01-uiuc-theme.pdf",
-          "sha256": "95ec50bdbd078bf5aa877180af9aa8b7e1242a579b62513f306b549a090ac3b0"
+          "sha256": "a864fd32fabb5966b78de2f7f4c5db7f8df409b5b9e0a76142cd878c7f61a374"
         },
         "data/source.tex": {
           "source": "01-uiuc-theme.tex",
-          "sha256": "ebcb2486e765d1bd3e3e2483ba14f7a9e4c05b21ffe952796d478adcfd8e7cca"
+          "sha256": "d3dd80ba2deee49711ec63e4adbb658d01221f6a3b63aa63b8df9eb4dde5d551"
         },
         "data/presenter-notes.md": {
           "source": "presenter-notes.md",
-          "sha256": "4f6dade64f0765f990ac18387da293700570698adec9306c2207c9643b0d9e4d"
+          "sha256": "0a941c80286ef10fbaa4f0630e98c23a4bc6e8ffbee0b747c0252b47fef156ff"
         },
         "data/pde_solution/animation.gif": {
           "source": "assets/pde_solution/animation.gif",
@@ -4319,19 +4319,19 @@
           12192000,
           6858000
         ],
-        "pptx_sha256": "dbe7cbcd060ca5b4a5cbb164a6092857e1eaabeed1fa4fb6fd180b8bf72e3939",
+        "pptx_sha256": "da32f18b1e986f485f8012244ad8a842936684c01938e2ecb417720aea36b232",
         "inputs": {
           "data/source.pdf": {
             "source": "01-uiuc-theme.pdf",
-            "sha256": "95ec50bdbd078bf5aa877180af9aa8b7e1242a579b62513f306b549a090ac3b0"
+            "sha256": "a864fd32fabb5966b78de2f7f4c5db7f8df409b5b9e0a76142cd878c7f61a374"
           },
           "data/source.tex": {
             "source": "01-uiuc-theme.tex",
-            "sha256": "ebcb2486e765d1bd3e3e2483ba14f7a9e4c05b21ffe952796d478adcfd8e7cca"
+            "sha256": "d3dd80ba2deee49711ec63e4adbb658d01221f6a3b63aa63b8df9eb4dde5d551"
           },
           "data/presenter-notes.md": {
             "source": "presenter-notes.md",
-            "sha256": "4f6dade64f0765f990ac18387da293700570698adec9306c2207c9643b0d9e4d"
+            "sha256": "0a941c80286ef10fbaa4f0630e98c23a4bc6e8ffbee0b747c0252b47fef156ff"
           },
           "data/pde_solution/animation.gif": {
             "source": "assets/pde_solution/animation.gif",
@@ -4738,7 +4738,7 @@
             ]
           },
           "latitude_banding": {
-            "slide": 5,
+            "slide": 4,
             "label": "Latitude diffusivity",
             "position": "middle",
             "crop_px": [
@@ -4952,8 +4952,8 @@
           }
         },
         "code_sha256": {
-          "build.py": "17adeaff6feb98ef51788240fa4d8ba8c2ba6d947a4f844a978fbbd0791cf991",
-          "review.py": "cbdc09a9b15da93494d8b8d6f447ed5219a75374e259c2021cf81e4c7e35ce2e"
+          "build.py": "ddacb6a17a73d90c497d9e1a153f8ff62dac20b3c487f23b2ac7dbd16bb42729",
+          "review.py": "de18862c21fd9cdbaa67ac3ed0ad892d7bb7d16a6d8142ea7561df6d1eef2338"
         },
         "dependencies": {
           "python-pptx": "1.0.2",
@@ -4984,17 +4984,17 @@
           },
           {
             "slide": 4,
-            "artwork_sha256": "01c7794691a31ca0993854c98eed65da990a7ba51354670e4d9db9767f75f9e7",
-            "animations": [],
-            "notes_characters": 968
-          },
-          {
-            "slide": 5,
-            "artwork_sha256": "a3127c298ae53a5aea42c20cc7ce13804012b9c657539d372cf5704df6d2b06b",
+            "artwork_sha256": "89b4c81eae316be387beb9e64b56d21ff03940f6f6ef915eb7ebb094841fac13",
             "animations": [
               "latitude_banding"
             ],
-            "notes_characters": 792
+            "notes_characters": 819
+          },
+          {
+            "slide": 5,
+            "artwork_sha256": "30dc9b58752ce82d4c1409c6b393d9a48c77dade4285880476b59dc4092f140d",
+            "animations": [],
+            "notes_characters": 1010
           },
           {
             "slide": 6,
@@ -5068,23 +5068,23 @@
         "google_slides_playback_verified": false
       },
       "code_sha256": {
-        "review.py": "cbdc09a9b15da93494d8b8d6f447ed5219a75374e259c2021cf81e4c7e35ce2e",
-        "build.py": "17adeaff6feb98ef51788240fa4d8ba8c2ba6d947a4f844a978fbbd0791cf991"
+        "review.py": "de18862c21fd9cdbaa67ac3ed0ad892d7bb7d16a6d8142ea7561df6d1eef2338",
+        "build.py": "ddacb6a17a73d90c497d9e1a153f8ff62dac20b3c487f23b2ac7dbd16bb42729"
       },
       "derived_data": {},
       "generation_data": {},
       "outputs": {
         "gp_animation.gif": "c50c6a133e4dd35dae6e5a85e4de05a9cf52ee8e09d08604ed2783f97341fe14",
         "latitude_banding.gif": "e13808a12d6747e1cb2ab4ec4954467f152577a22ef5cacc623e074a309f477c",
-        "manifest.json": "44ee5703af1170d8e72c9780ff5d3417b599140c0a0d1f77646a26c12d98e38b",
+        "manifest.json": "119fb93231ad8bc84aed10219bdf92b720405fb0be37bee60d38d70c946d8a97",
         "pde_solution.gif": "9f7cd975f2e3d80a172d6e3e294aaa811646b2ba625013b73717a339594ef687",
         "portfolio_animation.gif": "34dfe89e0240ecc4d2d7d82b46d539d958e0e2f86b5f2d5f5981573f02016304",
-        "preview.html": "1abd35bb6db3fc1b93834c2c014ce2508e6cb70cc3d622d8e92c9b19c297cdb1",
+        "preview.html": "aa3e16d62b9da162d5b4310bb3876a405c0a012d7c1f67f04747e5c84424278e",
         "slide-01.png": "3b200faaa8294ca092031d05523f05bb450d0549679de9089cf5f40db52edc72",
         "slide-02.png": "5006d3d65ebe13fadb4f3b4fe1f6ad9b4430cbb7766e6d8f2d461f7cdef66d6f",
         "slide-03.png": "7121eb27d2e9de6f7f3e8ee20384514b315a0a339e1ce0fe118ed303ce39ed7b",
-        "slide-04.png": "01c7794691a31ca0993854c98eed65da990a7ba51354670e4d9db9767f75f9e7",
-        "slide-05.png": "a3127c298ae53a5aea42c20cc7ce13804012b9c657539d372cf5704df6d2b06b",
+        "slide-04.png": "89b4c81eae316be387beb9e64b56d21ff03940f6f6ef915eb7ebb094841fac13",
+        "slide-05.png": "30dc9b58752ce82d4c1409c6b393d9a48c77dade4285880476b59dc4092f140d",
         "slide-06.png": "d9f527567f6dc1600bd8366f2b9774d2d4db71773dcb1609a4929ee48c8dc279",
         "slide-07.png": "69fe27bf6d0006474de5975e626d3b6cb055dbdc2ff7f94bd0db796c2d9237eb",
         "slide-08.png": "4f58c20df208b7c76567ba8d8c2af11eab185f4260e99af748333bcb7e0f8b0a",

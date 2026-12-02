@@ -5,8 +5,8 @@
 | Title | 0:20 | 0:20 |
 | Applications | 1:15 | 1:35 |
 | Preconditioning | 1:15 | 2:50 |
-| Bottlenecks | 1:30 | 4:20 |
-| Case study | 1:25 | 5:45 |
+| Case study | 1:25 | 4:15 |
+| Bottlenecks | 1:30 | 5:45 |
 | Method | 1:30 | 7:15 |
 | Broader evidence | 1:30 | 8:45 |
 | Limitations | 1:15 | 10:00 |
@@ -76,7 +76,22 @@ strongly; the upper tail is trimmed modestly, as measured. This is not a
 runtime claim. Cached eigenpairs were copied but failed operator-compatibility
 checks, so they were not used as current eigenpairs.
 
-## 4. Bottlenecks
+## 4. Case study
+
+Describe the heat equation on a closed sphere surface. The displayed mesh is
+the cached production mesh, with 7446 nodes. The orange box marks the original
+triangles magnified in the inset. The closed-surface stiffness has a
+constant null mode, but adding the SPD mass matrix makes the time-step system
+SPD. Fixed connectivity keeps its sparsity pattern unchanged as diffusivity
+values evolve.
+
+The cache has 100 stored states and 99 solves, using dt=1. Describe the
+latitude-band motion using the still image in this PDF; the accompanying GIF
+shows the full motion. Trace the orange iteration curve and compare it with
+the rebuilt baselines. Next, examine how contrast and mesh refinement affect
+these methods.
+
+## 5. Bottlenecks
 
 First explain the axes and the four methods. Contrast is a configured
 coefficient parameter; it is not the measured max/min on every realized field.
@@ -93,21 +108,8 @@ operators or arbitrary adaptive meshes.
 Frozen Cholesky reuses a factor of the initial matrix. iChol and AMG are rebuilt
 each step. Recycled deflation reuses the expensive basis but refreshes its
 first-level iChol factor and coarse matrix. These refresh policies matter when
-interpreting iterations and setup costs.
-
-## 5. Case study
-
-Describe the heat equation on a closed sphere surface. The displayed mesh is
-the cached production mesh, with 7446 nodes. The orange box marks the original
-triangles magnified in the inset. The closed-surface stiffness has a
-constant null mode, but adding the SPD mass matrix makes the time-step system
-SPD. Fixed connectivity keeps its sparsity pattern unchanged as diffusivity
-values evolve.
-
-The cache has 100 stored states and 99 solves, using dt=1. Describe the
-latitude-band motion using the still image in this PDF; the accompanying GIF
-shows the full motion. Trace the orange iteration curve and compare it with
-the rebuilt baselines. Transition: what exactly is being reused?
+interpreting iterations and setup costs. Transition: what exactly is being
+reused?
 
 ## 6. Method
 

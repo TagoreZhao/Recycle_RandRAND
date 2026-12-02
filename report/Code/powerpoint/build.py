@@ -35,7 +35,7 @@ ANIMATIONS = {
                      "label": "PDE solution", "position": "left"},
     "gp_animation": {"slide": 2, "crop": (138, 45, 591, 490),
                      "label": "GP covariance", "position": "middle"},
-    "latitude_banding": {"slide": 5, "crop": (65, 55, 605, 535),
+    "latitude_banding": {"slide": 4, "crop": (65, 55, 605, 535),
                          "label": "Latitude diffusivity", "position": "middle"},
 }
 
@@ -298,7 +298,7 @@ def package_animations(manifest: dict) -> dict:
 
 1. Upload `01-uiuc-theme.pptx` to Google Drive.
 2. Open it with Google Slides. Use File > Save as Google Slides to convert it
-   if needed, then start Slideshow and check slides 2 and 5.
+   if needed, then start Slideshow and check slides 2 and 4.
 3. The PPTX already embeds all three GIFs. If an imported GIF is static, select
    its image and choose Replace image > Upload from computer, then select the
    matching GIF from this ZIP. This preserves the position and size.
@@ -307,7 +307,7 @@ def package_animations(manifest: dict) -> dict:
 |---|---|---|
 | 2 | Left: PDE simulation | pde_solution.gif |
 | 2 | Middle: Gaussian processes | gp_animation.gif |
-| 5 | Middle: Latitude banding | latitude_banding.gif |
+| 4 | Middle: Latitude banding | latitude_banding.gif |
 
 The slide artwork is a sharp image. Edit text/equations in the Overleaf LaTeX
 project, then rebuild the PDF and PowerPoint to propagate those edits.

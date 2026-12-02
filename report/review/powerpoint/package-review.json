@@ -1,11 +1,11 @@
 {
-  "pptx_sha256": "dbe7cbcd060ca5b4a5cbb164a6092857e1eaabeed1fa4fb6fd180b8bf72e3939",
+  "pptx_sha256": "da32f18b1e986f485f8012244ad8a842936684c01938e2ecb417720aea36b232",
   "package": {
     "xml_parts_parsed": 101,
     "embedded_gif_parts": [
       "ppt/media/image3.gif",
       "ppt/media/image4.gif",
-      "ppt/media/image8.gif"
+      "ppt/media/image7.gif"
     ],
     "external_relationships": 0
   },
@@ -30,13 +30,13 @@
     },
     {
       "slide": 4,
-      "pictures": 1,
+      "pictures": 2,
       "notes_present": true,
       "pictures_inside_slide": true
     },
     {
       "slide": 5,
-      "pictures": 2,
+      "pictures": 1,
       "notes_present": true,
       "pictures_inside_slide": true
     },

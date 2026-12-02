@@ -1,15 +1,15 @@
 {
   "data/source.pdf": {
     "source": "01-uiuc-theme.pdf",
-    "sha256": "95ec50bdbd078bf5aa877180af9aa8b7e1242a579b62513f306b549a090ac3b0"
+    "sha256": "a864fd32fabb5966b78de2f7f4c5db7f8df409b5b9e0a76142cd878c7f61a374"
   },
   "data/source.tex": {
     "source": "01-uiuc-theme.tex",
-    "sha256": "ebcb2486e765d1bd3e3e2483ba14f7a9e4c05b21ffe952796d478adcfd8e7cca"
+    "sha256": "d3dd80ba2deee49711ec63e4adbb658d01221f6a3b63aa63b8df9eb4dde5d551"
   },
   "data/presenter-notes.md": {
     "source": "presenter-notes.md",
-    "sha256": "4f6dade64f0765f990ac18387da293700570698adec9306c2207c9643b0d9e4d"
+    "sha256": "0a941c80286ef10fbaa4f0630e98c23a4bc6e8ffbee0b747c0252b47fef156ff"
   },
   "data/pde_solution/animation.gif": {
     "source": "assets/pde_solution/animation.gif",

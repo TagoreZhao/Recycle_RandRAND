@@ -2,7 +2,7 @@
 
 The earlier standard PDF contained static posters. The new animated PDF is
 compiled from the same Beamer source with the `animate` package. It embeds 234
-losslessly cropped PNG frames and PDF animation scripts on slides 2 and 5.
+losslessly cropped PNG frames and PDF animation scripts on slides 2 and 4.
 All 16 pages retain the same native text as the static PDF. Compilation is
 clean, with no LaTeX warnings or overfull/underfull boxes.
 

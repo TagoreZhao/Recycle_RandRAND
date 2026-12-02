@@ -26,7 +26,7 @@ OUT = ROOT / "assets" / "beamer_animation"
 ANIMATIONS = {
     "pde_solution": {"slide": 2, "crop": (65, 55, 605, 535), "label": "PDE solution"},
     "gp_animation": {"slide": 2, "crop": (138, 45, 591, 490), "label": "GP covariance"},
-    "latitude_banding": {"slide": 5, "crop": (65, 55, 605, 535), "label": "Latitude diffusivity"},
+    "latitude_banding": {"slide": 4, "crop": (65, 55, 605, 535), "label": "Latitude diffusivity"},
 }
 
 

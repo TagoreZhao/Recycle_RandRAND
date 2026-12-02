@@ -1,5 +1,5 @@
 {
-  "pdf_sha256": "95ec50bdbd078bf5aa877180af9aa8b7e1242a579b62513f306b549a090ac3b0",
+  "pdf_sha256": "a864fd32fabb5966b78de2f7f4c5db7f8df409b5b9e0a76142cd878c7f61a374",
   "main_slides": 8,
   "total_pages": 16,
   "pages": [
@@ -36,7 +36,7 @@
         453.5429992675781,
         255.1179962158203
       ],
-      "text_spans": 186,
+      "text_spans": 203,
       "outside_page": []
     },
     {
@@ -45,7 +45,7 @@
         453.5429992675781,
         255.1179962158203
       ],
-      "text_spans": 203,
+      "text_spans": 186,
       "outside_page": []
     },
     {

@@ -42,7 +42,7 @@ def review_native_pdf():
             count = len(re.findall(r"\d+ 0 R", refs))
             if count > 2:
                 pages_with_frame_widgets.append(number)
-        assert pages_with_frame_widgets == [2, 5], pages_with_frame_widgets
+        assert pages_with_frame_widgets == sorted({settings["slide"] for settings in ANIMATIONS.values()}), pages_with_frame_widgets
     return {"file": path.name, "sha256": digest(path), "pages": 16,
             "vector_text_matches_static_pdf": True, "javascript_objects": len(scripts),
             "animated_slides": pages_with_frame_widgets, "latex_issues": issues,
