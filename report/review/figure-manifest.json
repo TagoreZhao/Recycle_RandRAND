@@ -1,6 +1,6 @@
 {
-  "pdf_sha256": "4aa808ad5f037df99fcf782ae816083ca7d5e8b34c9a6c097b3a517dbc294c0b",
-  "source_sha256": "e8b6a29df4f81cc7e5b180b8f668c679c519201b1a1a426951594f94d295a1e6",
+  "pdf_sha256": "95ec50bdbd078bf5aa877180af9aa8b7e1242a579b62513f306b549a090ac3b0",
+  "source_sha256": "ebcb2486e765d1bd3e3e2483ba14f7a9e4c05b21ffe952796d478adcfd8e7cca",
   "main_slides": 8,
   "reference_and_backup_slides": 8,
   "original_benchmark_reruns": 0,
@@ -11,7 +11,7 @@
       "inputs": {
         "data/source.pdf": {
           "source": "01-uiuc-theme.pdf",
-          "sha256": "4aa808ad5f037df99fcf782ae816083ca7d5e8b34c9a6c097b3a517dbc294c0b"
+          "sha256": "95ec50bdbd078bf5aa877180af9aa8b7e1242a579b62513f306b549a090ac3b0"
         },
         "data/pde_solution/animation.gif": {
           "source": "assets/pde_solution/animation.gif",
@@ -36,18 +36,6 @@
         "data/gp_animation/background_poster.png": {
           "source": "assets/gp_animation/background_poster.png",
           "sha256": "1f1bcf2467014e6c48e40068f6abba7959eecf62fd8a25e29b79d44cbc5f3b90"
-        },
-        "data/portfolio_animation/animation.gif": {
-          "source": "assets/portfolio_animation/animation.gif",
-          "sha256": "15fff8d612b03e1757ea8dc54156ba5c5805442dd25752c6d143a2bbcfcf702a"
-        },
-        "data/portfolio_animation/animation.json": {
-          "source": "assets/portfolio_animation/animation.json",
-          "sha256": "fe9e6cf106aa92966e59df30f23d90640880b17fae248cea5ecaa0cf175e6742"
-        },
-        "data/portfolio_animation/background_poster.png": {
-          "source": "assets/portfolio_animation/background_poster.png",
-          "sha256": "db073d8049460818f6f9843d4f729b117acc952dbac96dac05ef18a6303c83d1"
         },
         "data/latitude_banding/animation.gif": {
           "source": "assets/latitude_banding/animation.gif",
@@ -168,9 +156,9 @@
             },
             "rectangle_pdf_pt": [
               46.20201873779297,
-              48.454566955566406,
+              47.94660186767578,
               125.9222183227539,
-              119.31697082519531
+              118.80900573730469
             ]
           },
           "gp_animation": {
@@ -247,118 +235,9 @@
             },
             "rectangle_pdf_pt": [
               190.7039031982422,
-              50.576171875,
+              50.0692138671875,
               262.8396301269531,
-              121.43797302246094
-            ]
-          },
-          "portfolio_animation": {
-            "slide": 2,
-            "frames": 88,
-            "crop_px": [
-              65,
-              65,
-              613,
-              489
-            ],
-            "fps": 10.0,
-            "poster_frame": 5,
-            "duration_ms": 8800,
-            "frame_sha256": {
-              "frame_000.png": "fb38ded0139dbf87903711b93a38faa1009b3d64ef86b16b09662e69ed6572c8",
-              "frame_001.png": "090883f9200af12727fb285e046bc0379038dc1ef37718558808380049cb9db7",
-              "frame_002.png": "7f843ffee66ec48378d8b1ee0ecd4010f020e40fa43398eb909b57349eb14f82",
-              "frame_003.png": "1665830a95e3c97205fbbd38f8ffb80a55f5b5c78fadea6cac04150c666381ff",
-              "frame_004.png": "0f7482f9c1732c6f8092b5a3a0541d6a4e8fa4c6c56d211191ef2107d1ebb3ca",
-              "frame_005.png": "426763f3ce9131434886ded219dbbbc590cd8a56c53ab0b1ab9cd07f0c4e0dca",
-              "frame_006.png": "69a849c766fbc556d7dfbf2bc46d750b288ed4ba2c0ce9db568b85b0861c4dde",
-              "frame_007.png": "67a38f858eae9c99c4a6ed8498e977a312f7f6eed55fa1dba05ca34e72022fc7",
-              "frame_008.png": "4d5191150facd6d59066bbb1e119be94c9471c39f27f16c594306e2a4848e1d3",
-              "frame_009.png": "6f692d6bf8ce10b8da5e5d9ca9c3cf933e411634cda61ba10559a7eb3b1ef0c9",
-              "frame_010.png": "c50337f69660b4c688812647cab523c2dc821a935cf9fd9e5e72daeed3d0bbab",
-              "frame_011.png": "7702be0a64a2cbcbae9ea41d135af36114909acf147a0eaf9df117d01f9f013c",
-              "frame_012.png": "b13c7e8592aa42d6e165c0fe1bbd40be0e425823c4a5291b7cf9bd637c773917",
-              "frame_013.png": "264d950916316f8fd88c0398db8191638b94c3fca899e8dfd4758e05bbaaf179",
-              "frame_014.png": "4235506d5a46c073f78daf9c52077d9d1fc47cfad4cf4ae29b8a56b0a05d74a5",
-              "frame_015.png": "df26dc4d7f07b95f4196811f8a305d9c322362072161789f5ec40aa8de5887d3",
-              "frame_016.png": "88010c18d7b2fd7f5cf640ac2b6d14faf1e66d10c7603ba9f7e28bab5c75613c",
-              "frame_017.png": "dcd3589feb1e1d2a8a24911b55097a9df2b91a9ca402a251468e7f403a4a11d0",
-              "frame_018.png": "0ce3e70568f883441e87a47ddd6b7e65512abddd73f92183c760cbaaeafafac3",
-              "frame_019.png": "14752a66ff9750ed057f4ebefc94a3754dc638a2f2be0ef7cbf6bb73f2f1401f",
-              "frame_020.png": "362116755140bc51a481e96bceffddb5c29313a1877b12ae52ff0059f72bf648",
-              "frame_021.png": "428c42f535bf558b269d48a4451d2ba9f832a7aa6241035c37c8f482d1e7d880",
-              "frame_022.png": "41029ce580aa91c385ca574a4a318cfce2ccbc0f0c8d7a513ad4401f700da6a4",
-              "frame_023.png": "f3fca873e0105e300b93afa7934739790924e263af0a8cd0b978b9e6c2401f57",
-              "frame_024.png": "8797a57d8916db998d8287ff975ec2d22ee931afbd08f1cd599b99adac834ff7",
-              "frame_025.png": "80c39fe32a38782278aa965ea39cd972c6083864480c5f10a3caf09aeb49ddc2",
-              "frame_026.png": "34d52b24fa2710a2a8b1123556081704f31ad63ad22ff0a539bed9c78ae9e56a",
-              "frame_027.png": "78b52eb1c4772df404f68baf68971f13d7e727d73482ac293476d95bd3748059",
-              "frame_028.png": "9256a146df22e4638e1c2afc45b6977266cbd91354c8f525644723a20fab4204",
-              "frame_029.png": "8015df1defd84124e3a2e9d7b8eca6944345ea692e4f7d6603ee2389e3d8b1f3",
-              "frame_030.png": "5a0f80f6acc953ecda6551792276361afd64a6d29b4e0dc172c02d5098b7c5b7",
-              "frame_031.png": "5868c32bffcac4835d195992f525b15d3da9e7c9c17611c5779b5abe4b975b48",
-              "frame_032.png": "d49cbe4022a23857e5fa1a4005fb8a91256b43f572f89653710aec4cc099f392",
-              "frame_033.png": "6253e47648d621cea71a10cc9358c618580554b1bf61e857b181460d2e585d03",
-              "frame_034.png": "6253e47648d621cea71a10cc9358c618580554b1bf61e857b181460d2e585d03",
-              "frame_035.png": "6253e47648d621cea71a10cc9358c618580554b1bf61e857b181460d2e585d03",
-              "frame_036.png": "fc585a587b694e3cb1245c69f9408d46aae6998633a52d7c8e40558a2a61eaea",
-              "frame_037.png": "fc585a587b694e3cb1245c69f9408d46aae6998633a52d7c8e40558a2a61eaea",
-              "frame_038.png": "fc585a587b694e3cb1245c69f9408d46aae6998633a52d7c8e40558a2a61eaea",
-              "frame_039.png": "fc585a587b694e3cb1245c69f9408d46aae6998633a52d7c8e40558a2a61eaea",
-              "frame_040.png": "fc585a587b694e3cb1245c69f9408d46aae6998633a52d7c8e40558a2a61eaea",
-              "frame_041.png": "fc585a587b694e3cb1245c69f9408d46aae6998633a52d7c8e40558a2a61eaea",
-              "frame_042.png": "fc585a587b694e3cb1245c69f9408d46aae6998633a52d7c8e40558a2a61eaea",
-              "frame_043.png": "8abfc28959f50f644fcc77aca4355c5ed34ceaed86eab6b017ffa5606c177230",
-              "frame_044.png": "8abfc28959f50f644fcc77aca4355c5ed34ceaed86eab6b017ffa5606c177230",
-              "frame_045.png": "8abfc28959f50f644fcc77aca4355c5ed34ceaed86eab6b017ffa5606c177230",
-              "frame_046.png": "fc585a587b694e3cb1245c69f9408d46aae6998633a52d7c8e40558a2a61eaea",
-              "frame_047.png": "fc585a587b694e3cb1245c69f9408d46aae6998633a52d7c8e40558a2a61eaea",
-              "frame_048.png": "fc585a587b694e3cb1245c69f9408d46aae6998633a52d7c8e40558a2a61eaea",
-              "frame_049.png": "fc585a587b694e3cb1245c69f9408d46aae6998633a52d7c8e40558a2a61eaea",
-              "frame_050.png": "fc585a587b694e3cb1245c69f9408d46aae6998633a52d7c8e40558a2a61eaea",
-              "frame_051.png": "fc585a587b694e3cb1245c69f9408d46aae6998633a52d7c8e40558a2a61eaea",
-              "frame_052.png": "fc585a587b694e3cb1245c69f9408d46aae6998633a52d7c8e40558a2a61eaea",
-              "frame_053.png": "6253e47648d621cea71a10cc9358c618580554b1bf61e857b181460d2e585d03",
-              "frame_054.png": "6253e47648d621cea71a10cc9358c618580554b1bf61e857b181460d2e585d03",
-              "frame_055.png": "6253e47648d621cea71a10cc9358c618580554b1bf61e857b181460d2e585d03",
-              "frame_056.png": "d49cbe4022a23857e5fa1a4005fb8a91256b43f572f89653710aec4cc099f392",
-              "frame_057.png": "5868c32bffcac4835d195992f525b15d3da9e7c9c17611c5779b5abe4b975b48",
-              "frame_058.png": "5a0f80f6acc953ecda6551792276361afd64a6d29b4e0dc172c02d5098b7c5b7",
-              "frame_059.png": "8015df1defd84124e3a2e9d7b8eca6944345ea692e4f7d6603ee2389e3d8b1f3",
-              "frame_060.png": "9256a146df22e4638e1c2afc45b6977266cbd91354c8f525644723a20fab4204",
-              "frame_061.png": "78b52eb1c4772df404f68baf68971f13d7e727d73482ac293476d95bd3748059",
-              "frame_062.png": "34d52b24fa2710a2a8b1123556081704f31ad63ad22ff0a539bed9c78ae9e56a",
-              "frame_063.png": "80c39fe32a38782278aa965ea39cd972c6083864480c5f10a3caf09aeb49ddc2",
-              "frame_064.png": "8797a57d8916db998d8287ff975ec2d22ee931afbd08f1cd599b99adac834ff7",
-              "frame_065.png": "f3fca873e0105e300b93afa7934739790924e263af0a8cd0b978b9e6c2401f57",
-              "frame_066.png": "41029ce580aa91c385ca574a4a318cfce2ccbc0f0c8d7a513ad4401f700da6a4",
-              "frame_067.png": "428c42f535bf558b269d48a4451d2ba9f832a7aa6241035c37c8f482d1e7d880",
-              "frame_068.png": "362116755140bc51a481e96bceffddb5c29313a1877b12ae52ff0059f72bf648",
-              "frame_069.png": "14752a66ff9750ed057f4ebefc94a3754dc638a2f2be0ef7cbf6bb73f2f1401f",
-              "frame_070.png": "0ce3e70568f883441e87a47ddd6b7e65512abddd73f92183c760cbaaeafafac3",
-              "frame_071.png": "dcd3589feb1e1d2a8a24911b55097a9df2b91a9ca402a251468e7f403a4a11d0",
-              "frame_072.png": "88010c18d7b2fd7f5cf640ac2b6d14faf1e66d10c7603ba9f7e28bab5c75613c",
-              "frame_073.png": "df26dc4d7f07b95f4196811f8a305d9c322362072161789f5ec40aa8de5887d3",
-              "frame_074.png": "4235506d5a46c073f78daf9c52077d9d1fc47cfad4cf4ae29b8a56b0a05d74a5",
-              "frame_075.png": "264d950916316f8fd88c0398db8191638b94c3fca899e8dfd4758e05bbaaf179",
-              "frame_076.png": "b13c7e8592aa42d6e165c0fe1bbd40be0e425823c4a5291b7cf9bd637c773917",
-              "frame_077.png": "7702be0a64a2cbcbae9ea41d135af36114909acf147a0eaf9df117d01f9f013c",
-              "frame_078.png": "c50337f69660b4c688812647cab523c2dc821a935cf9fd9e5e72daeed3d0bbab",
-              "frame_079.png": "6f692d6bf8ce10b8da5e5d9ca9c3cf933e411634cda61ba10559a7eb3b1ef0c9",
-              "frame_080.png": "4d5191150facd6d59066bbb1e119be94c9471c39f27f16c594306e2a4848e1d3",
-              "frame_081.png": "67a38f858eae9c99c4a6ed8498e977a312f7f6eed55fa1dba05ca34e72022fc7",
-              "frame_082.png": "69a849c766fbc556d7dfbf2bc46d750b288ed4ba2c0ce9db568b85b0861c4dde",
-              "frame_083.png": "426763f3ce9131434886ded219dbbbc590cd8a56c53ab0b1ab9cd07f0c4e0dca",
-              "frame_084.png": "0f7482f9c1732c6f8092b5a3a0541d6a4e8fa4c6c56d211191ef2107d1ebb3ca",
-              "frame_085.png": "1665830a95e3c97205fbbd38f8ffb80a55f5b5c78fadea6cac04150c666381ff",
-              "frame_086.png": "7f843ffee66ec48378d8b1ee0ecd4010f020e40fa43398eb909b57349eb14f82",
-              "frame_087.png": "090883f9200af12727fb285e046bc0379038dc1ef37718558808380049cb9db7"
-            },
-            "rectangle_pdf_pt": [
-              321.6888732910156,
-              50.57585144042969,
-              413.276123046875,
-              121.43896484375
+              120.93101501464844
             ]
           },
           "latitude_banding": {
@@ -473,32 +352,32 @@
         },
         "browser": {
           "file": "01-uiuc-theme-browser.html",
-          "sha256": "7a04783f14ccaa9a1e8d3b1fb7855c9c66f8a749a8416215df4cf31e3ef6fca7",
-          "bytes": 16212808,
+          "sha256": "dd84cd593320d8731993e2aac16c57588774fbef3bb968cb2e69b492a524a7c9",
+          "bytes": 14613233,
           "slides": 16,
           "graphics": "Native PDF paths exported to inline SVG; GIFs are separate overlays",
           "omitted_soft_shadows": 2,
           "external_resources": 0
         },
         "numerical_experiments_rerun": 0,
-        "source_pdf_sha256": "4aa808ad5f037df99fcf782ae816083ca7d5e8b34c9a6c097b3a517dbc294c0b",
+        "source_pdf_sha256": "95ec50bdbd078bf5aa877180af9aa8b7e1242a579b62513f306b549a090ac3b0",
         "dependencies": {
           "PyMuPDF": "1.27.2.2",
           "Pillow": "12.2.0"
         },
         "code_sha256": {
-          "build.py": "841321a48f8a5a8535bec8b270fb8ac9bf43bdb3bec96f22c2dd57a881c35466",
-          "review_browser.py": "7ceea5994158c8142e54b221a71320f956ac3eaf53688ba3a78cd9fc3e46e17b"
+          "build.py": "b756f1c2230a13445abf6657af9cb6214cbfa2dacc2f0f768a5b440d8e3f0dc0",
+          "review_browser.py": "17fb68b2f296cc282532bdaf85ce9da70171e63cc5a4f8576ed856fc62f907d3"
         }
       },
       "code_sha256": {
-        "build.py": "841321a48f8a5a8535bec8b270fb8ac9bf43bdb3bec96f22c2dd57a881c35466",
-        "review_browser.py": "7ceea5994158c8142e54b221a71320f956ac3eaf53688ba3a78cd9fc3e46e17b"
+        "build.py": "b756f1c2230a13445abf6657af9cb6214cbfa2dacc2f0f768a5b440d8e3f0dc0",
+        "review_browser.py": "17fb68b2f296cc282532bdaf85ce9da70171e63cc5a4f8576ed856fc62f907d3"
       },
       "derived_data": {},
       "generation_data": {},
       "outputs": {
-        "config.tex": "fb759fb88ce56e5fb98ac584d6430d07ca97e7001f25eac907d4a63115677c87",
+        "config.tex": "42556c9b81778e2d92e4e3f780699b0c587ea72d9d7f3124509fc64a46f2e8c5",
         "gp_animation/frame_000.png": "39e3b6f299a3a91214e338c31600e869db79e14b9dcbc64768ee6e6c7fff04b8",
         "gp_animation/frame_001.png": "51c800942b4f91974fc0010aae568d58083e2baf7d67f1a86dcb35593c5c4f80",
         "gp_animation/frame_002.png": "0509dd85a640fb48dde950ff6a952f8c1c7ecbf12bf632db03517b818ea8b45e",
@@ -645,7 +524,7 @@
         "latitude_banding/frame_085.png": "b51b19c0ef375744adde15b5a35db4e44f48bf653966efa0722dd80d8146eae5",
         "latitude_banding/frame_086.png": "20a570768dff95068dc4bc6cdf153bafd5670a9bb9e297c2ae0f6fdeb3c0a77c",
         "latitude_banding/frame_087.png": "fe5fef469029498ffc9c4c52ac061e2d8fde0695c4433733a067f61ae77c4095",
-        "manifest.json": "e4d1ede1393bbb8858f670760d8bc4997e45fe4bbf302ddeaa5a94c6c34f8ee6",
+        "manifest.json": "e3733b3dc8ccdc03d9c338b1d96e6de8c3da30e511b35d3075a8b2079763e541",
         "pde_solution/frame_000.png": "e772c45272eb3581370b9e97b5607ad04378bb52f24cdd0e2573b78d34d3e57c",
         "pde_solution/frame_001.png": "6584daedd8e05d1920b02dcb47576b8ae5d74d10623d4073f890728275686698",
         "pde_solution/frame_002.png": "e13e7460db6d38814f72788bed1b30f4a1094fd91fb59790eb792cae55af1b3c",
@@ -822,22 +701,22 @@
         "portfolio_animation/frame_085.png": "1665830a95e3c97205fbbd38f8ffb80a55f5b5c78fadea6cac04150c666381ff",
         "portfolio_animation/frame_086.png": "7f843ffee66ec48378d8b1ee0ecd4010f020e40fa43398eb909b57349eb14f82",
         "portfolio_animation/frame_087.png": "090883f9200af12727fb285e046bc0379038dc1ef37718558808380049cb9db7",
-        "slides/slide-01.svg": "410c2c64bdd5d68d3713193d87918c3cefc1e20df4453d98ba1fd3ea2bd4327c",
-        "slides/slide-02.svg": "38a048f98e57a727a9a533849ff9a1ffb926db49287d4322bc8729dc0f8ec9c1",
-        "slides/slide-03.svg": "6c1b9bfd76b24e5de8bb37c0b61c5514797bbe98b6156747ce27a17038c862c5",
-        "slides/slide-04.svg": "40d281909d320a14e9179625edf87dafe84249abc102470e59602afe3ed95230",
-        "slides/slide-05.svg": "87e2c21ee16c7bffae40e99705a118af55c856bffcd693c9eb93741ea3fbaafc",
-        "slides/slide-06.svg": "05d7a350ffac5deaf3c729c7079dbd01db911511d3fe0fd6624ce88ad5dc404c",
-        "slides/slide-07.svg": "2cab9cb8c1117c57dc636ce937d092c1a504057de956aaca1822856e70d40aff",
-        "slides/slide-08.svg": "886c63eb0fe292798a3fb888d39f2788906c196f5f79b5a771d2c2e0b74216eb",
-        "slides/slide-09.svg": "72992bba11e31628835990081bf7c80d0bd25f687cbd8fbd6414e3a0fef8cda0",
-        "slides/slide-10.svg": "352fef6a41b2593723a5da5c2f79424f5f41b3ae4ee3be4eaf931ec69bfb488f",
-        "slides/slide-11.svg": "30939212b3fa7c147f0c595dd954d1c30835fca6976ba49d613aa26a1d80fdf5",
-        "slides/slide-12.svg": "227d1503ba7e8ea469bda89789a94ddfcef41d55fbf4dd926ed9b4d4ebf26db2",
-        "slides/slide-13.svg": "f84734d51e7a75eea289c2862113ffe951ec541860360959c1627c86c88d2229",
-        "slides/slide-14.svg": "4ca1be0b53914afae3dde6a80ea9d88f2ce82f86600b3a0aabd8af23bb42587d",
-        "slides/slide-15.svg": "dab9ff2f1c21f23be7ecab88aaa5c237dafd56952d0093cb01cc674f8e765be5",
-        "slides/slide-16.svg": "ea1fc2132bb77e468b249728862f5f2f1a350fe914605522b90e6646e4e0d2b7"
+        "slides/slide-01.svg": "e269e80677385e9874fe038388aa1245fc9f5aefc7b4c19c2fe4647b5f2d71ea",
+        "slides/slide-02.svg": "b512daa79d9e668d4b257a347fb032fad08bf36225e5463c3d4d38287279dbd8",
+        "slides/slide-03.svg": "4e26145b04317f617dd889cf79e117a1f5a26bac2689b11bd31432fca420d5c7",
+        "slides/slide-04.svg": "4cfd7b7279d4b9620e1658a14a7d3eb6a2314a19ac62067cf8add9f7b5aa5ad5",
+        "slides/slide-05.svg": "99331b9d3cf5c3a56fe4ee59851c4121bec371b0968dd9cffc457b784c34f6b4",
+        "slides/slide-06.svg": "ea2650f813455d9f4b55b503be85a58772585868c32b4654f6186eeae1b83ea0",
+        "slides/slide-07.svg": "19a69ba705aa95f6b2309cc392438587923eaf1f47658c795c8093d5f6333de7",
+        "slides/slide-08.svg": "30156cd6a4409b875b6bcf480941e2bea19ebfb4ca462be4609308c43d5ee3a4",
+        "slides/slide-09.svg": "df492250497c26484ea14afd6e59f9ac7a0da42149f5bdbf0ed8da3a64429ca1",
+        "slides/slide-10.svg": "242bc00a577611ee0fd6fa8c1c13ad715afb2ed5cc5e1cf0002b548f6c947ecd",
+        "slides/slide-11.svg": "f5163db36ed3447266dcb3de537fb878cb4e38b06734f08f44e586d85558c331",
+        "slides/slide-12.svg": "480755bca6d8cff39ab83bce4c545496f77090a84af5728920fa6b6fc7cc16ac",
+        "slides/slide-13.svg": "96cdb7b499f1117e4346a41fa7186cf98becb3981002a31ed7286e5dceaa9a96",
+        "slides/slide-14.svg": "9057adb34bc47a3542fae3c5420c01ac1158bf153b2036ea0053c05654eee7a5",
+        "slides/slide-15.svg": "18f7111c27c6c8791fde5dd3d9763656dfea1db0b2aaaa062525f3380583b2c1",
+        "slides/slide-16.svg": "ccd81a1ac0959bb62f200fa5f5b3890ac613efcadb044898d018ac4407079994"
       }
     },
     "case_iterations": {
@@ -4382,15 +4261,15 @@
       "inputs": {
         "data/source.pdf": {
           "source": "01-uiuc-theme.pdf",
-          "sha256": "4aa808ad5f037df99fcf782ae816083ca7d5e8b34c9a6c097b3a517dbc294c0b"
+          "sha256": "95ec50bdbd078bf5aa877180af9aa8b7e1242a579b62513f306b549a090ac3b0"
         },
         "data/source.tex": {
           "source": "01-uiuc-theme.tex",
-          "sha256": "e8b6a29df4f81cc7e5b180b8f668c679c519201b1a1a426951594f94d295a1e6"
+          "sha256": "ebcb2486e765d1bd3e3e2483ba14f7a9e4c05b21ffe952796d478adcfd8e7cca"
         },
         "data/presenter-notes.md": {
           "source": "presenter-notes.md",
-          "sha256": "e55fc5ba53c1870a5256e3c14ff2bdd4b9ad16c24ac2b53329f7f029e121e8c3"
+          "sha256": "4f6dade64f0765f990ac18387da293700570698adec9306c2207c9643b0d9e4d"
         },
         "data/pde_solution/animation.gif": {
           "source": "assets/pde_solution/animation.gif",
@@ -4416,18 +4295,6 @@
           "source": "assets/gp_animation/background_poster.png",
           "sha256": "1f1bcf2467014e6c48e40068f6abba7959eecf62fd8a25e29b79d44cbc5f3b90"
         },
-        "data/portfolio_animation/animation.gif": {
-          "source": "assets/portfolio_animation/animation.gif",
-          "sha256": "15fff8d612b03e1757ea8dc54156ba5c5805442dd25752c6d143a2bbcfcf702a"
-        },
-        "data/portfolio_animation/animation.json": {
-          "source": "assets/portfolio_animation/animation.json",
-          "sha256": "fe9e6cf106aa92966e59df30f23d90640880b17fae248cea5ecaa0cf175e6742"
-        },
-        "data/portfolio_animation/background_poster.png": {
-          "source": "assets/portfolio_animation/background_poster.png",
-          "sha256": "db073d8049460818f6f9843d4f729b117acc952dbac96dac05ef18a6303c83d1"
-        },
         "data/latitude_banding/animation.gif": {
           "source": "assets/latitude_banding/animation.gif",
           "sha256": "30459b879811e4dd6842ff0800b041f245656f97d45faf9f6727891d88af7959"
@@ -4452,19 +4319,19 @@
           12192000,
           6858000
         ],
-        "pptx_sha256": "ddaa49b78e3d25d628f6de4c76a034e6d182b0a9620383c12f2854f3c7ea907e",
+        "pptx_sha256": "dbe7cbcd060ca5b4a5cbb164a6092857e1eaabeed1fa4fb6fd180b8bf72e3939",
         "inputs": {
           "data/source.pdf": {
             "source": "01-uiuc-theme.pdf",
-            "sha256": "4aa808ad5f037df99fcf782ae816083ca7d5e8b34c9a6c097b3a517dbc294c0b"
+            "sha256": "95ec50bdbd078bf5aa877180af9aa8b7e1242a579b62513f306b549a090ac3b0"
           },
           "data/source.tex": {
             "source": "01-uiuc-theme.tex",
-            "sha256": "e8b6a29df4f81cc7e5b180b8f668c679c519201b1a1a426951594f94d295a1e6"
+            "sha256": "ebcb2486e765d1bd3e3e2483ba14f7a9e4c05b21ffe952796d478adcfd8e7cca"
           },
           "data/presenter-notes.md": {
             "source": "presenter-notes.md",
-            "sha256": "e55fc5ba53c1870a5256e3c14ff2bdd4b9ad16c24ac2b53329f7f029e121e8c3"
+            "sha256": "4f6dade64f0765f990ac18387da293700570698adec9306c2207c9643b0d9e4d"
           },
           "data/pde_solution/animation.gif": {
             "source": "assets/pde_solution/animation.gif",
@@ -4489,18 +4356,6 @@
           "data/gp_animation/background_poster.png": {
             "source": "assets/gp_animation/background_poster.png",
             "sha256": "1f1bcf2467014e6c48e40068f6abba7959eecf62fd8a25e29b79d44cbc5f3b90"
-          },
-          "data/portfolio_animation/animation.gif": {
-            "source": "assets/portfolio_animation/animation.gif",
-            "sha256": "15fff8d612b03e1757ea8dc54156ba5c5805442dd25752c6d143a2bbcfcf702a"
-          },
-          "data/portfolio_animation/animation.json": {
-            "source": "assets/portfolio_animation/animation.json",
-            "sha256": "fe9e6cf106aa92966e59df30f23d90640880b17fae248cea5ecaa0cf175e6742"
-          },
-          "data/portfolio_animation/background_poster.png": {
-            "source": "assets/portfolio_animation/background_poster.png",
-            "sha256": "db073d8049460818f6f9843d4f729b117acc952dbac96dac05ef18a6303c83d1"
           },
           "data/latitude_banding/animation.gif": {
             "source": "assets/latitude_banding/animation.gif",
@@ -4718,13 +4573,13 @@
             ],
             "rectangle_pdf_pt": [
               46.20201873779297,
-              48.454566955566406,
+              47.94660186767578,
               125.9222183227539,
-              119.31697082519531
+              118.80900573730469
             ],
             "rectangle_emu": [
               1241988,
-              1302540,
+              1288885,
               2143013,
               1904900
             ]
@@ -4871,210 +4726,15 @@
             ],
             "rectangle_pdf_pt": [
               190.7039031982422,
-              50.576171875,
+              50.0692138671875,
               262.8396301269531,
-              121.43797302246094
+              120.93101501464844
             ],
             "rectangle_emu": [
               5126442,
-              1359572,
+              1345945,
               1939130,
               1904884
-            ]
-          },
-          "portfolio_animation": {
-            "slide": 2,
-            "label": "Portfolio weights",
-            "position": "right",
-            "crop_px": [
-              65,
-              65,
-              613,
-              489
-            ],
-            "input_sha256": "15fff8d612b03e1757ea8dc54156ba5c5805442dd25752c6d143a2bbcfcf702a",
-            "output_sha256": "34dfe89e0240ecc4d2d7d82b46d539d958e0e2f86b5f2d5f5981573f02016304",
-            "input_frames": 88,
-            "output_frames": 70,
-            "input_durations_ms": [
-              100,
-              100,
-              100,
-              100,
-              100,
-              100,
-              100,
-              100,
-              100,
-              100,
-              100,
-              100,
-              100,
-              100,
-              100,
-              100,
-              100,
-              100,
-              100,
-              100,
-              100,
-              100,
-              100,
-              100,
-              100,
-              100,
-              100,
-              100,
-              100,
-              100,
-              100,
-              100,
-              100,
-              100,
-              100,
-              100,
-              100,
-              100,
-              100,
-              100,
-              100,
-              100,
-              100,
-              100,
-              100,
-              100,
-              100,
-              100,
-              100,
-              100,
-              100,
-              100,
-              100,
-              100,
-              100,
-              100,
-              100,
-              100,
-              100,
-              100,
-              100,
-              100,
-              100,
-              100,
-              100,
-              100,
-              100,
-              100,
-              100,
-              100,
-              100,
-              100,
-              100,
-              100,
-              100,
-              100,
-              100,
-              100,
-              100,
-              100,
-              100,
-              100,
-              100,
-              100,
-              100,
-              100,
-              100,
-              100
-            ],
-            "output_durations_ms": [
-              100,
-              100,
-              100,
-              100,
-              100,
-              100,
-              100,
-              100,
-              100,
-              100,
-              100,
-              100,
-              100,
-              100,
-              100,
-              100,
-              100,
-              100,
-              100,
-              100,
-              100,
-              100,
-              100,
-              100,
-              100,
-              100,
-              100,
-              100,
-              100,
-              100,
-              100,
-              100,
-              100,
-              300,
-              700,
-              300,
-              700,
-              300,
-              100,
-              100,
-              100,
-              100,
-              100,
-              100,
-              100,
-              100,
-              100,
-              100,
-              100,
-              100,
-              100,
-              100,
-              100,
-              100,
-              100,
-              100,
-              100,
-              100,
-              100,
-              100,
-              100,
-              100,
-              100,
-              100,
-              100,
-              100,
-              100,
-              100,
-              100,
-              100
-            ],
-            "duration_ms": 8800,
-            "loop": 0,
-            "size_px": [
-              548,
-              424
-            ],
-            "rectangle_pdf_pt": [
-              321.6888732910156,
-              50.57585144042969,
-              413.276123046875,
-              121.43896484375
-            ],
-            "rectangle_emu": [
-              8647539,
-              1359564,
-              2462020,
-              1904919
             ]
           },
           "latitude_banding": {
@@ -5292,8 +4952,8 @@
           }
         },
         "code_sha256": {
-          "build.py": "144fb396b6b05b95344ce5d4a584cfc165e0dfd01beb52238b92686ad0b756b9",
-          "review.py": "64689454934ce038c6c9a5202e383d558318ac0aa09d55215aedd354bd8703b4"
+          "build.py": "17adeaff6feb98ef51788240fa4d8ba8c2ba6d947a4f844a978fbbd0791cf991",
+          "review.py": "cbdc09a9b15da93494d8b8d6f447ed5219a75374e259c2021cf81e4c7e35ce2e"
         },
         "dependencies": {
           "python-pptx": "1.0.2",
@@ -5309,13 +4969,12 @@
           },
           {
             "slide": 2,
-            "artwork_sha256": "b67e0184fd7693d79eb54f817b987556985a588f6191352fe33f55b6fc6cd26e",
+            "artwork_sha256": "5006d3d65ebe13fadb4f3b4fe1f6ad9b4430cbb7766e6d8f2d461f7cdef66d6f",
             "animations": [
               "pde_solution",
-              "gp_animation",
-              "portfolio_animation"
+              "gp_animation"
             ],
-            "notes_characters": 1227
+            "notes_characters": 2333
           },
           {
             "slide": 3,
@@ -5357,9 +5016,9 @@
           },
           {
             "slide": 9,
-            "artwork_sha256": "988e23518d7b2a89f68972040456be75c9864a9ebb25a83e01d079be8bea57f2",
+            "artwork_sha256": "3334c36e304647861154c8ce4e4470a2031f50a4f260d9d94a018f84a2c869d8",
             "animations": [],
-            "notes_characters": 912
+            "notes_characters": 879
           },
           {
             "slide": 10,
@@ -5409,27 +5068,27 @@
         "google_slides_playback_verified": false
       },
       "code_sha256": {
-        "review.py": "64689454934ce038c6c9a5202e383d558318ac0aa09d55215aedd354bd8703b4",
-        "build.py": "144fb396b6b05b95344ce5d4a584cfc165e0dfd01beb52238b92686ad0b756b9"
+        "review.py": "cbdc09a9b15da93494d8b8d6f447ed5219a75374e259c2021cf81e4c7e35ce2e",
+        "build.py": "17adeaff6feb98ef51788240fa4d8ba8c2ba6d947a4f844a978fbbd0791cf991"
       },
       "derived_data": {},
       "generation_data": {},
       "outputs": {
         "gp_animation.gif": "c50c6a133e4dd35dae6e5a85e4de05a9cf52ee8e09d08604ed2783f97341fe14",
         "latitude_banding.gif": "e13808a12d6747e1cb2ab4ec4954467f152577a22ef5cacc623e074a309f477c",
-        "manifest.json": "77449c70cfd7f873fea935dfaad13e2f1906e898f75d391697350ba9aefbfdfc",
+        "manifest.json": "44ee5703af1170d8e72c9780ff5d3417b599140c0a0d1f77646a26c12d98e38b",
         "pde_solution.gif": "9f7cd975f2e3d80a172d6e3e294aaa811646b2ba625013b73717a339594ef687",
         "portfolio_animation.gif": "34dfe89e0240ecc4d2d7d82b46d539d958e0e2f86b5f2d5f5981573f02016304",
-        "preview.html": "64f02544ae4fab025cc25682055d6536d62c1abf2f515cd2f925c5648459b17e",
+        "preview.html": "1abd35bb6db3fc1b93834c2c014ce2508e6cb70cc3d622d8e92c9b19c297cdb1",
         "slide-01.png": "3b200faaa8294ca092031d05523f05bb450d0549679de9089cf5f40db52edc72",
-        "slide-02.png": "b67e0184fd7693d79eb54f817b987556985a588f6191352fe33f55b6fc6cd26e",
+        "slide-02.png": "5006d3d65ebe13fadb4f3b4fe1f6ad9b4430cbb7766e6d8f2d461f7cdef66d6f",
         "slide-03.png": "7121eb27d2e9de6f7f3e8ee20384514b315a0a339e1ce0fe118ed303ce39ed7b",
         "slide-04.png": "01c7794691a31ca0993854c98eed65da990a7ba51354670e4d9db9767f75f9e7",
         "slide-05.png": "a3127c298ae53a5aea42c20cc7ce13804012b9c657539d372cf5704df6d2b06b",
         "slide-06.png": "d9f527567f6dc1600bd8366f2b9774d2d4db71773dcb1609a4929ee48c8dc279",
         "slide-07.png": "69fe27bf6d0006474de5975e626d3b6cb055dbdc2ff7f94bd0db796c2d9237eb",
         "slide-08.png": "4f58c20df208b7c76567ba8d8c2af11eab185f4260e99af748333bcb7e0f8b0a",
-        "slide-09.png": "988e23518d7b2a89f68972040456be75c9864a9ebb25a83e01d079be8bea57f2",
+        "slide-09.png": "3334c36e304647861154c8ce4e4470a2031f50a4f260d9d94a018f84a2c869d8",
         "slide-10.png": "858d8cbfa05c903fff2ecc37b0ca8495c855965dd83faa8cb463914b7adfdd1e",
         "slide-11.png": "3700798c52853fba328c9ab7d08758842d2ea8e6df8c719b7203191d2d847760",
         "slide-12.png": "a942632ce9d9533ec1749eed72db265c92169b18e57b8c2522c6ec66568d0d59",

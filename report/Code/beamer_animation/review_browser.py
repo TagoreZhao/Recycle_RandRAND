@@ -31,7 +31,7 @@ def review_native_pdf():
             assert page.get_text() == expected.get_text()
         objects = [animated.xref_object(xref) for xref in range(1, animated.xref_length())]
         scripts = [obj for obj in objects if "/JavaScript" in obj]
-        assert len(scripts) >= 4
+        assert len(scripts) >= len(ANIMATIONS)
         script_refs = {int(ref) for obj in scripts for ref in re.findall(r"/JS (\d+) 0 R", obj)}
         labels = "\n".join(animated.xref_stream(ref).decode("latin1") for ref in script_refs)
         for name in ANIMATIONS:
@@ -72,7 +72,7 @@ def review_chrome():
         assert page.locator(".slide").count() == 16
         assert page.locator(".slide:not([hidden])").get_attribute("id") == "slide-1"
         assert page.locator("svg").count() == 16
-        assert page.locator(".animation").count() == 4
+        assert page.locator(".animation").count() == len(ANIMATIONS)
         # IDs in each inline vector slide must be globally unique.
         ids = page.locator("[id]").evaluate_all("nodes=>nodes.map(n=>n.id)")
         assert len(ids) == len(set(ids))
@@ -144,4 +144,4 @@ if __name__ == "__main__":
     chrome = review_chrome()
     write_json(REVIEW / "playback-review.json", {"native_pdf": native, "chrome_browser_deck": chrome})
     print("Native PDF: 16 vector-text pages, embedded animation scripts, clean LaTeX compilation.")
-    print("Chrome: all 16 slides, offline playback, full screen, navigation, and 4 moving GIFs verified.")
+    print(f"Chrome: all 16 slides, offline playback, full screen, navigation, and {len(ANIMATIONS)} moving GIFs verified.")

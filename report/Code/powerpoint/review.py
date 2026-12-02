@@ -85,7 +85,7 @@ def check_package(path: Path) -> dict:
                                     else posixpath.normpath(posixpath.join(parent, target)))
                         assert resolved in members, (name, target, resolved)
         gif_members = sorted(name for name in members if name.startswith("ppt/media/") and name.endswith(".gif"))
-        assert len(gif_members) == 4
+        assert len(gif_members) == len(ANIMATIONS)
         return {"xml_parts_parsed": xml_count, "embedded_gif_parts": gif_members,
                 "external_relationships": 0}
 
@@ -128,7 +128,7 @@ def review_presentation() -> dict:
     pages, previews, gifs = [], [], {}
     for number, slide in enumerate(presentation.slides, 1):
         assert slide.notes_slide.notes_text_frame.text.strip()
-        assert len(slide.shapes) == (4 if number == 2 else 2 if number == 5 else 1)
+        assert len(slide.shapes) == 1 + sum(config["slide"] == number for config in ANIMATIONS.values())
         assert slide.shapes[0].image.ext == "png"
         assert hashlib.sha256(slide.shapes[0].image.blob).hexdigest() == manifest["pages"][number - 1]["artwork_sha256"]
         assert slide.shapes[0].image.size == SIZE
@@ -233,6 +233,8 @@ def check_archives_and_compile() -> dict:
                 assert result["animated_javascript_objects"] >= 4
     with zipfile.ZipFile(ROOT / "01-uiuc-theme-animations.zip") as archive:
         assert archive.testzip() is None
+        assert {name for name in archive.namelist() if name.endswith(".gif")} == {
+            f"{name}.gif" for name in ANIMATIONS}
         for name in ANIMATIONS:
             assert archive.read(f"{name}.gif") == (ASSETS / f"{name}.gif").read_bytes()
     result["animation_zip_matches_embedded_gifs"] = True
@@ -244,6 +246,6 @@ if __name__ == "__main__":
     REVIEW.mkdir(parents=True, exist_ok=True)
     presentation_result = review_presentation()
     overleaf_result = check_archives_and_compile()
-    print("Checked 16 slides, 4 animated GIFs, all embedded relationships, notes and bounds.")
+    print(f"Checked 16 slides, {len(ANIMATIONS)} animated GIFs, all embedded relationships, notes and bounds.")
     print("Every cropped GIF pixel and playback interval matches its source.")
     print(f"Overleaf ZIP: {overleaf_result['files']} files; isolated 16-page compile, clean log, matching pages.")

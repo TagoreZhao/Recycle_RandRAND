@@ -9,19 +9,19 @@
     12192000,
     6858000
   ],
-  "pptx_sha256": "ddaa49b78e3d25d628f6de4c76a034e6d182b0a9620383c12f2854f3c7ea907e",
+  "pptx_sha256": "dbe7cbcd060ca5b4a5cbb164a6092857e1eaabeed1fa4fb6fd180b8bf72e3939",
   "inputs": {
     "data/source.pdf": {
       "source": "01-uiuc-theme.pdf",
-      "sha256": "4aa808ad5f037df99fcf782ae816083ca7d5e8b34c9a6c097b3a517dbc294c0b"
+      "sha256": "95ec50bdbd078bf5aa877180af9aa8b7e1242a579b62513f306b549a090ac3b0"
     },
     "data/source.tex": {
       "source": "01-uiuc-theme.tex",
-      "sha256": "e8b6a29df4f81cc7e5b180b8f668c679c519201b1a1a426951594f94d295a1e6"
+      "sha256": "ebcb2486e765d1bd3e3e2483ba14f7a9e4c05b21ffe952796d478adcfd8e7cca"
     },
     "data/presenter-notes.md": {
       "source": "presenter-notes.md",
-      "sha256": "e55fc5ba53c1870a5256e3c14ff2bdd4b9ad16c24ac2b53329f7f029e121e8c3"
+      "sha256": "4f6dade64f0765f990ac18387da293700570698adec9306c2207c9643b0d9e4d"
     },
     "data/pde_solution/animation.gif": {
       "source": "assets/pde_solution/animation.gif",
@@ -46,18 +46,6 @@
     "data/gp_animation/background_poster.png": {
       "source": "assets/gp_animation/background_poster.png",
       "sha256": "1f1bcf2467014e6c48e40068f6abba7959eecf62fd8a25e29b79d44cbc5f3b90"
-    },
-    "data/portfolio_animation/animation.gif": {
-      "source": "assets/portfolio_animation/animation.gif",
-      "sha256": "15fff8d612b03e1757ea8dc54156ba5c5805442dd25752c6d143a2bbcfcf702a"
-    },
-    "data/portfolio_animation/animation.json": {
-      "source": "assets/portfolio_animation/animation.json",
-      "sha256": "fe9e6cf106aa92966e59df30f23d90640880b17fae248cea5ecaa0cf175e6742"
-    },
-    "data/portfolio_animation/background_poster.png": {
-      "source": "assets/portfolio_animation/background_poster.png",
-      "sha256": "db073d8049460818f6f9843d4f729b117acc952dbac96dac05ef18a6303c83d1"
     },
     "data/latitude_banding/animation.gif": {
       "source": "assets/latitude_banding/animation.gif",
@@ -275,13 +263,13 @@
       ],
       "rectangle_pdf_pt": [
         46.20201873779297,
-        48.454566955566406,
+        47.94660186767578,
         125.9222183227539,
-        119.31697082519531
+        118.80900573730469
       ],
       "rectangle_emu": [
         1241988,
-        1302540,
+        1288885,
         2143013,
         1904900
       ]
@@ -428,210 +416,15 @@
       ],
       "rectangle_pdf_pt": [
         190.7039031982422,
-        50.576171875,
+        50.0692138671875,
         262.8396301269531,
-        121.43797302246094
+        120.93101501464844
       ],
       "rectangle_emu": [
         5126442,
-        1359572,
+        1345945,
         1939130,
         1904884
-      ]
-    },
-    "portfolio_animation": {
-      "slide": 2,
-      "label": "Portfolio weights",
-      "position": "right",
-      "crop_px": [
-        65,
-        65,
-        613,
-        489
-      ],
-      "input_sha256": "15fff8d612b03e1757ea8dc54156ba5c5805442dd25752c6d143a2bbcfcf702a",
-      "output_sha256": "34dfe89e0240ecc4d2d7d82b46d539d958e0e2f86b5f2d5f5981573f02016304",
-      "input_frames": 88,
-      "output_frames": 70,
-      "input_durations_ms": [
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100
-      ],
-      "output_durations_ms": [
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        300,
-        700,
-        300,
-        700,
-        300,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100,
-        100
-      ],
-      "duration_ms": 8800,
-      "loop": 0,
-      "size_px": [
-        548,
-        424
-      ],
-      "rectangle_pdf_pt": [
-        321.6888732910156,
-        50.57585144042969,
-        413.276123046875,
-        121.43896484375
-      ],
-      "rectangle_emu": [
-        8647539,
-        1359564,
-        2462020,
-        1904919
       ]
     },
     "latitude_banding": {
@@ -849,8 +642,8 @@
     }
   },
   "code_sha256": {
-    "build.py": "144fb396b6b05b95344ce5d4a584cfc165e0dfd01beb52238b92686ad0b756b9",
-    "review.py": "64689454934ce038c6c9a5202e383d558318ac0aa09d55215aedd354bd8703b4"
+    "build.py": "17adeaff6feb98ef51788240fa4d8ba8c2ba6d947a4f844a978fbbd0791cf991",
+    "review.py": "cbdc09a9b15da93494d8b8d6f447ed5219a75374e259c2021cf81e4c7e35ce2e"
   },
   "dependencies": {
     "python-pptx": "1.0.2",
@@ -866,13 +659,12 @@
     },
     {
       "slide": 2,
-      "artwork_sha256": "b67e0184fd7693d79eb54f817b987556985a588f6191352fe33f55b6fc6cd26e",
+      "artwork_sha256": "5006d3d65ebe13fadb4f3b4fe1f6ad9b4430cbb7766e6d8f2d461f7cdef66d6f",
       "animations": [
         "pde_solution",
-        "gp_animation",
-        "portfolio_animation"
+        "gp_animation"
       ],
-      "notes_characters": 1227
+      "notes_characters": 2333
     },
     {
       "slide": 3,
@@ -914,9 +706,9 @@
     },
     {
       "slide": 9,
-      "artwork_sha256": "988e23518d7b2a89f68972040456be75c9864a9ebb25a83e01d079be8bea57f2",
+      "artwork_sha256": "3334c36e304647861154c8ce4e4470a2031f50a4f260d9d94a018f84a2c869d8",
       "animations": [],
-      "notes_characters": 912
+      "notes_characters": 879
     },
     {
       "slide": 10,

@@ -3,18 +3,19 @@
 - [Presentation PDF](01-uiuc-theme.pdf): eight main slides, followed by references and seven backup slides.
 - [Animated Beamer PDF](01-uiuc-theme-animated.pdf): native vector slide text with embedded PDF animations; use desktop Adobe Reader.
 - [Animated browser presentation](01-uiuc-theme-browser.html): single portable HTML file; Chrome playback and full-screen navigation verified.
-- [Animated PowerPoint](01-uiuc-theme.pptx): all 16 slides with four embedded GIFs; exact LaTeX appearance.
+- [Animated PowerPoint](01-uiuc-theme.pptx): all 16 slides with three embedded GIFs; exact LaTeX appearance.
 - [Overleaf collaboration ZIP](01-uiuc-theme-overleaf.zip): source and all referenced figures/table inputs.
 - [Slide-ready animation ZIP](01-uiuc-theme-animations.zip): replacement GIFs and Google Slides instructions.
 - [LaTeX source](01-uiuc-theme.tex), adapted from the supplied UIUC template.
-- [Animation preview](animation-preview.html): four GIFs with still-image and frame controls.
+- [Animation preview](animation-preview.html): three GIFs with still-image and frame controls.
 - [Presenter notes and timing](presenter-notes.md): ten-minute speaking outline.
 - [Text-first draft](build/text-draft.pdf), compiled before figures were generated.
 
 ## Files kept in Git
 
 Git keeps the LaTeX source, supplied paper/outline, generation and export code,
-required static figures, the four original GIFs, playback metadata, and compact
+required static figures, the three active GIFs plus the archived portfolio GIF,
+playback metadata, and compact
 provenance/review records. Large `Code/<figure>/data/` caches, LaTeX build files,
 exported PDF/PowerPoint/ZIP/HTML presentations, copied animation intermediates,
 and review screenshots are ignored. The existing local caches and deliverables
@@ -30,8 +31,8 @@ python Code/powerpoint/build.py
 python Code/build.py --animated
 ```
 
-The PowerPoint exporter also prepares missing native animation frames and the
-portable browser deck from the committed GIFs. It then creates the Overleaf
+The PowerPoint exporter refreshes native animation frames and the portable
+browser deck from the committed GIFs on every build. It then creates the Overleaf
 and animation ZIPs. For numerical plot regeneration, restore the ignored
 `Code/<figure>/data/` folders from the local caches or their recorded source
 locations; the per-figure READMEs and `inputs.json` files describe the inputs.
@@ -40,12 +41,12 @@ locations; the per-figure READMEs and `inputs.json` files describe the inputs.
 
 For presenting in Chrome, open `01-uiuc-theme-browser.html` and click Present
 full screen; use the arrow keys to move between slides. It contains vector
-outlines exported from the PDF and four separate GIF overlays. All resources
+outlines exported from the PDF and three separate GIF overlays. All resources
 are embedded, so it works offline. Actual motion in each GIF was verified in
 Chrome, alongside all 16 layouts, full screen, and navigation.
 
 The native animated PDF is a separate file, `01-uiuc-theme-animated.pdf`.
-It embeds 322 PNG animation frames and JavaScript-driven PDF widgets while
+It embeds cached PNG animation frames and JavaScript-driven PDF widgets while
 keeping Beamer text and equations as native PDF content. Open it in desktop
 Adobe Reader. Chrome's built-in PDF viewer and macOS Preview do not play these
 widgets. The ordinary `01-uiuc-theme.pdf` remains the static version.
@@ -55,7 +56,7 @@ Preparation code, copied caches and browser review evidence are in
 
 The PowerPoint preserves the PDF artwork at 2560×1440 per slide. Text and
 equations are images; edit them in the LaTeX source. The GIFs are separate
-picture objects: PDE solution, GP covariance and portfolio weights on slide 2,
+picture objects: PDE solution and GP covariance on slide 2,
 and latitude diffusivity on slide 5. The diffusivity caption is time-independent
 so it also describes animation playback.
 
@@ -90,7 +91,7 @@ not rerun. Ordinary regeneration reads the included caches.
 | `pde_solution` | New seeded solution-only realization; replaces the background diffusivity image. |
 | `pde_spectrum` | Full spectra of the actual PDE and randomized deflated operators; both tails targeted. |
 | `gp_animation` | CCPP observations, saved train split/statistics, and ARD optimizer states; 120-point covariance submatrix. |
-| `portfolio_animation` | RandRAND's captured 512-stock ADMM states and physical variable scaling; all weights remain signed. |
+| `portfolio_animation` | Archived previous application example, unused in current slides; captured 512-stock ADMM states and signed physical weights. |
 | `contrast`, `mesh_refinement` | Saved MATLAB ablation caches and individual iteration CSVs. |
 | `case_iterations`, `long_time` | Saved latitude-banding iteration traces: 99 and 599 solves. |
 | `gp_iterations` | CCPP solve histories and measured setup/solve totals. |
@@ -111,20 +112,30 @@ The ordinary PDF contains representative stills. GIFs are separate files:
 - [Latitude banding](assets/latitude_banding/animation.gif)
 - [PDE solution](assets/pde_solution/animation.gif)
 - [GP covariance](assets/gp_animation/animation.gif)
-- [Portfolio weights](assets/portfolio_animation/animation.gif)
+
+The [previous portfolio animation](assets/portfolio_animation/animation.gif)
+and its generation code remain archived for traceability; it is not included
+in the current slides or export packages.
 
 Each animation uses a fixed camera/axes/color scale and a labeled time or
 state. Playback runs forward and backward to avoid an abrupt reset; this
 does not assert that the physical trajectory is periodic. All distinct
-forward frames and playback order are saved. The portfolio sequence gives
-more frames to the initial changing iterates; transient infeasible weights
-are preserved. Background posters crop away labels for application context;
+forward frames and playback order are saved. Background posters crop away labels for application context;
 full annotated posters and GIFs retain their scales and state labels.
 The solution uses a fixed symmetric log color scale, labeled on its colorbar,
 to show small and large signed fluctuations. No frame-dependent scaling or
 invented temporal interpolation is used.
 
 ## Scientific distinctions in the revisions
+
+Slide 2 connects the course's OLS, ridge and multicollinearity topics to linear
+systems. A regularization sweep solves `(X^T X + lambda_j I) beta_j = X^T y`.
+For a fixed design matrix and response, these systems share eigenvectors and
+the right-hand side. OLS (`lambda_j=0`) is SPD with full column rank; ridge
+(`lambda_j>0`) is SPD even when the design is rank deficient. Multicollinearity
+can make the unregularized Gram matrix ill-conditioned. Shared subspaces
+motivate potential recycling benefits; no regression speedup was measured.
+The slide uses a native LaTeX formulation panel, with no new plot or experiment.
 
 The slides use the traditional textbook convention: the preconditioner is
 an SPD matrix `P_j` approximating `A_j`, and the applied inverse action is

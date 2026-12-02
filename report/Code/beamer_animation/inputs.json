@@ -1,7 +1,7 @@
 {
   "data/source.pdf": {
     "source": "01-uiuc-theme.pdf",
-    "sha256": "4aa808ad5f037df99fcf782ae816083ca7d5e8b34c9a6c097b3a517dbc294c0b"
+    "sha256": "95ec50bdbd078bf5aa877180af9aa8b7e1242a579b62513f306b549a090ac3b0"
   },
   "data/pde_solution/animation.gif": {
     "source": "assets/pde_solution/animation.gif",
@@ -26,18 +26,6 @@
   "data/gp_animation/background_poster.png": {
     "source": "assets/gp_animation/background_poster.png",
     "sha256": "1f1bcf2467014e6c48e40068f6abba7959eecf62fd8a25e29b79d44cbc5f3b90"
-  },
-  "data/portfolio_animation/animation.gif": {
-    "source": "assets/portfolio_animation/animation.gif",
-    "sha256": "15fff8d612b03e1757ea8dc54156ba5c5805442dd25752c6d143a2bbcfcf702a"
-  },
-  "data/portfolio_animation/animation.json": {
-    "source": "assets/portfolio_animation/animation.json",
-    "sha256": "fe9e6cf106aa92966e59df30f23d90640880b17fae248cea5ecaa0cf175e6742"
-  },
-  "data/portfolio_animation/background_poster.png": {
-    "source": "assets/portfolio_animation/background_poster.png",
-    "sha256": "db073d8049460818f6f9843d4f729b117acc952dbac96dac05ef18a6303c83d1"
   },
   "data/latitude_banding/animation.gif": {
     "source": "assets/latitude_banding/animation.gif",

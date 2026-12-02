@@ -1,5 +1,5 @@
 {
-  "pdf_sha256": "4aa808ad5f037df99fcf782ae816083ca7d5e8b34c9a6c097b3a517dbc294c0b",
+  "pdf_sha256": "95ec50bdbd078bf5aa877180af9aa8b7e1242a579b62513f306b549a090ac3b0",
   "main_slides": 8,
   "total_pages": 16,
   "pages": [
@@ -18,7 +18,7 @@
         453.5429992675781,
         255.1179962158203
       ],
-      "text_spans": 164,
+      "text_spans": 239,
       "outside_page": []
     },
     {
@@ -81,7 +81,7 @@
         453.5429992675781,
         255.1179962158203
       ],
-      "text_spans": 216,
+      "text_spans": 209,
       "outside_page": []
     },
     {
@@ -182,17 +182,6 @@
       "duration_seconds": 8.8,
       "loop": 0,
       "sha256": "dffc304d2b5baf16c541d3de179480d956305d5c9c1c8e5772b448630ab6b974"
-    },
-    "portfolio_animation": {
-      "decoded_frames": 88,
-      "forward_frames": 45,
-      "dimensions": [
-        816,
-        544
-      ],
-      "duration_seconds": 8.8,
-      "loop": 0,
-      "sha256": "15fff8d612b03e1757ea8dc54156ba5c5805442dd25752c6d143a2bbcfcf702a"
     }
   },
   "visual_review": "Rendered pages and every distinct forward animation frame; reverse playback repeats those frames."

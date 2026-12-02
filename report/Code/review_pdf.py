@@ -28,7 +28,10 @@ for name,start,stop in [('main-slides',0,8),('backup-slides',8,len(doc))]:
     sheet.save(REVIEW/(name+'.png'))
 
 animations={}
+active_figures=set(re.findall(r'\\plot\{([^/]+)/', (ROOT/'01-uiuc-theme.tex').read_text()))
 for gif in sorted((ROOT/'assets').glob('*/animation.gif')):
+    if gif.parent.name not in active_figures:
+        continue
     meta=json.loads((gif.parent/'animation.json').read_text());frames=sorted((gif.parent/'frames').glob('frame_*.png'))
     assert len(frames)==len(meta['forward_times'])
     with Image.open(gif) as im:

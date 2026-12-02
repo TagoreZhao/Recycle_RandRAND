@@ -12,7 +12,7 @@
 /Code/**/.cache/
 
 # Slide artwork, cropped GIF copies, SVG exports, and native PDF frame inputs.
-# The four original GIFs, their metadata, and required static figures are kept.
+# Active GIFs, the archived portfolio GIF, metadata, and required figures are kept.
 /assets/powerpoint/
 /assets/beamer_animation/
 /assets/**/frames/

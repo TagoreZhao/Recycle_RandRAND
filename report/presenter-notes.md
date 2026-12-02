@@ -20,12 +20,29 @@ authors and the mentors briefly.
 ## 2. Applications
 
 Point to the three applications before discussing solvers. The PDE image shows
-the **solution**, not diffusivity; GP hyperparameters change during training; an optimizer
-repeatedly solves inner systems. The portfolio image is a transient ADMM
-iterate, including negative weights; it is application context rather than a
-benchmark of this SPD recycling method. The solution animation is a new
+the **solution**, not diffusivity; GP hyperparameters change during training;
+the regression example connects directly to the course's OLS, ridge and
+multicollinearity topics. The solution animation is a new
 seeded realization on the production mesh, separate from the original solver
 comparison. Its labeled symmetric log color scale stays fixed throughout.
+
+For regression, X is the m-by-p design matrix, y is the response vector, and
+beta contains the coefficients. Assume centered data and regularize all
+displayed coefficients. Minimizing ||X beta - y||_2^2 + lambda_j ||beta||_2^2
+gives the normal equations (X^T X + lambda_j I) beta_j = X^T y. Lambda_j=0
+recovers OLS; lambda_j>0 gives ridge. OLS is SPD when X has full column rank;
+ridge is SPD for every positive lambda_j, including rank-deficient X.
+
+Tuning the regularization parameter requires a sequence of related solves
+with a fixed right-hand side. For X^T X=Q diag(mu_i) Q^T, every matrix A_j
+has the same eigenvectors Q and eigenvalues mu_i+lambda_j. Multicollinearity
+can make the small mu_i near zero, slowing CG for weakly regularized systems;
+ridge lifts them. This shared subspace is a natural candidate for recycling.
+Our method may accelerate iterative solves, depending on matrix size,
+conditioning and setup cost; regression runtime benefits were not measured
+in this paper. QR/SVD or specialized regularization-path solvers may also
+be appropriate: the normal equations show the connection to linear systems.
+One need not form X^T X explicitly; its action is v -> X^T(Xv), plus lambda_j v.
 
 Dense direct factorization has cubic cost, while sparse factorization depends
 on ordering and fill. Focus the discussion on CG for SPD systems. Define the
@@ -34,7 +51,7 @@ standard CG error bound involves
 `((sqrt(cond(A)) - 1)/(sqrt(cond(A)) + 1))^k`; spectrum clustering also matters.
 The n~10^10 statement gives large-scale motivation, not the size of these
 experiments. Size and ill-conditioning are distinct; refinement is one
-mechanism connecting them. Transition to preconditioning.
+mechanism connecting them. Transition from multicollinearity to preconditioning.
 
 ## 3. Preconditioning
 

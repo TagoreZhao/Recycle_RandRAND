@@ -29,8 +29,7 @@ manifest={'pdf_sha256':digest(ROOT/'01-uiuc-theme.pdf'),'source_sha256':digest(R
 cards=[]
 names={'pde_solution':('PDE solution','Stochastic heat solution on the saved sphere mesh. New seeded solution-only trajectory; fixed symmetric log color scale.'),
        'latitude_banding':('Latitude banding','Drifting diffusivity on the saved production mesh. Fixed color scale.'),
-       'gp_animation':('GP training','Observation covariance for 120 fixed training points along the saved ARD trajectory.'),
-       'portfolio_animation':('Portfolio optimizer','512 physical stock weights. Signed transient iterates are retained; the zero-centered scale is fixed.')}
+       'gp_animation':('GP training','Observation covariance for 120 fixed training points along the saved ARD trajectory.')}
 for task,(title,description) in names.items():
     meta=json.loads((ROOT/'assets'/task/'animation.json').read_text());n=len(meta['forward_times'])
     cards.append(f'''<section class="card" data-task="{task}">

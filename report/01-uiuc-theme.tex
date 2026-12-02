@@ -69,9 +69,14 @@ Emily(Xinyan) Deng, Holly(Wenjie) Lan}{Songlin Zhao, Steven(Zeyue) Yin, Emily(Xi
 \column{.32\textwidth}\centering\textbf{Gaussian processes}\\[1mm]
 \plot{gp_animation/background_poster.png}{\linewidth}{25mm}\\[1mm]
 {\small Learned covariance}
-\column{.32\textwidth}\centering\textbf{Portfolio optimization}\\[1mm]
-\plot{portfolio_animation/background_poster.png}{\linewidth}{25mm}\\[1mm]
-{\small Repeated optimizer solves}
+\column{.32\textwidth}\centering\textbf{OLS and ridge regression}\\[1mm]
+\parbox[c][23mm][c]{\linewidth}{\centering\small
+  $\displaystyle\min_{\beta}\ \|X\beta-y\|_2^2+\lambda_j\|\beta\|_2^2$\\[2mm]
+  OLS: $\lambda_j=0$; ridge: $\lambda_j>0$.\\[2mm]
+  $\underbrace{(X^\top X+\lambda_j I)}_{A_j}\hat\beta_j
+    =\underbrace{X^\top y}_{b}$
+}\\[1mm]
+{\scriptsize Multicollinearity: ill-conditioning.\\Sweeping $\lambda_j$: related linear solves.}
 \end{columns}
 \vspace{5mm}
 \begin{columns}[T,onlytextwidth]
@@ -81,7 +86,7 @@ Emily(Xinyan) Deng, Holly(Wenjie) Lan}{Songlin Zhao, Steven(Zeyue) Yin, Emily(Xi
 {\small Sparse products cost $O(\mathrm{nnz}(A))$.\\CG convergence depends on conditioning.}
 \end{columns}
 \takeaway{\small Sparse products make iterative solves efficient at $n\sim10^{10}$;\\ill-conditioning can still slow convergence.}
-\source{Solvers: Saad (2003); GP: Rasmussen \& Williams (2006); portfolio: Stellato et al. (2020).}
+\source{Solvers: Saad (2003); GP: Rasmussen \& Williams (2006); OLS/ridge: Golub \& Van Loan (2013).}
 \end{frame}
 % 3 — 75 seconds
 \begin{frame}{Preconditioning reshapes the spectrum to accelerate convergence}
@@ -214,7 +219,7 @@ AMG wins two cases; see backup table.}
 \textbf{Kamenski, Huang \& Xu (2014).} Conditioning of finite element equations with arbitrary anisotropic meshes. \emph{Math. Comp.} 83, 2187--2211.\\[3mm]
 \textbf{Huang, Kamenski \& Lang (2021).} Conditioning of implicit Runge--Kutta integration for FE diffusion equations. \emph{JCAM} 387, 112497.\\[3mm]
 \textbf{Rasmussen \& Williams (2006).} \emph{Gaussian Processes for Machine Learning}. MIT Press.\\[3mm]
-\textbf{Stellato et al. (2020).} OSQP: an operator splitting solver for quadratic programs. \emph{Math. Program. Comput.} 12, 637--672.
+\textbf{Golub \& Van Loan (2013).} \emph{Matrix Computations}, 4th ed. Johns Hopkins University Press.
 \end{columns}
 \end{frame}
 \begin{frame}{Backup: all SPDE cases, with mean and standard deviation}

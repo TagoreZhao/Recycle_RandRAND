@@ -110,3 +110,22 @@ while offline. The PDF's embedded scripts and native text were checked;
 Adobe Reader playback was not directly tested. The Overleaf ZIP includes all
 frame inputs and compiles both variants. Detailed evidence and viewer
 limitations are in `beamer_animation/visual-review.md`.
+
+## Course connection revision: ridge regularization sweep
+
+Replaced slide 2's portfolio example with native OLS/ridge problem formulation
+and normal equations. The captions connect multicollinearity to conditioning
+and sweeping the regularization parameter to related linear solves. All
+original takeaways are unchanged. Presenter notes explain SPD conditions,
+shared eigenvectors, and potential recycling benefits without reporting a
+regression benchmark. The citation and references now use Golub & Van Loan
+(2013).
+
+Rebuilt static and animated PDFs, browser presentation, PowerPoint and both
+ZIP packages. Inspected slide 2 at full size and all 16 slide layouts; the
+equations, captions, solver comparison and original takeaway remain separated.
+Both LaTeX variants have clean compilation logs. Actual offline Chromium
+motion, full-screen mode and navigation passed for the three remaining GIFs.
+The PowerPoint package preserves their decoded pixels and playback timing.
+Both PDF variants compile from the 259-file Overleaf ZIP in isolation. The
+portfolio assets remain archived, outside the current presentation packages.

@@ -35,8 +35,6 @@ ANIMATIONS = {
                      "label": "PDE solution", "position": "left"},
     "gp_animation": {"slide": 2, "crop": (138, 45, 591, 490),
                      "label": "GP covariance", "position": "middle"},
-    "portfolio_animation": {"slide": 2, "crop": (65, 65, 613, 489),
-                            "label": "Portfolio weights", "position": "right"},
     "latitude_banding": {"slide": 5, "crop": (65, 55, 605, 535),
                          "label": "Latitude diffusivity", "position": "middle"},
 }
@@ -253,23 +251,19 @@ def write_zip(destination: Path, files: dict[str, bytes]) -> None:
 
 
 def package_overleaf() -> dict:
-    # A fresh clone omits generated frame inputs. Recreate them from committed
-    # GIFs after the PowerPoint crop step, before collecting LaTeX dependencies.
+    # Refresh the native frames/configuration and browser slides after every
+    # source edit. Existing assets can otherwise retain removed animations or
+    # obsolete slide text even when all required frame files are present.
     animated_source = ROOT / "01-uiuc-theme-animated.tex"
     animation_assets = ROOT / "assets" / "beamer_animation"
     if animated_source.is_file():
-        required = [animation_assets / "config.tex"]
-        for name in ANIMATIONS:
-            metadata = json.loads((ROOT / "assets" / name / "animation.json").read_text())
-            required.extend(animation_assets / name / f"frame_{index:03d}.png"
-                            for index in range(len(metadata["order"])))
-        if not all(path.is_file() for path in required):
-            subprocess.run([sys.executable, str(ROOT / "Code" / "beamer_animation" / "build.py")], check=True)
+        subprocess.run([sys.executable, str(ROOT / "Code" / "beamer_animation" / "build.py")], check=True)
     dependencies = latex_dependencies() | {Path("references.bib"), Path("presenter-notes.md")}
     if (ROOT / "01-uiuc-theme-animated.tex").is_file():
         dependencies.add(Path("01-uiuc-theme-animated.tex"))
-        dependencies.update(path.relative_to(ROOT) for path in
-                            (ROOT / "assets" / "beamer_animation").glob("*/frame_*.png"))
+        for name in ANIMATIONS:
+            dependencies.update(path.relative_to(ROOT) for path in
+                                (animation_assets / name).glob("frame_*.png"))
     files = {str(path): (ROOT / path).read_bytes() for path in dependencies}
     files["README-OVERLEAF.txt"] = (
         "STAT 527 presentation — Overleaf collaboration\n\n"
@@ -305,7 +299,7 @@ def package_animations(manifest: dict) -> dict:
 1. Upload `01-uiuc-theme.pptx` to Google Drive.
 2. Open it with Google Slides. Use File > Save as Google Slides to convert it
    if needed, then start Slideshow and check slides 2 and 5.
-3. The PPTX already embeds all four GIFs. If an imported GIF is static, select
+3. The PPTX already embeds all three GIFs. If an imported GIF is static, select
    its image and choose Replace image > Upload from computer, then select the
    matching GIF from this ZIP. This preserves the position and size.
 
@@ -313,7 +307,6 @@ def package_animations(manifest: dict) -> dict:
 |---|---|---|
 | 2 | Left: PDE simulation | pde_solution.gif |
 | 2 | Middle: Gaussian processes | gp_animation.gif |
-| 2 | Right: Portfolio optimization | portfolio_animation.gif |
 | 5 | Middle: Latitude banding | latitude_banding.gif |
 
 The slide artwork is a sharp image. Edit text/equations in the Overleaf LaTeX

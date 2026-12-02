@@ -1,7 +1,7 @@
 # Animated Beamer PDF and vector browser presentation
 
 The normal PDF contains still posters. `01-uiuc-theme-animated.tex` compiles
-the same Beamer layout with four `animate` widgets in the existing image slots.
+the same Beamer layout with three `animate` widgets in the existing image slots.
 The animation frames are lossless crops of the original cached GIFs, with their
 existing forward/reverse playback order and timing. Text and equations remain
 native PDF vector content.
@@ -53,7 +53,7 @@ python report/Code/beamer_animation/review_browser.py
 
 It checks all 16 browser slides offline, SVG ID uniqueness, full-screen mode,
 arrow-key navigation, and screenshots of each GIF at different times. It also
-checks PDF page count, native vector text, four animation labels, and embedded
+checks PDF page count, native vector text, three animation labels, and embedded
 JavaScript actions. Desktop Adobe Reader playback has not been directly tested
 on this Linux workspace; Chrome browser-deck playback has been tested.
 Evidence and actual browser screenshots are in `report/review/beamer_animation/`.

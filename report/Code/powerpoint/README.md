@@ -1,7 +1,7 @@
 # PowerPoint conversion and collaboration packages
 
 This folder converts the reviewed Beamer PDF into a `.pptx` without changing
-the slide layout. Each slide has a 2560×1440 image of its artwork; four GIFs
+the slide layout. Each slide has a 2560×1440 image of its artwork; three GIFs
 replace the original posters as separate PowerPoint picture objects.
 All 16 slides have speaker notes. Text and equations are edited in LaTeX.
 
@@ -18,8 +18,9 @@ python report/Code/powerpoint/review.py
 
 The last command also needs `latexmk` and pdfLaTeX. It compiles the Overleaf
 ZIP in a fresh temporary folder and compares all pages to the local PDF.
-On a fresh clone, the builder prepares missing native animation frame inputs
-and the browser deck from the committed GIFs before packaging Overleaf.
+On every build, the builder refreshes native animation frame inputs and the
+browser deck from the committed GIFs before packaging Overleaf. This propagates
+source edits and removes obsolete animation entries from all exports.
 The completed build used `/tmp/recycle-pptx-env/bin/python`; this temporary
 environment is not required when regenerating elsewhere.
 
@@ -36,16 +37,21 @@ Outputs:
 
 `data/` contains copies of the input PDF, source, presenter notes, and original
 GIFs, posters and animation metadata. `inputs.json` records their paths and
-hashes. The four crop boxes exactly match the corresponding poster crops in
+hashes. The three crop boxes exactly match the corresponding poster crops in
 the existing figure renderers. The conversion matches decoded poster pixels
 to PDF image objects before determining placement, rather than hardcoding
-positions. The four original figure folders still contain the numerical data
+positions. The three active figure folders still contain the numerical data
 and code used to generate these cached GIFs.
 
 Every cropped frame retains its original RGB colors, playback duration, and
-loop setting. Identical adjacent portfolio crops are merged when saving the GIF;
+loop setting. Identical adjacent crops are merged when saving the GIF;
 their durations are combined, preserving the pixel sequence over time.
 The review independently compares these pixel/duration sequences.
+
+Slide 2's right column contains native LaTeX OLS/ridge formulations and a
+regularization-sweep connection to recycling. It has no animation overlay.
+The archived portfolio assets remain in their original figure folder and
+are excluded from the current PowerPoint and ZIP packages.
 
 The Overleaf ZIP contains only the main source, referenced images and table
 inputs, references, notes, and its upload guide. It does not need the large
