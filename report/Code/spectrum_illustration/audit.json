@@ -1,0 +1,7 @@
+{
+  "schematic": true,
+  "seed": "deterministic analytic spectrum",
+  "n": 50,
+  "corrected_modes": 8,
+  "tau": 0.8
+}

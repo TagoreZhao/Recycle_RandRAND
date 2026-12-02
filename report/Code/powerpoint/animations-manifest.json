@@ -1,0 +1,14 @@
+{
+  "filename": "01-uiuc-theme-animations.zip",
+  "sha256": "4bdf03d2fb0dfa01a32e7b9ddb67fa905114cc3e7cba90937816c0db4ba71108",
+  "bytes": 9691602,
+  "files": [
+    "README.md",
+    "gp_animation.gif",
+    "latitude_banding.gif",
+    "pde_solution.gif",
+    "placements.json",
+    "portfolio_animation.gif",
+    "preview.html"
+  ]
+}

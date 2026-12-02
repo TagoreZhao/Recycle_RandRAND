@@ -1,0 +1,80 @@
+[
+  {
+    "source": "/home/tagore_unix/repos/RandRAND/experiments/plotting/report/generate_figures.py",
+    "copy": "original/randrand_style_reference.py",
+    "sha256": "14efe0387e49d05127d2e2e365f3b22140eb407955bfaab58293e54285f90a82",
+    "bytes": 23783
+  },
+  {
+    "source": "/home/tagore_unix/repos/Preconditioner_Recycle/report/ball_surface/benchmark_final/run_config.json",
+    "copy": "data/ball_surface/run_config.json",
+    "sha256": "4713d33b634062a5b201256faa18f2bca2aabdea5c069d4e122e8e9f6604cd41",
+    "bytes": 2161
+  },
+  {
+    "source": "/home/tagore_unix/repos/Preconditioner_Recycle/report/ball_surface/benchmark_final/paper_summary_table.csv",
+    "copy": "data/ball_surface/paper_summary_table.csv",
+    "sha256": "6ff904667e3bc1deab129a5444d3d2966e4efcd5b04e0c1b8241fb0f0cf5fd0d",
+    "bytes": 1244
+  },
+  {
+    "source": "/home/tagore_unix/repos/Preconditioner_Recycle/report/ball_surface/make_paper_summary_table.m",
+    "copy": "original/ball_surface_summary.m",
+    "sha256": "a34c41f4d9c7d03c1a9205c79c7d86d05a8f9193c5c604c2d3946e144b20dba0",
+    "bytes": 1631
+  },
+  {
+    "source": "/home/tagore_unix/repos/Preconditioner_Recycle/report/ball_surface/run_benchmark.m",
+    "copy": "original/ball_surface_benchmark.m",
+    "sha256": "3d89b712f79971dffb675f9a8746bb99c4a0751ac96a65602ebd6773e37b9c54",
+    "bytes": 21175
+  },
+  {
+    "source": "/home/tagore_unix/repos/Preconditioner_Recycle/report/koch_snowflake/benchmark_final/run_config.json",
+    "copy": "data/koch_snowflake/run_config.json",
+    "sha256": "f0e30c6eb218da1c88305081d4430525ddcef075221cef8f3fcc259f470d6395",
+    "bytes": 2270
+  },
+  {
+    "source": "/home/tagore_unix/repos/Preconditioner_Recycle/report/koch_snowflake/benchmark_final/paper_summary_table.csv",
+    "copy": "data/koch_snowflake/paper_summary_table.csv",
+    "sha256": "8c0177acf7377fae0d3fd431ab2ef618e51a48b62e25509c7c7688a65e08c3d7",
+    "bytes": 1229
+  },
+  {
+    "source": "/home/tagore_unix/repos/Preconditioner_Recycle/report/koch_snowflake/make_paper_summary_table.m",
+    "copy": "original/koch_snowflake_summary.m",
+    "sha256": "a34c41f4d9c7d03c1a9205c79c7d86d05a8f9193c5c604c2d3946e144b20dba0",
+    "bytes": 1631
+  },
+  {
+    "source": "/home/tagore_unix/repos/Preconditioner_Recycle/report/koch_snowflake/run_benchmark.m",
+    "copy": "original/koch_snowflake_benchmark.m",
+    "sha256": "09ab36ef71b7367381b63970807965c67cf77268ae577ff0838102442ae7e2c0",
+    "bytes": 21733
+  },
+  {
+    "source": "/home/tagore_unix/repos/Preconditioner_Recycle/report/naca0012/benchmark_final/run_config.json",
+    "copy": "data/naca0012/run_config.json",
+    "sha256": "ddb44f21fdae1b6ed927247f253fa06223d55389e18544027e318bf6d4e5dc80",
+    "bytes": 2098
+  },
+  {
+    "source": "/home/tagore_unix/repos/Preconditioner_Recycle/report/naca0012/benchmark_final/paper_summary_table.csv",
+    "copy": "data/naca0012/paper_summary_table.csv",
+    "sha256": "0f93cbc3f4722d0252376cc06362b98b8e0cb8e826657b1e311baf66fc1c54fa",
+    "bytes": 730
+  },
+  {
+    "source": "/home/tagore_unix/repos/Preconditioner_Recycle/report/naca0012/make_paper_summary_table.m",
+    "copy": "original/naca0012_summary.m",
+    "sha256": "a34c41f4d9c7d03c1a9205c79c7d86d05a8f9193c5c604c2d3946e144b20dba0",
+    "bytes": 1631
+  },
+  {
+    "source": "/home/tagore_unix/repos/Preconditioner_Recycle/report/naca0012/run_benchmark.m",
+    "copy": "original/naca0012_benchmark.m",
+    "sha256": "111289cfad9cbc7d4059d452ac119e34df9035338f82cda83bfa1575d23ff217",
+    "bytes": 21805
+  }
+]

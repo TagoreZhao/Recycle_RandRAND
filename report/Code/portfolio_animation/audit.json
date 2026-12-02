@@ -1,0 +1,10 @@
+{
+  "n_assets": 512,
+  "cached_states": 168,
+  "frames": 45,
+  "physical_scale": "checkpoint variable_scale * state_after.v",
+  "max_error_against_cached_maximum_weight": 0.0,
+  "display": "all assets; signed weights; fixed symmetric-log normalization",
+  "context_only": true,
+  "new_optimizer_runs": 0
+}

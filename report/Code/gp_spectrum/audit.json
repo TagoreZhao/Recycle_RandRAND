@@ -1,0 +1,30 @@
+{
+  "snapshot": "final",
+  "ideal_deflation": true,
+  "ranges": {
+    "Asmallest_abs": [
+      0.045810628233409,
+      0.0458106282335019
+    ],
+    "defl_largesmallest_abs": [
+      0.045810628233409,
+      0.0458106282335019
+    ],
+    "defl_smallsmallest_abs": [
+      0.0458106282334167,
+      0.0458106282336663
+    ],
+    "Alargest_abs": [
+      0.045877482858618,
+      265.386279142053
+    ],
+    "defl_largelargest_abs": [
+      0.045877482858618,
+      0.5
+    ],
+    "defl_smalllargest_abs": [
+      0.046110383380423,
+      265.386279142053
+    ]
+  }
+}

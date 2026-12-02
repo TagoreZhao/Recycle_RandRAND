@@ -1,0 +1,140 @@
+[
+  {
+    "source": "/home/tagore_unix/repos/RandRAND/experiments/plotting/report/generate_figures.py",
+    "copy": "original/randrand_style_reference.py",
+    "sha256": "14efe0387e49d05127d2e2e365f3b22140eb407955bfaab58293e54285f90a82",
+    "bytes": 23783
+  },
+  {
+    "source": "/home/tagore_unix/repos/Preconditioner_Recycle/report/ball_surface/ablation_mesh_refine/ablation_all_stats.mat",
+    "copy": "data/ablation_all_stats.mat",
+    "sha256": "4ac840e0b0b958e6f25f790641a9c8386f59b082bcfee6337f19dc7e40d45c20",
+    "bytes": 98568
+  },
+  {
+    "source": "/home/tagore_unix/repos/Preconditioner_Recycle/report/ball_surface/ablation_mesh_refine/make_ablation_paper.m",
+    "copy": "original/make_ablation_paper.m",
+    "sha256": "2e1db72dd3d82cfcb77abc3ca912f8f2113d6f61c60a9cd4f84cd82a8964b909",
+    "bytes": 5676
+  },
+  {
+    "source": "/home/tagore_unix/repos/Preconditioner_Recycle/report/ball_surface/ablation_mesh_refine/h0_0.035/chol_solver_iterations.csv",
+    "copy": "data/h0_0.035/chol_solver_iterations.csv",
+    "sha256": "0b91fe7fda71eebaa9dd35782f98c2493826c463af813f99b2846faf762dbe68",
+    "bytes": 391
+  },
+  {
+    "source": "/home/tagore_unix/repos/Preconditioner_Recycle/report/ball_surface/ablation_mesh_refine/h0_0.035/ichol_solver_iterations.csv",
+    "copy": "data/h0_0.035/ichol_solver_iterations.csv",
+    "sha256": "1c1550361a0618fcbcfb1c021d7e6c74215678a9e35580fccb064013c2128ada",
+    "bytes": 396
+  },
+  {
+    "source": "/home/tagore_unix/repos/Preconditioner_Recycle/report/ball_surface/ablation_mesh_refine/h0_0.035/two_level_sketch_tent_chebychev_solver_iterations.csv",
+    "copy": "data/h0_0.035/two_level_sketch_tent_chebychev_solver_iterations.csv",
+    "sha256": "e6fbb5d72804b9af1ff28996f8d2a2608942374669d1bb9de0d400b663a4ac64",
+    "bytes": 297
+  },
+  {
+    "source": "/home/tagore_unix/repos/Preconditioner_Recycle/report/ball_surface/ablation_mesh_refine/h0_0.035/amg_solver_iterations.csv",
+    "copy": "data/h0_0.035/amg_solver_iterations.csv",
+    "sha256": "6086f452ce7b0de9b4f296fb9217dcae34f02161c1ca3c98893f33f9599a1717",
+    "bytes": 297
+  },
+  {
+    "source": "/home/tagore_unix/repos/Preconditioner_Recycle/report/ball_surface/ablation_mesh_refine/h0_0.07/chol_solver_iterations.csv",
+    "copy": "data/h0_0.07/chol_solver_iterations.csv",
+    "sha256": "3d37c36eb24eff681a87b4189261e9470c4c92e2acdb8ce2858d95207f692af9",
+    "bytes": 390
+  },
+  {
+    "source": "/home/tagore_unix/repos/Preconditioner_Recycle/report/ball_surface/ablation_mesh_refine/h0_0.07/ichol_solver_iterations.csv",
+    "copy": "data/h0_0.07/ichol_solver_iterations.csv",
+    "sha256": "0d6038fe5684651b4609aaac6834e654fe5ceb11c0ec081d52c24613f7a4d6da",
+    "bytes": 298
+  },
+  {
+    "source": "/home/tagore_unix/repos/Preconditioner_Recycle/report/ball_surface/ablation_mesh_refine/h0_0.07/two_level_sketch_tent_chebychev_solver_iterations.csv",
+    "copy": "data/h0_0.07/two_level_sketch_tent_chebychev_solver_iterations.csv",
+    "sha256": "8931319e82fd2ea765ef1914a5baa37b199b68494be61ba8697acec4847fe66e",
+    "bytes": 297
+  },
+  {
+    "source": "/home/tagore_unix/repos/Preconditioner_Recycle/report/ball_surface/ablation_mesh_refine/h0_0.07/amg_solver_iterations.csv",
+    "copy": "data/h0_0.07/amg_solver_iterations.csv",
+    "sha256": "74d6bab80ab13514742a13e548fedfd7355a794dab6323f47da56c9e2d68d807",
+    "bytes": 297
+  },
+  {
+    "source": "/home/tagore_unix/repos/Preconditioner_Recycle/report/ball_surface/ablation_mesh_refine/h0_0.15/chol_solver_iterations.csv",
+    "copy": "data/h0_0.15/chol_solver_iterations.csv",
+    "sha256": "eb3f54810cb0ba5f8f006b34164f1c676bb6b5974613c56c99a4f5c4a539ac9a",
+    "bytes": 389
+  },
+  {
+    "source": "/home/tagore_unix/repos/Preconditioner_Recycle/report/ball_surface/ablation_mesh_refine/h0_0.15/ichol_solver_iterations.csv",
+    "copy": "data/h0_0.15/ichol_solver_iterations.csv",
+    "sha256": "b0ab2fd0bb54743a6b3c9c0bbc1a497dc3ab2dbbcea1738e3537951c199d2268",
+    "bytes": 297
+  },
+  {
+    "source": "/home/tagore_unix/repos/Preconditioner_Recycle/report/ball_surface/ablation_mesh_refine/h0_0.15/two_level_sketch_tent_chebychev_solver_iterations.csv",
+    "copy": "data/h0_0.15/two_level_sketch_tent_chebychev_solver_iterations.csv",
+    "sha256": "fa5450cb6d34e0ed33c9b0fa3e2fa7db98c977433d18ab4901e47acba850ca56",
+    "bytes": 297
+  },
+  {
+    "source": "/home/tagore_unix/repos/Preconditioner_Recycle/report/ball_surface/ablation_mesh_refine/h0_0.15/amg_solver_iterations.csv",
+    "copy": "data/h0_0.15/amg_solver_iterations.csv",
+    "sha256": "350a57ee5936221ffc190d1f973f2742c4954262282c51035c21f41347adb8fa",
+    "bytes": 198
+  },
+  {
+    "source": "/home/tagore_unix/repos/Preconditioner_Recycle/report/ball_surface/ablation_mesh_refine/h0_0.1/chol_solver_iterations.csv",
+    "copy": "data/h0_0.1/chol_solver_iterations.csv",
+    "sha256": "467bb2eb62f696e29c72576c38ad508d74783fffd5c260992b4ec64048c13b7f",
+    "bytes": 390
+  },
+  {
+    "source": "/home/tagore_unix/repos/Preconditioner_Recycle/report/ball_surface/ablation_mesh_refine/h0_0.1/ichol_solver_iterations.csv",
+    "copy": "data/h0_0.1/ichol_solver_iterations.csv",
+    "sha256": "864ed120c7826649cdc599c004435fe7f95373c282161149e4ed8af7c37d15c9",
+    "bytes": 297
+  },
+  {
+    "source": "/home/tagore_unix/repos/Preconditioner_Recycle/report/ball_surface/ablation_mesh_refine/h0_0.1/two_level_sketch_tent_chebychev_solver_iterations.csv",
+    "copy": "data/h0_0.1/two_level_sketch_tent_chebychev_solver_iterations.csv",
+    "sha256": "42dc3b538aa6178b6a2fcc41b137f6a0e09a806c86694b0a0e5b91244251e86e",
+    "bytes": 297
+  },
+  {
+    "source": "/home/tagore_unix/repos/Preconditioner_Recycle/report/ball_surface/ablation_mesh_refine/h0_0.1/amg_solver_iterations.csv",
+    "copy": "data/h0_0.1/amg_solver_iterations.csv",
+    "sha256": "9fe88e3c9bf05e0c767ef5a65930d331e55dbc2f2a4ac66cceffd3e81b2d6ff3",
+    "bytes": 297
+  },
+  {
+    "source": "/home/tagore_unix/repos/Preconditioner_Recycle/report/ball_surface/ablation_mesh_refine/h0_0.05/chol_solver_iterations.csv",
+    "copy": "data/h0_0.05/chol_solver_iterations.csv",
+    "sha256": "f56b9ade37f045eb50d7754efb63ca021f8cffb30d021c2dec24ca3493c3f9bd",
+    "bytes": 391
+  },
+  {
+    "source": "/home/tagore_unix/repos/Preconditioner_Recycle/report/ball_surface/ablation_mesh_refine/h0_0.05/ichol_solver_iterations.csv",
+    "copy": "data/h0_0.05/ichol_solver_iterations.csv",
+    "sha256": "6bdfa52b3b7a185937ea2d909ed76d30efdbaa1a99fe0c6e41905faaa2a23cfe",
+    "bytes": 396
+  },
+  {
+    "source": "/home/tagore_unix/repos/Preconditioner_Recycle/report/ball_surface/ablation_mesh_refine/h0_0.05/two_level_sketch_tent_chebychev_solver_iterations.csv",
+    "copy": "data/h0_0.05/two_level_sketch_tent_chebychev_solver_iterations.csv",
+    "sha256": "07dfc448b2c659f990462ab79daef43ece0ba151f5c0ef535017aa0a5e432c18",
+    "bytes": 297
+  },
+  {
+    "source": "/home/tagore_unix/repos/Preconditioner_Recycle/report/ball_surface/ablation_mesh_refine/h0_0.05/amg_solver_iterations.csv",
+    "copy": "data/h0_0.05/amg_solver_iterations.csv",
+    "sha256": "48b4a76b1de25cead041b179149b64bd1dfe94a209f3e46268d7a2d12121b964",
+    "bytes": 297
+  }
+]

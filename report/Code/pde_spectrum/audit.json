@@ -1,0 +1,112 @@
+{
+  "full_spectra": true,
+  "N": 7446,
+  "plot_order": "descending",
+  "display_scaling": "none; actual eigenvalues of A and E^(1/2) A E^(1/2)",
+  "methods": [
+    "Unpreconditioned",
+    "Randomized Range Deflation"
+  ],
+  "generation": {
+    "N": 7446,
+    "time": 1,
+    "dt": 1,
+    "coefficient": "latitude_banding, contrast=60, minimum=1",
+    "seed": 20261202,
+    "rng": "NumPy default_rng (PCG64)",
+    "small_rank": 500,
+    "large_rank": 500,
+    "range_rounds": 4,
+    "tau": 38.28443244390232,
+    "tau_selection": "median unpreconditioned eigenvalue",
+    "basis": "orth([orth(A^(-q) Omega_small), orth(A^q Omega_large)])",
+    "deflation": "E = I - ZZ^T + tau Z (Z^T A Z)^(-1) Z^T",
+    "symmetric_operator": "E^(1/2) A E^(1/2)",
+    "full_spectra": true,
+    "condition_original": 72779.1536896879,
+    "condition_deflated": 30.72309223488291,
+    "basis_orthogonality_error": 1.9206449801420628e-14,
+    "cached_eigenpair_checks": [
+      {
+        "file": "eigsA_k500.mat",
+        "tested_indices": [
+          0,
+          250,
+          500
+        ],
+        "relative_eigenpair_residuals": [
+          0.5727164809227558,
+          8.369883916815255,
+          8.218695154710769
+        ],
+        "compatible_with_this_operator": false
+      },
+      {
+        "file": "eigsA_large_k500.mat",
+        "tested_indices": [
+          0,
+          250,
+          499
+        ],
+        "relative_eigenpair_residuals": [
+          6.814491153528373,
+          6.693006737600637,
+          6.551448131104757
+        ],
+        "compatible_with_this_operator": false
+      }
+    ],
+    "validation": [
+      {
+        "operator": "original",
+        "tail": "small",
+        "relative_residuals": [
+          8.000606874738626e-12,
+          4.0917877148659294e-13,
+          2.68802597469595e-11,
+          1.2363852651960443e-11
+        ],
+        "relative_full_spectrum_agreement": 8.147783460891628e-12
+      },
+      {
+        "operator": "original",
+        "tail": "large",
+        "relative_residuals": [
+          6.744862568937031e-12,
+          1.441037529848005e-13,
+          4.242781551868858e-15,
+          2.3310507133825817e-15
+        ],
+        "relative_full_spectrum_agreement": 5.00271505307195e-15
+      },
+      {
+        "operator": "deflated",
+        "tail": "small",
+        "relative_residuals": [
+          1.2664253576234004e-13,
+          1.6520791491719365e-13,
+          1.4247926197924408e-13,
+          1.7753283200073776e-11
+        ],
+        "relative_full_spectrum_agreement": 1.97313375007538e-14
+      },
+      {
+        "operator": "deflated",
+        "tail": "large",
+        "relative_residuals": [
+          7.465871029352418e-11,
+          1.7922654658073693e-14,
+          1.816933040520048e-15,
+          3.805305675511928e-15
+        ],
+        "relative_full_spectrum_agreement": 7.1571667821419e-15
+      }
+    ],
+    "new_diagnostics": "single current-operator illustration targeting BOTH tails; no recycling benchmark rerun",
+    "elapsed_seconds": 26.36548907798715,
+    "generation_code_sha256": {
+      "generate.py": "9729e8ba6fa93caf4571a6a7d4fac77ade6c2bb964aac5a4ed0c7e30d427617e",
+      "sphere_model.py": "53e178cf90e69d6d6adcbecab971a5cbccd88dc2324bf6b1127e2d3a731a777d"
+    }
+  }
+}

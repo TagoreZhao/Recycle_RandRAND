@@ -1,0 +1,44 @@
+{
+  "unchanged_copied_inputs": 435,
+  "case_iterations": "all four traces match cached counts and means",
+  "long_time": "all four traces match cached counts and means",
+  "contrast": "CSV means agree with original MATLAB cache",
+  "mesh_refinement": "CSV means agree with original MATLAB cache",
+  "latitude_banding": "all 45 frames match the original coefficient formula; no solve rerun",
+  "gp_animation": "all 30 covariances match cached training hyperparameters",
+  "gp_iterations": "all seven arms retain 270 RHS solves and exact total iteration counts",
+  "portfolio_animation": "all 45 frames are exact physical weights, including signed transient iterates",
+  "pde_solution": {
+    "states": 100,
+    "solves": 99,
+    "seed": 20261201,
+    "max_independently_checked_relative_residual": 1.1850718643673378e-12,
+    "noise_basis": "matches unnormalized cosine modes in copied original MATLAB routine",
+    "rendered_frames": "exact saved nodal states, no temporal interpolation"
+  },
+  "pde_spectrum": {
+    "N": 7446,
+    "full_spectra": true,
+    "basis_rank": 1000,
+    "operator": "E^(1/2) A E^(1/2), reconstructed independently from saved A, Z, H and tau",
+    "condition_original": 72779.1536896879,
+    "condition_deflated": 30.72309223488291,
+    "tail_checks": [
+      {
+        "tail": "small",
+        "max_relative_residual": 3.364180057873021e-12,
+        "full_spectrum_agreement": 1.3660156731291093e-14
+      },
+      {
+        "tail": "large",
+        "max_relative_residual": 3.356674298039922e-11,
+        "full_spectrum_agreement": 4.757850840705101e-15
+      }
+    ]
+  },
+  "contrast_caption": {
+    "source": "original/make_latitude_banding_contrast.m",
+    "step_difference_scaling": "||A_C(t+dt)-A_C(t)|| = dt*(sqrt(C)-1/sqrt(C))*||K_w(t+dt)-K_w(t)||",
+    "amplitude_increases_with_configured_contrast": true
+  }
+}

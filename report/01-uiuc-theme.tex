@@ -1,0 +1,250 @@
+\documentclass[aspectratio=169,11pt]{beamer}
+% UIUC theme adapted from the supplied AnnArbor/wolverine template.
+\usetheme{AnnArbor}
+\usecolortheme{wolverine}
+\usepackage{amsmath,amssymb,booktabs,graphicx,tikz,lmodern}
+\pdfstringdefDisableCommands{\def\translate#1{#1}}
+\usetikzlibrary{arrows.meta,positioning}
+\definecolor{UIUCblue}{RGB}{29,38,57}
+\definecolor{UIUCorange}{RGB}{215,85,54}
+\definecolor{UIUCgray}{RGB}{244,244,244}
+\setbeamercolor{normal text}{fg=UIUCblue,bg=white}
+\setbeamercolor{structure}{fg=UIUCorange}
+\setbeamercolor{frametitle}{fg=white,bg=UIUCblue}
+\setbeamercolor{title}{fg=white,bg=UIUCblue}
+\setbeamercolor{block title}{fg=white,bg=UIUCblue}
+\setbeamercolor{block body}{fg=UIUCblue,bg=UIUCgray}
+\setbeamercolor{alerted text}{fg=UIUCorange}
+\setbeamerfont{frametitle}{size=\large,series=\bfseries}
+\setbeamerfont{title}{size=\LARGE,series=\bfseries}
+\setbeamertemplate{navigation symbols}{}
+\setbeamertemplate{headline}{}
+\setbeamersize{text margin left=7mm,text margin right=7mm}
+\setbeamertemplate{footline}{\leavevmode\hbox{%
+  \begin{beamercolorbox}[wd=.88\paperwidth,ht=3.3ex,dp=1ex,leftskip=7mm]{normal text}
+  \scriptsize Zhao, Yin, Deng, Lan\quad\textcolor{UIUCorange}{|}\quad STAT 527\quad\textcolor{UIUCorange}{|}\quad Recycled RandRAND
+  \end{beamercolorbox}%
+  \begin{beamercolorbox}[wd=.12\paperwidth,ht=3.3ex,dp=1ex,center]{normal text}
+  \scriptsize\insertframenumber\hspace{3mm}\raisebox{-1mm}{\includegraphics[height=4mm]{assets/ilogo.png}}
+  \end{beamercolorbox}}}
+\newcommand{\cond}{\operatorname{cond}_2}
+\newcommand{\range}{\operatorname{range}}
+\newcommand{\orth}{\operatorname{orth}}
+\newcommand{\takeaway}[1]{\par\vspace{3mm}\textcolor{UIUCorange}{\bfseries #1}\par}
+\newcommand{\source}[1]{\par\vspace{2mm}{\scriptsize\color{UIUCblue!75}#1}\par}
+\newcommand{\citeinline}[1]{{\scriptsize\color{UIUCblue!75}(#1)}}
+% The initial build deliberately leaves all visual slots blank.
+\newif\iftextdraft
+\ifdefined\TextDraft\textdrafttrue\else\textdraftfalse\fi
+\newcommand{\plot}[3]{\iftextdraft
+  \fbox{\parbox[c][#3][c]{\dimexpr#2-2\fboxsep-2\fboxrule\relax}{\centering\small Figure reserved}}
+  \else\includegraphics[width=#2,height=#3,keepaspectratio]{assets/#1}\fi}
+% The animated entrypoint uses the same vector Beamer layout with PDF widgets.
+\ifdefined\AnimatedDeck
+  \usepackage{animate}
+  \input{assets/beamer_animation/config.tex}
+  \let\staticplot\plot
+  \renewcommand{\plot}[3]{%
+    \ifcsname animation@#1\endcsname
+      \csname animation@#1\endcsname{#2}{#3}%
+    \else\staticplot{#1}{#2}{#3}\fi}
+\fi
+\title{Recycled Randomized Range Deflation\\for Time-Varying Linear Systems}
+\author[Zhao et al.]{\texorpdfstring{\normalsize Authors: Songlin Zhao, Steven(Zeyue) Yin\\[1mm]
+Emily(Xinyan) Deng, Holly(Wenjie) Lan}{Songlin Zhao, Steven(Zeyue) Yin, Emily(Xinyan) Deng, Holly(Wenjie) Lan}}
+\institute{STAT 527 Course Project\\[2mm]\small Mentored by Oleg Balabanov, Michael Mahoney, and Quyuan Lin}
+\date{December 2026}
+\begin{document}
+% 1 — 20 seconds
+\begin{frame}[plain]
+  \vspace{5mm}\titlepage
+  \vspace{-6mm}\centering\includegraphics[width=37mm]{assets/iwordmark.png}
+\end{frame}
+% 2 — 75 seconds
+\begin{frame}{Many applications require sequences of difficult linear solves}
+\begin{columns}[T,onlytextwidth]
+\column{.32\textwidth}\centering\textbf{PDE simulation}\\[1mm]
+\plot{pde_solution/background_poster.png}{\linewidth}{25mm}\\[1mm]
+{\small Evolving solution $u(t)$}
+\column{.32\textwidth}\centering\textbf{Gaussian processes}\\[1mm]
+\plot{gp_animation/background_poster.png}{\linewidth}{25mm}\\[1mm]
+{\small Learned covariance}
+\column{.32\textwidth}\centering\textbf{Portfolio optimization}\\[1mm]
+\plot{portfolio_animation/background_poster.png}{\linewidth}{25mm}\\[1mm]
+{\small Repeated optimizer solves}
+\end{columns}
+\vspace{5mm}
+\begin{columns}[T,onlytextwidth]
+\column{.48\textwidth}\textbf{Direct:} Cholesky, LU, QR\\
+{\small Dense factorization: $O(n^3)$ work.\\Sparse factorization depends on fill.}
+\column{.48\textwidth}\textbf{Iterative:} CG, MINRES, GMRES\\
+{\small Sparse products cost $O(\mathrm{nnz}(A))$.\\CG convergence depends on conditioning.}
+\end{columns}
+\takeaway{\small Sparse products make iterative solves efficient at $n\sim10^{10}$;\\ill-conditioning can still slow convergence.}
+\source{Solvers: Saad (2003); GP: Rasmussen \& Williams (2006); portfolio: Stellato et al. (2020).}
+\end{frame}
+% 3 — 75 seconds
+\begin{frame}{Preconditioning reshapes the spectrum to accelerate convergence}
+\begin{columns}[T,onlytextwidth]
+\column{.48\textwidth}
+\textbf{Sequence:}\quad $A_jx_j=b_j$,\quad $A_j\succ0$.\\[2mm]
+{\small A \textbf{preconditioner} is an SPD matrix $P_j\approx A_j$.}
+\[
+\widetilde A_j=P_j^{-1/2}A_jP_j^{-1/2},
+\]
+\vspace{-4mm}
+\[\widetilde A_jy_j=P_j^{-1/2}b_j,\qquad x_j=P_j^{-1/2}y_j.\]
+\vspace{-2mm}
+{\small Choose $P_j$ to cluster eigenvalues\\[1.5mm]and reduce $\cond(\widetilde A_j)$.}\\[3mm]
+{\small Inverse; Incomplete Cholesky;\\
+Algebraic Multigrid;\\
+\alert{\textbf{Randomized Range Deflation}}.}
+\column{.49\textwidth}
+\plot{pde_spectrum/plot.pdf}{\linewidth}{46mm}
+\par\vspace{1mm}{\scriptsize Sphere, $n=7446$; 500 modes per tail.}
+\end{columns}
+\takeaway{Deflation corrects a selected spectral subspace.}
+\source{Preconditioning: Saad (2003). Randomized Range Deflation: Balabanov et al. (2025).}
+\end{frame}
+% 4 — 90 seconds
+\begin{frame}{Recycling and refinement challenge standard preconditioners}
+\begin{columns}[T,onlytextwidth]
+\column{.49\textwidth}\textbf{Changing coefficient contrast}\\[1mm]
+\plot{contrast/plot.pdf}{\linewidth}{36mm}\par\vspace{2mm}
+{\small Larger contrast amplifies consecutive changes $\|A_{j+1}-A_j\|$.}
+\column{.49\textwidth}\textbf{Increasing mesh resolution}\\[1mm]
+\plot{mesh_refinement/plot.pdf}{\linewidth}{36mm}\par\vspace{2mm}
+{\small Smaller edges: $n=O(h^{-2})$ on a surface;\\$\cond(A_j)=O(1+\Delta t\,h^{-2})$.}
+\end{columns}
+\takeaway{A stale inverse can deteriorate; a recycled subspace can remain useful.}
+\source{Quasi-uniform meshes, bounded diffusivity: Kamenski et al. (2014); Huang et al. (2021).\\
+Cholesky factor frozen; Incomplete Cholesky and Algebraic Multigrid rebuilt each step.}
+\end{frame}
+% 5 — 85 seconds
+\begin{frame}{Time-varying diffusion produces related SPD systems}
+\vspace{-1mm}
+{\small On the sphere: $\partial_tu=\nabla_{\!\Gamma}\!\cdot(\kappa\nabla_{\!\Gamma}u)+\sigma\dot W$.\\
+Backward Euler--Maruyama: $A_j=M+\Delta tK(t_j)$. \citeinline{Lord et al., 2014}}
+\begin{columns}[T,onlytextwidth]
+\column{.26\textwidth}\centering\textbf{Surface mesh}\\[1mm]
+\plot{sphere_mesh/plot.png}{\linewidth}{26mm}\\[1mm]
+{\scriptsize $N=7446$, $h_0=0.05$}
+\column{.26\textwidth}\centering\textbf{Latitude banding}\\[1mm]
+\plot{latitude_banding/background_poster.png}{\linewidth}{26mm}\\[1mm]
+{\scriptsize Time-varying diffusivity.}
+\column{.44\textwidth}\centering\textbf{PCG iterations}\\[1mm]
+\plot{case_iterations/plot.pdf}{\linewidth}{33mm}
+\end{columns}
+\vspace{2mm}{\small Fixed connectivity $\Rightarrow$ fixed sparsity; coefficients and values change.\\
+$\Delta t=1$, $\sigma=0.3$, 10 noise modes; relative residual tolerance $10^{-8}$.}
+\takeaway{Build the expensive deflation basis once and reuse it.}
+\source{Zhao (2026), supplied report: 99 solves. Closed sphere: $K\succeq0$, $M+\Delta tK\succ0$.}
+\end{frame}
+% 6 — 90 seconds
+\begin{frame}{Reusing the small-mode subspace preserves spectral information}\relax
+{\small First level: $C_j=R_jR_j^\top\approx A_j$,\quad $B_j=R_j^{-1}A_jR_j^{-\top}$.}
+\[
+Z_s^\top Z_s=I,\qquad \range(Z_s)\approx\text{small-mode subspace of }B_s,
+\]
+\vspace{-3mm}
+\[
+E_{\tau,j}=I-Z_sZ_s^\top+\tau Z_s\underbrace{(Z_s^\top B_jZ_s)^{-1}}_{\text{update for current }j}Z_s^\top,
+\quad P_j^{-1}=R_j^{-\top}E_{\tau,j}R_j^{-1}.
+\]
+\vspace{-2mm}
+\begin{center}
+\begin{tikzpicture}[node distance=7mm,box/.style={draw=UIUCblue,fill=UIUCgray,rounded corners,align=center,font=\small,minimum height=10mm},>=Stealth]
+\node[box] (a) {Build $Z_s$ once\\inverse sketch or filter};
+\node[box,right=of a] (b) {Reuse $Z_s$\\update coarse matrix};
+\node[box,right=of b] (c) {Solve with PCG\\monitor iterations};
+\draw[->,thick] (a)--(b);\draw[->,thick] (b)--(c);
+\end{tikzpicture}
+\end{center}
+\vspace{1mm}
+\begin{columns}[T,onlytextwidth]
+\column{.48\textwidth}
+{\small\textbf{Sketching on the Exact Inverse}\\[1mm]
+Apply $B_s^{-1}$ to random vectors, then orthogonalize; small modes dominate.}
+\column{.48\textwidth}
+{\small\textbf{Chebyshev Polynomial Filtering}\\[1mm]
+Filter a sketch using sparse products with $B_s$ to suppress large modes.}
+\end{columns}
+\takeaway{The reusable object is a subspace, rather than individual eigenvectors.}
+\source{Balabanov et al. (2025); Zhao (2026), supplied report. First-level factors and coarse matrices refresh.}
+\end{frame}
+% 7 — 90 seconds
+\begin{frame}{Recycling helps across problems with different spectral targets}
+\begin{columns}[T,onlytextwidth]
+\column{.49\textwidth}\textbf{GP training: recycle large modes}\\[1mm]
+\plot{gp_iterations/plot.pdf}{\linewidth}{40mm}\\[-1mm]
+{\scriptsize CCPP: 3000 training points, 30 states, 9 RHS/state.}
+\column{.47\textwidth}\textbf{SPDE: recycle small modes}\\[2mm]
+{\small Mean PCG iterations across coefficient cases}\\[2mm]
+\iftextdraft\fbox{\parbox[c][24mm][c]{\linewidth}{\centering Table reserved}}
+\else\input{assets/spde_table/summary.tex}\fi\par
+\vspace{2mm}{\small Lowest mean in \alert{\textbf{11 of 13}} settings.\\
+AMG wins two cases; see backup table.}
+\end{columns}
+\takeaway{Which subspace to recycle depends on the problem's spectrum.}
+\source{Zhao (2026), supplied report and GP extension. Independent GP optimizer arms; iterations are not runtime.}
+\end{frame}
+% 8 — 75 seconds
+\begin{frame}{Effective recycling depends on subspace stability}
+\begin{block}{What remains difficult}
+\begin{itemize}
+\item Constructing the small-eigenvalue subspace still costs work.
+\item Subspace drift controls how long recycling remains effective.
+\item A general end-to-end complexity guarantee is still missing.
+\item This method and its experiments use SPD systems.
+\end{itemize}
+\end{block}
+\vspace{3mm}
+\takeaway{Recycle the spectral information that survives matrix changes.}
+\vspace{1mm}{\small The experiments support this strategy; they do not guarantee universal speedup.}
+\end{frame}
+\appendix
+\begin{frame}{References}
+\begin{columns}[T,onlytextwidth]
+\column{.48\textwidth}\small
+\textbf{Zhao (2026).} \emph{Recycle Randomized Range Deflation for Time-Varying Linear Systems}. Supplied report.\\[3mm]
+\textbf{Balabanov et al. (2025).} \emph{Preconditioning via Randomized Range Deflation (RandRAND)}. arXiv:2509.19747.\\[3mm]
+\textbf{Saad (2003).} \emph{Iterative Methods for Sparse Linear Systems}, 2nd ed. SIAM.\\[3mm]
+\textbf{Lord, Powell \& Shardlow (2014).} \emph{An Introduction to Computational Stochastic PDEs}. Cambridge.
+\column{.48\textwidth}\small
+\textbf{Kamenski, Huang \& Xu (2014).} Conditioning of finite element equations with arbitrary anisotropic meshes. \emph{Math. Comp.} 83, 2187--2211.\\[3mm]
+\textbf{Huang, Kamenski \& Lang (2021).} Conditioning of implicit Runge--Kutta integration for FE diffusion equations. \emph{JCAM} 387, 112497.\\[3mm]
+\textbf{Rasmussen \& Williams (2006).} \emph{Gaussian Processes for Machine Learning}. MIT Press.\\[3mm]
+\textbf{Stellato et al. (2020).} OSQP: an operator splitting solver for quadratic programs. \emph{Math. Program. Comput.} 12, 637--672.
+\end{columns}
+\end{frame}
+\begin{frame}{Backup: all SPDE cases, with mean and standard deviation}
+\iftextdraft\fbox{\parbox[c][45mm][c]{\linewidth}{\centering Full table reserved}}
+\else\input{assets/spde_table/full.tex}\fi
+\source{PCG iterations: mean $\pm$ sample standard deviation; bold is the lowest mean. All baselines use the recorded refresh policies.}
+\end{frame}
+\begin{frame}{Backup: the recycled basis remains useful over 600 states}
+\centering\plot{long_time/plot.pdf}{.82\linewidth}{53mm}
+\source{599 solves, $\Delta t=1$. Recycled basis and frozen Cholesky; iChol and AMG rebuilt.}
+\end{frame}
+\begin{frame}{Backup: filtering quality depends on the target operator}
+\plot{subspace_quality/capture.pdf}{\linewidth}{51mm}
+\source{Capture: fraction of 500 target eigenvectors with projection residual $\leq10^{-2}$. Full measured degree sweep shown.}
+\end{frame}
+\begin{frame}{Backup: projection residuals reveal imperfect subspace capture}
+\plot{subspace_quality/residual.pdf}{\linewidth}{51mm}
+\source{Maximum distance of a target eigenvector from the computed subspace. A/B sketches use tentative prolongators of A/B. Nonmonotonic behavior is retained.}
+\end{frame}
+\begin{frame}{Backup: large GP eigenvalues matter more than the noise floor}
+\plot{gp_spectrum/plot.pdf}{\linewidth}{51mm}
+\source{Ideal current-eigenspace deflation diagnostics, not the spectrum of the recycled implementation. Rank 100; $\tau=0.5$.}
+\end{frame}
+\begin{frame}{Backup: latitude bands drift while the mesh stays fixed}
+\plot{latitude_banding/snapshots.png}{\linewidth}{48mm}
+\source{Exact coefficient formula on the saved mesh; common color scale. Animation file: assets/latitude\_banding/animation.gif.}
+\end{frame}
+\begin{frame}{Backup: recycling changes the setup--solve tradeoff}
+\iftextdraft\fbox{\parbox[c][40mm][c]{\linewidth}{\centering Runtime table reserved}}
+\else\input{assets/gp_iterations/runtime.tex}\fi
+\source{Cached CCPP training measurements; diagnostic eigensolves excluded. Independent optimizer arms reach similar final NLML and RMSE.}
+\end{frame}
+\end{document}

@@ -1,0 +1,11 @@
+{
+  "overleaf_zip_sha256": "8486a6588099c1d23f7893021150b113381f5c56062683913f6b539099922d14",
+  "files": 348,
+  "isolated_compile": true,
+  "pages": 16,
+  "latex_issues": [],
+  "text_and_rendered_pages_match_local_pdf": true,
+  "animated_isolated_compile": true,
+  "animated_javascript_objects": 8,
+  "animation_zip_matches_embedded_gifs": true
+}

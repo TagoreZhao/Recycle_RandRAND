@@ -1,0 +1,62 @@
+{
+  "data/source.pdf": {
+    "source": "01-uiuc-theme.pdf",
+    "sha256": "4aa808ad5f037df99fcf782ae816083ca7d5e8b34c9a6c097b3a517dbc294c0b"
+  },
+  "data/source.tex": {
+    "source": "01-uiuc-theme.tex",
+    "sha256": "e8b6a29df4f81cc7e5b180b8f668c679c519201b1a1a426951594f94d295a1e6"
+  },
+  "data/presenter-notes.md": {
+    "source": "presenter-notes.md",
+    "sha256": "e55fc5ba53c1870a5256e3c14ff2bdd4b9ad16c24ac2b53329f7f029e121e8c3"
+  },
+  "data/pde_solution/animation.gif": {
+    "source": "assets/pde_solution/animation.gif",
+    "sha256": "dffc304d2b5baf16c541d3de179480d956305d5c9c1c8e5772b448630ab6b974"
+  },
+  "data/pde_solution/animation.json": {
+    "source": "assets/pde_solution/animation.json",
+    "sha256": "dc1f0f5bb1e2cf7c2e9b9acc01f62e9f03780b09cf60accdf315a4f6558806b5"
+  },
+  "data/pde_solution/background_poster.png": {
+    "source": "assets/pde_solution/background_poster.png",
+    "sha256": "bc63045b9477e6a0423634835cab0ee0426288abe2256c57d6c7c5b586cff914"
+  },
+  "data/gp_animation/animation.gif": {
+    "source": "assets/gp_animation/animation.gif",
+    "sha256": "b3367408b4c721c1170cc7a6ca338b03b8211da121abd8d98886960d7b61eaa4"
+  },
+  "data/gp_animation/animation.json": {
+    "source": "assets/gp_animation/animation.json",
+    "sha256": "0526b7540ba0a021cdecb0ba35afc89f63451dd4ec7fe63f08984435bb1fa998"
+  },
+  "data/gp_animation/background_poster.png": {
+    "source": "assets/gp_animation/background_poster.png",
+    "sha256": "1f1bcf2467014e6c48e40068f6abba7959eecf62fd8a25e29b79d44cbc5f3b90"
+  },
+  "data/portfolio_animation/animation.gif": {
+    "source": "assets/portfolio_animation/animation.gif",
+    "sha256": "15fff8d612b03e1757ea8dc54156ba5c5805442dd25752c6d143a2bbcfcf702a"
+  },
+  "data/portfolio_animation/animation.json": {
+    "source": "assets/portfolio_animation/animation.json",
+    "sha256": "fe9e6cf106aa92966e59df30f23d90640880b17fae248cea5ecaa0cf175e6742"
+  },
+  "data/portfolio_animation/background_poster.png": {
+    "source": "assets/portfolio_animation/background_poster.png",
+    "sha256": "db073d8049460818f6f9843d4f729b117acc952dbac96dac05ef18a6303c83d1"
+  },
+  "data/latitude_banding/animation.gif": {
+    "source": "assets/latitude_banding/animation.gif",
+    "sha256": "30459b879811e4dd6842ff0800b041f245656f97d45faf9f6727891d88af7959"
+  },
+  "data/latitude_banding/animation.json": {
+    "source": "assets/latitude_banding/animation.json",
+    "sha256": "85f4bdd2364c575f2c397306d399940f8adeb75e61e2aee4598267fd91ea7031"
+  },
+  "data/latitude_banding/background_poster.png": {
+    "source": "assets/latitude_banding/background_poster.png",
+    "sha256": "84274646f903ff5ddb80687ac90efa41166a15227c2d92f91f75e3f96082d1dc"
+  }
+}

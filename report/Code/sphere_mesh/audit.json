@@ -1,0 +1,9 @@
+{
+  "N": 7446,
+  "triangles": 14888,
+  "h0": 0.05,
+  "source": "cached production mesh",
+  "inset": "orthographic tangent projection of original front-facing triangles",
+  "inset_triangles": 39,
+  "inset_half_width": 0.11
+}

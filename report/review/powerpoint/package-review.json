@@ -1,0 +1,199 @@
+{
+  "pptx_sha256": "ddaa49b78e3d25d628f6de4c76a034e6d182b0a9620383c12f2854f3c7ea907e",
+  "package": {
+    "xml_parts_parsed": 101,
+    "embedded_gif_parts": [
+      "ppt/media/image3.gif",
+      "ppt/media/image4.gif",
+      "ppt/media/image5.gif",
+      "ppt/media/image9.gif"
+    ],
+    "external_relationships": 0
+  },
+  "slides": [
+    {
+      "slide": 1,
+      "pictures": 1,
+      "notes_present": true,
+      "pictures_inside_slide": true
+    },
+    {
+      "slide": 2,
+      "pictures": 4,
+      "notes_present": true,
+      "pictures_inside_slide": true
+    },
+    {
+      "slide": 3,
+      "pictures": 1,
+      "notes_present": true,
+      "pictures_inside_slide": true
+    },
+    {
+      "slide": 4,
+      "pictures": 1,
+      "notes_present": true,
+      "pictures_inside_slide": true
+    },
+    {
+      "slide": 5,
+      "pictures": 2,
+      "notes_present": true,
+      "pictures_inside_slide": true
+    },
+    {
+      "slide": 6,
+      "pictures": 1,
+      "notes_present": true,
+      "pictures_inside_slide": true
+    },
+    {
+      "slide": 7,
+      "pictures": 1,
+      "notes_present": true,
+      "pictures_inside_slide": true
+    },
+    {
+      "slide": 8,
+      "pictures": 1,
+      "notes_present": true,
+      "pictures_inside_slide": true
+    },
+    {
+      "slide": 9,
+      "pictures": 1,
+      "notes_present": true,
+      "pictures_inside_slide": true
+    },
+    {
+      "slide": 10,
+      "pictures": 1,
+      "notes_present": true,
+      "pictures_inside_slide": true
+    },
+    {
+      "slide": 11,
+      "pictures": 1,
+      "notes_present": true,
+      "pictures_inside_slide": true
+    },
+    {
+      "slide": 12,
+      "pictures": 1,
+      "notes_present": true,
+      "pictures_inside_slide": true
+    },
+    {
+      "slide": 13,
+      "pictures": 1,
+      "notes_present": true,
+      "pictures_inside_slide": true
+    },
+    {
+      "slide": 14,
+      "pictures": 1,
+      "notes_present": true,
+      "pictures_inside_slide": true
+    },
+    {
+      "slide": 15,
+      "pictures": 1,
+      "notes_present": true,
+      "pictures_inside_slide": true
+    },
+    {
+      "slide": 16,
+      "pictures": 1,
+      "notes_present": true,
+      "pictures_inside_slide": true
+    }
+  ],
+  "animations": {
+    "pde_solution": {
+      "source": {
+        "frames": 88,
+        "size": [
+          816,
+          544
+        ],
+        "loop": 0,
+        "duration_ms": 8800
+      },
+      "embedded": {
+        "frames": 88,
+        "size": [
+          540,
+          480
+        ],
+        "loop": 0,
+        "duration_ms": 8800
+      },
+      "cropped_pixels_and_playback_match": true
+    },
+    "gp_animation": {
+      "source": {
+        "frames": 58,
+        "size": [
+          816,
+          544
+        ],
+        "loop": 0,
+        "duration_ms": 5800
+      },
+      "embedded": {
+        "frames": 58,
+        "size": [
+          453,
+          445
+        ],
+        "loop": 0,
+        "duration_ms": 5800
+      },
+      "cropped_pixels_and_playback_match": true
+    },
+    "portfolio_animation": {
+      "source": {
+        "frames": 88,
+        "size": [
+          816,
+          544
+        ],
+        "loop": 0,
+        "duration_ms": 8800
+      },
+      "embedded": {
+        "frames": 70,
+        "size": [
+          548,
+          424
+        ],
+        "loop": 0,
+        "duration_ms": 8800
+      },
+      "cropped_pixels_and_playback_match": true
+    },
+    "latitude_banding": {
+      "source": {
+        "frames": 88,
+        "size": [
+          816,
+          544
+        ],
+        "loop": 0,
+        "duration_ms": 8800
+      },
+      "embedded": {
+        "frames": 88,
+        "size": [
+          540,
+          480
+        ],
+        "loop": 0,
+        "duration_ms": 8800
+      },
+      "cropped_pixels_and_playback_match": true
+    }
+  },
+  "preview_method": "Composited media and positions read from the actual PPTX package",
+  "google_slides_playback_verified": false
+}

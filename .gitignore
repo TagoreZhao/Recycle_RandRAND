@@ -68,3 +68,11 @@ symindefinite/stokes_varvisc_rotor_upgraded/benchmark_varvisc_upgraded/
 symindefinite/stokes_varvisc_rotor_upgraded/benchmark_varvisc_upgraded_smoke/
 symindefinite/stokes_varvisc_rotor_upgraded/benchmark_varvisc_upgraded_dynamic_tau/
 symindefinite/stokes_varvisc_rotor_upgraded/benchmark_varvisc_upgraded_dynamic_tau_smoke/
+
+# Generated four-case benchmark (about 2.5 GB); source routines stay versioned.
+symindefinite/stokes_varvisc_rotor/benchmark_varvisc_augmented_four_cases/
+
+# Windows download metadata and Python bytecode.
+*:Zone.Identifier
+__pycache__/
+*.py[cod]

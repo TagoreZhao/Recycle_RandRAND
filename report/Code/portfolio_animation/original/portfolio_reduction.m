@@ -1,0 +1,26 @@
+function model=portfolio_reduction(R,cfg)
+%PORTFOLIO_REDUCTION Returns -> OSQP Appendix A.4, without financial ridge.
+validateattributes(R,{'double'},{'2d','real','finite','nonempty'});
+[m,p]=size(R); k=cfg.n_factors;
+assert(p==cfg.n_assets&&m>k&&p>k,'portfolio:Dimensions','Insufficient observations/assets for factor rank.');
+means=mean(R,1)'; centered=R-means';
+[~,S,V]=svd(centered,'econ'); sigma=diag(S);
+F=V(:,1:k).*(sigma(1:k)'/sqrt(m-1));
+residual=centered-(centered*V(:,1:k))*V(:,1:k)';
+d=sum(residual.^2,1)'/(m-1); sample_variance=sum(centered.^2,1)'/(m-1);
+assert(all(isfinite(d)&d>=0),'portfolio:Risk','Invalid residual variances; no floor is applied.');
+diagonal_error=norm(sum(F.^2,2)+d-sample_variance)/max(norm(sample_variance),realmin);
+assert(diagonal_error<1e-10,'portfolio:Risk','Factor covariance diagonal mismatch.');
+Qdiag=2*[d;ones(k,1)]; q=[-means/cfg.gamma;zeros(k,1)];
+C=[sparse(F'),-speye(k);ones(1,p),sparse(1,k);speye(p),sparse(p,k)];
+lower=[zeros(k,1);1;zeros(p,1)]; upper=[zeros(k,1);1;ones(p,1)];
+model=struct('schema_version',1,'formulation',"osqp_appendix_A4_eq37", ...
+    'means',means,'F',F,'asset_variance',d,'sample_variance',sample_variance, ...
+    'gamma',cfg.gamma,'Qdiag',Qdiag,'q',q,'C',C,'lower',lower,'upper',upper, ...
+    'sample_count',m,'asset_count',p,'factor_count',k,'covariance_divisor',m-1, ...
+    'return_horizon',cfg.return_horizon,'sigma_returns',sigma, ...
+    'explained_variance',sum(sigma(1:k).^2)/sum(sigma.^2), ...
+    'covariance_diagonal_relative_error',diagonal_error, ...
+    'dimensions',struct('returns',[m,p],'F',[p,k],'C',size(C), ...
+    'saddle',[2*(p+k)+1,2*(p+k)+1],'A',[p+k,p+k+1],'G',[2*(p+k)+1,p+k+1]));
+end

@@ -1,0 +1,1316 @@
+[
+  {
+    "source": "/home/tagore_unix/repos/RandRAND/experiments/plotting/report/generate_figures.py",
+    "copy": "original/randrand_style_reference.py",
+    "sha256": "14efe0387e49d05127d2e2e365f3b22140eb407955bfaab58293e54285f90a82",
+    "bytes": 23783
+  },
+  {
+    "source": "/home/tagore_unix/repos/RandRAND/experiments/portfolio_optimization/huge_stock_market/output/osqp_daily_assets512_factors64_l32_v1/trajectory/checkpoint.mat",
+    "copy": "data/checkpoint.mat",
+    "sha256": "980760297d626aa23d7c72a47449daaea7b55734f0867cc5935e0ff07ebfe4d2",
+    "bytes": 865239
+  },
+  {
+    "source": "/home/tagore_unix/repos/RandRAND/experiments/portfolio_optimization/huge_stock_market/output/osqp_daily_assets512_factors64_l32_v1/model.mat",
+    "copy": "data/model.mat",
+    "sha256": "e4ab6bb9ac1c6b17a85625d3c05384af8808ded3b3e128c62388820d483c7d5a",
+    "bytes": 1550586
+  },
+  {
+    "source": "/home/tagore_unix/repos/RandRAND/experiments/portfolio_optimization/huge_stock_market/output/osqp_daily_assets512_factors64_l32_v1/systems/system_000001.mat",
+    "copy": "data/systems/system_000001.mat",
+    "sha256": "7c6e57e1c487dc1a075a36788a2a90f73f1a5f0ea54fef0f875dd680ef0447e2",
+    "bytes": 111168
+  },
+  {
+    "source": "/home/tagore_unix/repos/RandRAND/experiments/portfolio_optimization/huge_stock_market/output/osqp_daily_assets512_factors64_l32_v1/systems/system_000002.mat",
+    "copy": "data/systems/system_000002.mat",
+    "sha256": "a91bc895824cd02dc78d23e235553c7e0cdb694456bdb0ba4862facdc52c45a4",
+    "bytes": 111168
+  },
+  {
+    "source": "/home/tagore_unix/repos/RandRAND/experiments/portfolio_optimization/huge_stock_market/output/osqp_daily_assets512_factors64_l32_v1/systems/system_000003.mat",
+    "copy": "data/systems/system_000003.mat",
+    "sha256": "5e4412cca45ab0e8a0c135005236aa78daa3ebbe24a30a01926bd334f46fb487",
+    "bytes": 111168
+  },
+  {
+    "source": "/home/tagore_unix/repos/RandRAND/experiments/portfolio_optimization/huge_stock_market/output/osqp_daily_assets512_factors64_l32_v1/systems/system_000004.mat",
+    "copy": "data/systems/system_000004.mat",
+    "sha256": "5363a9b56db03641495de68744078ba6acd89818acc8d707c98c4c4ea922cded",
+    "bytes": 111168
+  },
+  {
+    "source": "/home/tagore_unix/repos/RandRAND/experiments/portfolio_optimization/huge_stock_market/output/osqp_daily_assets512_factors64_l32_v1/systems/system_000005.mat",
+    "copy": "data/systems/system_000005.mat",
+    "sha256": "9533881430b359af22fd47403119bee6af627ec9bb0c3b309d82ff837c058b1b",
+    "bytes": 111168
+  },
+  {
+    "source": "/home/tagore_unix/repos/RandRAND/experiments/portfolio_optimization/huge_stock_market/output/osqp_daily_assets512_factors64_l32_v1/systems/system_000006.mat",
+    "copy": "data/systems/system_000006.mat",
+    "sha256": "e80917eae55978a425c323f06c07e885d1ecbed0d0028163d31ed2a9253fd742",
+    "bytes": 111152
+  },
+  {
+    "source": "/home/tagore_unix/repos/RandRAND/experiments/portfolio_optimization/huge_stock_market/output/osqp_daily_assets512_factors64_l32_v1/systems/system_000007.mat",
+    "copy": "data/systems/system_000007.mat",
+    "sha256": "6de8ff6cbf300a6b30672a66b4909b08a6ce349a146c1967f13d2892918e0330",
+    "bytes": 111160
+  },
+  {
+    "source": "/home/tagore_unix/repos/RandRAND/experiments/portfolio_optimization/huge_stock_market/output/osqp_daily_assets512_factors64_l32_v1/systems/system_000008.mat",
+    "copy": "data/systems/system_000008.mat",
+    "sha256": "592aa47129f101f6f6367411a182b52ceacc8a39913847699c775486ae001e6a",
+    "bytes": 111168
+  },
+  {
+    "source": "/home/tagore_unix/repos/RandRAND/experiments/portfolio_optimization/huge_stock_market/output/osqp_daily_assets512_factors64_l32_v1/systems/system_000009.mat",
+    "copy": "data/systems/system_000009.mat",
+    "sha256": "0bca4859e1033228a5912a9716fd5df748da079c81ca271cbe49236a3bb286c3",
+    "bytes": 111168
+  },
+  {
+    "source": "/home/tagore_unix/repos/RandRAND/experiments/portfolio_optimization/huge_stock_market/output/osqp_daily_assets512_factors64_l32_v1/systems/system_000010.mat",
+    "copy": "data/systems/system_000010.mat",
+    "sha256": "0921368ebae865769917d5e8713ea69050dccc1642ff1440a0cb7888361ccc80",
+    "bytes": 111168
+  },
+  {
+    "source": "/home/tagore_unix/repos/RandRAND/experiments/portfolio_optimization/huge_stock_market/output/osqp_daily_assets512_factors64_l32_v1/systems/system_000011.mat",
+    "copy": "data/systems/system_000011.mat",
+    "sha256": "c4d9fbf35e3a9b79a1788066439338a43637dd47a5465aa9c5b7ee49df2f5395",
+    "bytes": 111168
+  },
+  {
+    "source": "/home/tagore_unix/repos/RandRAND/experiments/portfolio_optimization/huge_stock_market/output/osqp_daily_assets512_factors64_l32_v1/systems/system_000012.mat",
+    "copy": "data/systems/system_000012.mat",
+    "sha256": "21399c3f070c975aee35821936107ae9c7e0bbeb82e8348f2c61d1353f9af87a",
+    "bytes": 111168
+  },
+  {
+    "source": "/home/tagore_unix/repos/RandRAND/experiments/portfolio_optimization/huge_stock_market/output/osqp_daily_assets512_factors64_l32_v1/systems/system_000013.mat",
+    "copy": "data/systems/system_000013.mat",
+    "sha256": "98e67466741c37fa7c9f7970d81b0a9a41a21084593dd93d4e67bf04ec900efe",
+    "bytes": 111168
+  },
+  {
+    "source": "/home/tagore_unix/repos/RandRAND/experiments/portfolio_optimization/huge_stock_market/output/osqp_daily_assets512_factors64_l32_v1/systems/system_000014.mat",
+    "copy": "data/systems/system_000014.mat",
+    "sha256": "81ccb6070b5cd3fbe439332c780e5fdf26f04b5246f79f2626658f4b784b5c09",
+    "bytes": 111168
+  },
+  {
+    "source": "/home/tagore_unix/repos/RandRAND/experiments/portfolio_optimization/huge_stock_market/output/osqp_daily_assets512_factors64_l32_v1/systems/system_000015.mat",
+    "copy": "data/systems/system_000015.mat",
+    "sha256": "ddc896206a6f61460cd1decdf4fb7a6e76f10c0b6cb423ecf5276d5682d365cb",
+    "bytes": 111168
+  },
+  {
+    "source": "/home/tagore_unix/repos/RandRAND/experiments/portfolio_optimization/huge_stock_market/output/osqp_daily_assets512_factors64_l32_v1/systems/system_000016.mat",
+    "copy": "data/systems/system_000016.mat",
+    "sha256": "15bd6826ba90738fbd4d09b22aaf48233993a8229dfd7c6e3fe4c2b1d3a818ad",
+    "bytes": 111168
+  },
+  {
+    "source": "/home/tagore_unix/repos/RandRAND/experiments/portfolio_optimization/huge_stock_market/output/osqp_daily_assets512_factors64_l32_v1/systems/system_000017.mat",
+    "copy": "data/systems/system_000017.mat",
+    "sha256": "7db61072ff974b15734d4135dbec40c5f28d8ffc0bf0ce6fa1185b8d82cc1d0a",
+    "bytes": 111168
+  },
+  {
+    "source": "/home/tagore_unix/repos/RandRAND/experiments/portfolio_optimization/huge_stock_market/output/osqp_daily_assets512_factors64_l32_v1/systems/system_000018.mat",
+    "copy": "data/systems/system_000018.mat",
+    "sha256": "ed93c36287faef0f739e0edda429c9182a92b39a6955d4ddbe7efbfca2ee2dff",
+    "bytes": 111168
+  },
+  {
+    "source": "/home/tagore_unix/repos/RandRAND/experiments/portfolio_optimization/huge_stock_market/output/osqp_daily_assets512_factors64_l32_v1/systems/system_000019.mat",
+    "copy": "data/systems/system_000019.mat",
+    "sha256": "c639eeff92c198ffd8965d8d760e477fd68f18c408d03a5d33084df761e226b1",
+    "bytes": 111168
+  },
+  {
+    "source": "/home/tagore_unix/repos/RandRAND/experiments/portfolio_optimization/huge_stock_market/output/osqp_daily_assets512_factors64_l32_v1/systems/system_000020.mat",
+    "copy": "data/systems/system_000020.mat",
+    "sha256": "12464f7c4cfb9656b66103b32c9b354a8e143c6440e9b12ccdecca9d178fc744",
+    "bytes": 111168
+  },
+  {
+    "source": "/home/tagore_unix/repos/RandRAND/experiments/portfolio_optimization/huge_stock_market/output/osqp_daily_assets512_factors64_l32_v1/systems/system_000021.mat",
+    "copy": "data/systems/system_000021.mat",
+    "sha256": "12fc887c55e3e8bb7b463d75b3ed5992fbe5666e8ad0ca069ccc82a309d785ae",
+    "bytes": 111168
+  },
+  {
+    "source": "/home/tagore_unix/repos/RandRAND/experiments/portfolio_optimization/huge_stock_market/output/osqp_daily_assets512_factors64_l32_v1/systems/system_000022.mat",
+    "copy": "data/systems/system_000022.mat",
+    "sha256": "81219c250ec92c0a247a2a49d555db5441efe50be43e37ef8859aa7053641a3b",
+    "bytes": 111168
+  },
+  {
+    "source": "/home/tagore_unix/repos/RandRAND/experiments/portfolio_optimization/huge_stock_market/output/osqp_daily_assets512_factors64_l32_v1/systems/system_000023.mat",
+    "copy": "data/systems/system_000023.mat",
+    "sha256": "1dda30ee317b7c3e4527122ac906a12b04e9206c0990686dcdeb28f20f041b35",
+    "bytes": 111168
+  },
+  {
+    "source": "/home/tagore_unix/repos/RandRAND/experiments/portfolio_optimization/huge_stock_market/output/osqp_daily_assets512_factors64_l32_v1/systems/system_000024.mat",
+    "copy": "data/systems/system_000024.mat",
+    "sha256": "78612ad8f6903d43c173d03c45648c9be18ebdf0c1b60eb34cc74f9155f200ad",
+    "bytes": 111168
+  },
+  {
+    "source": "/home/tagore_unix/repos/RandRAND/experiments/portfolio_optimization/huge_stock_market/output/osqp_daily_assets512_factors64_l32_v1/systems/system_000025.mat",
+    "copy": "data/systems/system_000025.mat",
+    "sha256": "ae4365bfc43e81be5ec82bd5749651ca3723b757763d83054516fb6f461bd283",
+    "bytes": 111168
+  },
+  {
+    "source": "/home/tagore_unix/repos/RandRAND/experiments/portfolio_optimization/huge_stock_market/output/osqp_daily_assets512_factors64_l32_v1/systems/system_000026.mat",
+    "copy": "data/systems/system_000026.mat",
+    "sha256": "f3ee5c00615b1bf87ea48adddb440a5efb5a4aa59a58c9b1f85956265bbce751",
+    "bytes": 111168
+  },
+  {
+    "source": "/home/tagore_unix/repos/RandRAND/experiments/portfolio_optimization/huge_stock_market/output/osqp_daily_assets512_factors64_l32_v1/systems/system_000027.mat",
+    "copy": "data/systems/system_000027.mat",
+    "sha256": "bb1d642cff8b8da9dc346ee81fbdb79f0139451b8075cb53525055b814d49588",
+    "bytes": 111168
+  },
+  {
+    "source": "/home/tagore_unix/repos/RandRAND/experiments/portfolio_optimization/huge_stock_market/output/osqp_daily_assets512_factors64_l32_v1/systems/system_000028.mat",
+    "copy": "data/systems/system_000028.mat",
+    "sha256": "d9f3ea361233fbf3485c625214d260c823f223c8de07b08fd3a4fd190cbe2397",
+    "bytes": 111168
+  },
+  {
+    "source": "/home/tagore_unix/repos/RandRAND/experiments/portfolio_optimization/huge_stock_market/output/osqp_daily_assets512_factors64_l32_v1/systems/system_000029.mat",
+    "copy": "data/systems/system_000029.mat",
+    "sha256": "bba0eed0bb90d57c11c05a12a972b7ff0929b4fd9d859848185d30da23bdd0f9",
+    "bytes": 111168
+  },
+  {
+    "source": "/home/tagore_unix/repos/RandRAND/experiments/portfolio_optimization/huge_stock_market/output/osqp_daily_assets512_factors64_l32_v1/systems/system_000030.mat",
+    "copy": "data/systems/system_000030.mat",
+    "sha256": "844d3e4a3b2ad17ba1821d16d4e1f01cad9020c2ff331e80d44d80e8eee622e3",
+    "bytes": 111168
+  },
+  {
+    "source": "/home/tagore_unix/repos/RandRAND/experiments/portfolio_optimization/huge_stock_market/output/osqp_daily_assets512_factors64_l32_v1/systems/system_000031.mat",
+    "copy": "data/systems/system_000031.mat",
+    "sha256": "67e514d28dd49857a9c5adbc187e9d81ab1eb24660fd23c3449e133bcfe42c9f",
+    "bytes": 111168
+  },
+  {
+    "source": "/home/tagore_unix/repos/RandRAND/experiments/portfolio_optimization/huge_stock_market/output/osqp_daily_assets512_factors64_l32_v1/systems/system_000032.mat",
+    "copy": "data/systems/system_000032.mat",
+    "sha256": "34302790727134fd7abb668b811b6da9642481f3885378ce93c50442922f8f3b",
+    "bytes": 111168
+  },
+  {
+    "source": "/home/tagore_unix/repos/RandRAND/experiments/portfolio_optimization/huge_stock_market/output/osqp_daily_assets512_factors64_l32_v1/systems/system_000033.mat",
+    "copy": "data/systems/system_000033.mat",
+    "sha256": "50d51ca2d8d1616b1f2c8ce5951ba13efbe6265d042508ac4e4f8e40fe5db64b",
+    "bytes": 111168
+  },
+  {
+    "source": "/home/tagore_unix/repos/RandRAND/experiments/portfolio_optimization/huge_stock_market/output/osqp_daily_assets512_factors64_l32_v1/systems/system_000034.mat",
+    "copy": "data/systems/system_000034.mat",
+    "sha256": "d085366e348e3fe333f05b25eaad9457298cc3f5c03b6bdabd3407effdda733c",
+    "bytes": 111168
+  },
+  {
+    "source": "/home/tagore_unix/repos/RandRAND/experiments/portfolio_optimization/huge_stock_market/output/osqp_daily_assets512_factors64_l32_v1/systems/system_000035.mat",
+    "copy": "data/systems/system_000035.mat",
+    "sha256": "6c94beba8c862e836056b6b4fca2658d6548a603cda35f140abd53da0d555f02",
+    "bytes": 111168
+  },
+  {
+    "source": "/home/tagore_unix/repos/RandRAND/experiments/portfolio_optimization/huge_stock_market/output/osqp_daily_assets512_factors64_l32_v1/systems/system_000036.mat",
+    "copy": "data/systems/system_000036.mat",
+    "sha256": "ba4cd7ac428ad2c81ae66ba6cdea7a3ad935836176a79077800c85ab9c165c7a",
+    "bytes": 111168
+  },
+  {
+    "source": "/home/tagore_unix/repos/RandRAND/experiments/portfolio_optimization/huge_stock_market/output/osqp_daily_assets512_factors64_l32_v1/systems/system_000037.mat",
+    "copy": "data/systems/system_000037.mat",
+    "sha256": "6bc3a37c9ff5976a4ee0e485f4990844772f4aecc9516f5664d7f196e177f2c7",
+    "bytes": 111168
+  },
+  {
+    "source": "/home/tagore_unix/repos/RandRAND/experiments/portfolio_optimization/huge_stock_market/output/osqp_daily_assets512_factors64_l32_v1/systems/system_000038.mat",
+    "copy": "data/systems/system_000038.mat",
+    "sha256": "834885e8411b095b30f606b23ccfce16e11b876b8c3c288bdf11c5cf336debd1",
+    "bytes": 111168
+  },
+  {
+    "source": "/home/tagore_unix/repos/RandRAND/experiments/portfolio_optimization/huge_stock_market/output/osqp_daily_assets512_factors64_l32_v1/systems/system_000039.mat",
+    "copy": "data/systems/system_000039.mat",
+    "sha256": "b4679604db69e539f5e430726b2445edf8f66474abd1d23bf55b08e9e08dbec0",
+    "bytes": 111168
+  },
+  {
+    "source": "/home/tagore_unix/repos/RandRAND/experiments/portfolio_optimization/huge_stock_market/output/osqp_daily_assets512_factors64_l32_v1/systems/system_000040.mat",
+    "copy": "data/systems/system_000040.mat",
+    "sha256": "40976b4d5ce0aa13000c1b952e8d168a3d8a01a85f96778e295ff5e16f26f114",
+    "bytes": 111168
+  },
+  {
+    "source": "/home/tagore_unix/repos/RandRAND/experiments/portfolio_optimization/huge_stock_market/output/osqp_daily_assets512_factors64_l32_v1/systems/system_000041.mat",
+    "copy": "data/systems/system_000041.mat",
+    "sha256": "05066976f2a2acb3679e9c48a620a63bda967e669078dc793ab3706d11364cff",
+    "bytes": 111168
+  },
+  {
+    "source": "/home/tagore_unix/repos/RandRAND/experiments/portfolio_optimization/huge_stock_market/output/osqp_daily_assets512_factors64_l32_v1/systems/system_000042.mat",
+    "copy": "data/systems/system_000042.mat",
+    "sha256": "bd8989c04073703f4d2562ad0fe2c61296d45abfa932ed31f4633f496e5c45c4",
+    "bytes": 111168
+  },
+  {
+    "source": "/home/tagore_unix/repos/RandRAND/experiments/portfolio_optimization/huge_stock_market/output/osqp_daily_assets512_factors64_l32_v1/systems/system_000043.mat",
+    "copy": "data/systems/system_000043.mat",
+    "sha256": "9a69370506084d56c05b7ff91812e2ff0b632c950faa1cd3bd810c2414b222b0",
+    "bytes": 111168
+  },
+  {
+    "source": "/home/tagore_unix/repos/RandRAND/experiments/portfolio_optimization/huge_stock_market/output/osqp_daily_assets512_factors64_l32_v1/systems/system_000044.mat",
+    "copy": "data/systems/system_000044.mat",
+    "sha256": "73b39409ca6ed7e656200b4df41be3e99177ab490110c73b805a9bae3b2a71e6",
+    "bytes": 111168
+  },
+  {
+    "source": "/home/tagore_unix/repos/RandRAND/experiments/portfolio_optimization/huge_stock_market/output/osqp_daily_assets512_factors64_l32_v1/systems/system_000045.mat",
+    "copy": "data/systems/system_000045.mat",
+    "sha256": "4373c7d41c0fb8f539d2ed8b75be284f9c1c52c780c491242d6c2a8043a24270",
+    "bytes": 111168
+  },
+  {
+    "source": "/home/tagore_unix/repos/RandRAND/experiments/portfolio_optimization/huge_stock_market/output/osqp_daily_assets512_factors64_l32_v1/systems/system_000046.mat",
+    "copy": "data/systems/system_000046.mat",
+    "sha256": "48276eabc041f4a93e5bd13b53e9c2459f70470fdc0265dc259119dee668c490",
+    "bytes": 111168
+  },
+  {
+    "source": "/home/tagore_unix/repos/RandRAND/experiments/portfolio_optimization/huge_stock_market/output/osqp_daily_assets512_factors64_l32_v1/systems/system_000047.mat",
+    "copy": "data/systems/system_000047.mat",
+    "sha256": "3359008378016135dfc39bb5001a5a504c04ef418bbe4385d9179033d6104687",
+    "bytes": 111168
+  },
+  {
+    "source": "/home/tagore_unix/repos/RandRAND/experiments/portfolio_optimization/huge_stock_market/output/osqp_daily_assets512_factors64_l32_v1/systems/system_000048.mat",
+    "copy": "data/systems/system_000048.mat",
+    "sha256": "ff3b44df43a3a444438c65250c6f132b00bd913869fa4fee873dbf817e891ef6",
+    "bytes": 111168
+  },
+  {
+    "source": "/home/tagore_unix/repos/RandRAND/experiments/portfolio_optimization/huge_stock_market/output/osqp_daily_assets512_factors64_l32_v1/systems/system_000049.mat",
+    "copy": "data/systems/system_000049.mat",
+    "sha256": "4e4d37003b2892a19f08d1bef271771159d504e92d84cc217c2ba6ec1fdef5a6",
+    "bytes": 111168
+  },
+  {
+    "source": "/home/tagore_unix/repos/RandRAND/experiments/portfolio_optimization/huge_stock_market/output/osqp_daily_assets512_factors64_l32_v1/systems/system_000050.mat",
+    "copy": "data/systems/system_000050.mat",
+    "sha256": "bb3c229446fd87f4dc48cdb4c850cd166067f7c56f4f17102d779e4bf8024bb0",
+    "bytes": 111168
+  },
+  {
+    "source": "/home/tagore_unix/repos/RandRAND/experiments/portfolio_optimization/huge_stock_market/output/osqp_daily_assets512_factors64_l32_v1/systems/system_000051.mat",
+    "copy": "data/systems/system_000051.mat",
+    "sha256": "8eccc0ff63a621162fe7555a8c4de6eb8f50dcf779613a10b96b6ca2d2fbf6c7",
+    "bytes": 111168
+  },
+  {
+    "source": "/home/tagore_unix/repos/RandRAND/experiments/portfolio_optimization/huge_stock_market/output/osqp_daily_assets512_factors64_l32_v1/systems/system_000052.mat",
+    "copy": "data/systems/system_000052.mat",
+    "sha256": "3e5ad04d7006e69542937d994fd1b356090703306c7d968079c907d8c557b6a7",
+    "bytes": 111168
+  },
+  {
+    "source": "/home/tagore_unix/repos/RandRAND/experiments/portfolio_optimization/huge_stock_market/output/osqp_daily_assets512_factors64_l32_v1/systems/system_000053.mat",
+    "copy": "data/systems/system_000053.mat",
+    "sha256": "958e59c1de0271f73aa286129419e49d34eea70d88210342850e9f40cc1a251b",
+    "bytes": 111168
+  },
+  {
+    "source": "/home/tagore_unix/repos/RandRAND/experiments/portfolio_optimization/huge_stock_market/output/osqp_daily_assets512_factors64_l32_v1/systems/system_000054.mat",
+    "copy": "data/systems/system_000054.mat",
+    "sha256": "f1bab40096b352b4dc26f4585fe4eaf045259f9b13d3a82afb51a03bbd621bc0",
+    "bytes": 111168
+  },
+  {
+    "source": "/home/tagore_unix/repos/RandRAND/experiments/portfolio_optimization/huge_stock_market/output/osqp_daily_assets512_factors64_l32_v1/systems/system_000055.mat",
+    "copy": "data/systems/system_000055.mat",
+    "sha256": "7f79bd09197c66022ebcdab5327ece238243134e5cf46c107eefab76ff8d7f98",
+    "bytes": 111168
+  },
+  {
+    "source": "/home/tagore_unix/repos/RandRAND/experiments/portfolio_optimization/huge_stock_market/output/osqp_daily_assets512_factors64_l32_v1/systems/system_000056.mat",
+    "copy": "data/systems/system_000056.mat",
+    "sha256": "843acf3bbf541dc836052ea2879af34f4da7c4e376648b9b64c6d1c6e626cfd1",
+    "bytes": 111168
+  },
+  {
+    "source": "/home/tagore_unix/repos/RandRAND/experiments/portfolio_optimization/huge_stock_market/output/osqp_daily_assets512_factors64_l32_v1/systems/system_000057.mat",
+    "copy": "data/systems/system_000057.mat",
+    "sha256": "76e448bc35ee29ce6792595a2985fe23619304a1cb06648b05ab0d005f75fb1c",
+    "bytes": 111168
+  },
+  {
+    "source": "/home/tagore_unix/repos/RandRAND/experiments/portfolio_optimization/huge_stock_market/output/osqp_daily_assets512_factors64_l32_v1/systems/system_000058.mat",
+    "copy": "data/systems/system_000058.mat",
+    "sha256": "51fb8be83d1541e614f91e1a055c98389ec99364b0cbc6792b0a40cf16bc1459",
+    "bytes": 111168
+  },
+  {
+    "source": "/home/tagore_unix/repos/RandRAND/experiments/portfolio_optimization/huge_stock_market/output/osqp_daily_assets512_factors64_l32_v1/systems/system_000059.mat",
+    "copy": "data/systems/system_000059.mat",
+    "sha256": "8bde3ab504318bbbb021f9acd1ad81e92b48134d54ddcf281363d0a8ecf24374",
+    "bytes": 111168
+  },
+  {
+    "source": "/home/tagore_unix/repos/RandRAND/experiments/portfolio_optimization/huge_stock_market/output/osqp_daily_assets512_factors64_l32_v1/systems/system_000060.mat",
+    "copy": "data/systems/system_000060.mat",
+    "sha256": "600830b438dc9d3626f124cf5b9eaa06575ccb762b4d1d51f47f035b7cc94ef2",
+    "bytes": 111168
+  },
+  {
+    "source": "/home/tagore_unix/repos/RandRAND/experiments/portfolio_optimization/huge_stock_market/output/osqp_daily_assets512_factors64_l32_v1/systems/system_000061.mat",
+    "copy": "data/systems/system_000061.mat",
+    "sha256": "e79996a2b503d101c067858783520a1ee44b99c41f068ed19cf61b95dab84395",
+    "bytes": 111168
+  },
+  {
+    "source": "/home/tagore_unix/repos/RandRAND/experiments/portfolio_optimization/huge_stock_market/output/osqp_daily_assets512_factors64_l32_v1/systems/system_000062.mat",
+    "copy": "data/systems/system_000062.mat",
+    "sha256": "592c488c42946f2a06e7875a91164d51f290a57c079f539e8345688835338500",
+    "bytes": 111168
+  },
+  {
+    "source": "/home/tagore_unix/repos/RandRAND/experiments/portfolio_optimization/huge_stock_market/output/osqp_daily_assets512_factors64_l32_v1/systems/system_000063.mat",
+    "copy": "data/systems/system_000063.mat",
+    "sha256": "c01d5a6a7d785ec0fb5e2024c15082a2271e24c5a642d59cbf98f4715174e39f",
+    "bytes": 111168
+  },
+  {
+    "source": "/home/tagore_unix/repos/RandRAND/experiments/portfolio_optimization/huge_stock_market/output/osqp_daily_assets512_factors64_l32_v1/systems/system_000064.mat",
+    "copy": "data/systems/system_000064.mat",
+    "sha256": "61bcff31b905602e93de16ab7ced2285bba97809a8db20208d495b722a0a1b78",
+    "bytes": 111168
+  },
+  {
+    "source": "/home/tagore_unix/repos/RandRAND/experiments/portfolio_optimization/huge_stock_market/output/osqp_daily_assets512_factors64_l32_v1/systems/system_000065.mat",
+    "copy": "data/systems/system_000065.mat",
+    "sha256": "8d839cd5483e53d301399282b5a707107114df8c0da3595fcbabb2d4fb97724f",
+    "bytes": 111168
+  },
+  {
+    "source": "/home/tagore_unix/repos/RandRAND/experiments/portfolio_optimization/huge_stock_market/output/osqp_daily_assets512_factors64_l32_v1/systems/system_000066.mat",
+    "copy": "data/systems/system_000066.mat",
+    "sha256": "79deba0fe93b5ad6f917d6cec8479bf218cf7f076965a4e282b02ac89a679d48",
+    "bytes": 111168
+  },
+  {
+    "source": "/home/tagore_unix/repos/RandRAND/experiments/portfolio_optimization/huge_stock_market/output/osqp_daily_assets512_factors64_l32_v1/systems/system_000067.mat",
+    "copy": "data/systems/system_000067.mat",
+    "sha256": "7d239b06951c4af97eb952d6909aad8e48b048470355a09fbf07cf5925604083",
+    "bytes": 111168
+  },
+  {
+    "source": "/home/tagore_unix/repos/RandRAND/experiments/portfolio_optimization/huge_stock_market/output/osqp_daily_assets512_factors64_l32_v1/systems/system_000068.mat",
+    "copy": "data/systems/system_000068.mat",
+    "sha256": "777a1059fd5f14046f23a22532c1421af4ce869032c5b6058d950c8582b0390f",
+    "bytes": 111168
+  },
+  {
+    "source": "/home/tagore_unix/repos/RandRAND/experiments/portfolio_optimization/huge_stock_market/output/osqp_daily_assets512_factors64_l32_v1/systems/system_000069.mat",
+    "copy": "data/systems/system_000069.mat",
+    "sha256": "812abb16c180d5e96655cd85f743dda3420b26d7e3901600a1c91090a4adf8a1",
+    "bytes": 111168
+  },
+  {
+    "source": "/home/tagore_unix/repos/RandRAND/experiments/portfolio_optimization/huge_stock_market/output/osqp_daily_assets512_factors64_l32_v1/systems/system_000070.mat",
+    "copy": "data/systems/system_000070.mat",
+    "sha256": "1fade1cf8b89a3d11d48feb6ad3f8b6cbf3c8bb93c2e20decb1d92b13217d8e0",
+    "bytes": 111168
+  },
+  {
+    "source": "/home/tagore_unix/repos/RandRAND/experiments/portfolio_optimization/huge_stock_market/output/osqp_daily_assets512_factors64_l32_v1/systems/system_000071.mat",
+    "copy": "data/systems/system_000071.mat",
+    "sha256": "df70c26e212e72f3f2241f02d7ccaba77e3d2a4449c21ac4126bcf9531ef5cef",
+    "bytes": 111168
+  },
+  {
+    "source": "/home/tagore_unix/repos/RandRAND/experiments/portfolio_optimization/huge_stock_market/output/osqp_daily_assets512_factors64_l32_v1/systems/system_000072.mat",
+    "copy": "data/systems/system_000072.mat",
+    "sha256": "c281f0e6dc5efaa488250b7272d08251d25ef784155f48341b46c03a829f61df",
+    "bytes": 111168
+  },
+  {
+    "source": "/home/tagore_unix/repos/RandRAND/experiments/portfolio_optimization/huge_stock_market/output/osqp_daily_assets512_factors64_l32_v1/systems/system_000073.mat",
+    "copy": "data/systems/system_000073.mat",
+    "sha256": "185d7e9d04ba44a3b23c3b320934e44f8b1792bfcb5c5ab3c5af7e59607634a0",
+    "bytes": 111168
+  },
+  {
+    "source": "/home/tagore_unix/repos/RandRAND/experiments/portfolio_optimization/huge_stock_market/output/osqp_daily_assets512_factors64_l32_v1/systems/system_000074.mat",
+    "copy": "data/systems/system_000074.mat",
+    "sha256": "13a68ac31395894e4112383e71422d84256644c2b499a0782158bc33c850dfd0",
+    "bytes": 111168
+  },
+  {
+    "source": "/home/tagore_unix/repos/RandRAND/experiments/portfolio_optimization/huge_stock_market/output/osqp_daily_assets512_factors64_l32_v1/systems/system_000075.mat",
+    "copy": "data/systems/system_000075.mat",
+    "sha256": "236f65288470c3899ddfc514ba0441de3b8fda4e1fe04488e3c233bc54acad1f",
+    "bytes": 111168
+  },
+  {
+    "source": "/home/tagore_unix/repos/RandRAND/experiments/portfolio_optimization/huge_stock_market/output/osqp_daily_assets512_factors64_l32_v1/systems/system_000076.mat",
+    "copy": "data/systems/system_000076.mat",
+    "sha256": "9c1362246ccd26c41faad360cdac096ff029d2df7d602fe2a60b13616c164f57",
+    "bytes": 111168
+  },
+  {
+    "source": "/home/tagore_unix/repos/RandRAND/experiments/portfolio_optimization/huge_stock_market/output/osqp_daily_assets512_factors64_l32_v1/systems/system_000077.mat",
+    "copy": "data/systems/system_000077.mat",
+    "sha256": "83f51d0d46e42d552978fb8c9f3ef61273cf7ab28ab0d6d3ac10897bdb7176da",
+    "bytes": 111168
+  },
+  {
+    "source": "/home/tagore_unix/repos/RandRAND/experiments/portfolio_optimization/huge_stock_market/output/osqp_daily_assets512_factors64_l32_v1/systems/system_000078.mat",
+    "copy": "data/systems/system_000078.mat",
+    "sha256": "8eeda7d355327c110cf519949f9210a2170276d79d14d4fe592528f6df638ebe",
+    "bytes": 111168
+  },
+  {
+    "source": "/home/tagore_unix/repos/RandRAND/experiments/portfolio_optimization/huge_stock_market/output/osqp_daily_assets512_factors64_l32_v1/systems/system_000079.mat",
+    "copy": "data/systems/system_000079.mat",
+    "sha256": "12ad3c12fb9cd7826af4e604f1f8116e99af71059e075293b2cba587b8a51fb4",
+    "bytes": 111168
+  },
+  {
+    "source": "/home/tagore_unix/repos/RandRAND/experiments/portfolio_optimization/huge_stock_market/output/osqp_daily_assets512_factors64_l32_v1/systems/system_000080.mat",
+    "copy": "data/systems/system_000080.mat",
+    "sha256": "e103d8541c76f2cd0e201b3c94e8e99488b6ffe4996b971f5bd32b1e90d4e87e",
+    "bytes": 111168
+  },
+  {
+    "source": "/home/tagore_unix/repos/RandRAND/experiments/portfolio_optimization/huge_stock_market/output/osqp_daily_assets512_factors64_l32_v1/systems/system_000081.mat",
+    "copy": "data/systems/system_000081.mat",
+    "sha256": "ef15195f8f7c117e772e0ec8441be1bf40a33bb007f710604bfdea3e3c7038ca",
+    "bytes": 111168
+  },
+  {
+    "source": "/home/tagore_unix/repos/RandRAND/experiments/portfolio_optimization/huge_stock_market/output/osqp_daily_assets512_factors64_l32_v1/systems/system_000082.mat",
+    "copy": "data/systems/system_000082.mat",
+    "sha256": "10fd263d7c12ffee2c31f79c8f8fadeca23db696c36661d0cef3147ab2da3daa",
+    "bytes": 111168
+  },
+  {
+    "source": "/home/tagore_unix/repos/RandRAND/experiments/portfolio_optimization/huge_stock_market/output/osqp_daily_assets512_factors64_l32_v1/systems/system_000083.mat",
+    "copy": "data/systems/system_000083.mat",
+    "sha256": "9864b857c90a54992dbee9b73c5c87b63f83ab0956080e963eb7683748df6680",
+    "bytes": 111168
+  },
+  {
+    "source": "/home/tagore_unix/repos/RandRAND/experiments/portfolio_optimization/huge_stock_market/output/osqp_daily_assets512_factors64_l32_v1/systems/system_000084.mat",
+    "copy": "data/systems/system_000084.mat",
+    "sha256": "d3b58a9ea4cf2b1521c20ba2e488635dccc8a8d3c976d9ecc46654a2313e585e",
+    "bytes": 111168
+  },
+  {
+    "source": "/home/tagore_unix/repos/RandRAND/experiments/portfolio_optimization/huge_stock_market/output/osqp_daily_assets512_factors64_l32_v1/systems/system_000085.mat",
+    "copy": "data/systems/system_000085.mat",
+    "sha256": "1223bb47e3d480fdddb9d96c6a4a330c1c64ddbafe6dbff817c7574adf495e8c",
+    "bytes": 111168
+  },
+  {
+    "source": "/home/tagore_unix/repos/RandRAND/experiments/portfolio_optimization/huge_stock_market/output/osqp_daily_assets512_factors64_l32_v1/systems/system_000086.mat",
+    "copy": "data/systems/system_000086.mat",
+    "sha256": "beb3bbc18306c56801f9f3fcdaa173123498c21817b485cd3720d957baa8d73b",
+    "bytes": 111168
+  },
+  {
+    "source": "/home/tagore_unix/repos/RandRAND/experiments/portfolio_optimization/huge_stock_market/output/osqp_daily_assets512_factors64_l32_v1/systems/system_000087.mat",
+    "copy": "data/systems/system_000087.mat",
+    "sha256": "9aab1d6f32be9eb8338444644e90402e437aa4b499d37a02edd148e5d5838162",
+    "bytes": 111168
+  },
+  {
+    "source": "/home/tagore_unix/repos/RandRAND/experiments/portfolio_optimization/huge_stock_market/output/osqp_daily_assets512_factors64_l32_v1/systems/system_000088.mat",
+    "copy": "data/systems/system_000088.mat",
+    "sha256": "be76a4942569636603cab2dd4551a3a87a19ab8cd7de56db8dd853114a46b218",
+    "bytes": 111168
+  },
+  {
+    "source": "/home/tagore_unix/repos/RandRAND/experiments/portfolio_optimization/huge_stock_market/output/osqp_daily_assets512_factors64_l32_v1/systems/system_000089.mat",
+    "copy": "data/systems/system_000089.mat",
+    "sha256": "6945511df81b593630e503958b0cea3035a75161fab13a522aa183a3ee69e5e4",
+    "bytes": 111168
+  },
+  {
+    "source": "/home/tagore_unix/repos/RandRAND/experiments/portfolio_optimization/huge_stock_market/output/osqp_daily_assets512_factors64_l32_v1/systems/system_000090.mat",
+    "copy": "data/systems/system_000090.mat",
+    "sha256": "8e35855d093307f2da9ed0937121be6588c544a23ce716054ec70d799d198a32",
+    "bytes": 111168
+  },
+  {
+    "source": "/home/tagore_unix/repos/RandRAND/experiments/portfolio_optimization/huge_stock_market/output/osqp_daily_assets512_factors64_l32_v1/systems/system_000091.mat",
+    "copy": "data/systems/system_000091.mat",
+    "sha256": "996f3718105d68224f714c0080266b6ac26ce527a2947b07a3c0df24e5d52924",
+    "bytes": 111168
+  },
+  {
+    "source": "/home/tagore_unix/repos/RandRAND/experiments/portfolio_optimization/huge_stock_market/output/osqp_daily_assets512_factors64_l32_v1/systems/system_000092.mat",
+    "copy": "data/systems/system_000092.mat",
+    "sha256": "3dca4616ce371a5b4952abf83a4aed065c9de45d8defa09c64155dddcb1edb7a",
+    "bytes": 111168
+  },
+  {
+    "source": "/home/tagore_unix/repos/RandRAND/experiments/portfolio_optimization/huge_stock_market/output/osqp_daily_assets512_factors64_l32_v1/systems/system_000093.mat",
+    "copy": "data/systems/system_000093.mat",
+    "sha256": "6d829bb791d009829b5a7c77e2dcacbeae4b5f35fa696827c34c089d8d815b66",
+    "bytes": 111168
+  },
+  {
+    "source": "/home/tagore_unix/repos/RandRAND/experiments/portfolio_optimization/huge_stock_market/output/osqp_daily_assets512_factors64_l32_v1/systems/system_000094.mat",
+    "copy": "data/systems/system_000094.mat",
+    "sha256": "3947633f99e60375bda2c178c54808d75c4d3321d016db5244b9272210594e1f",
+    "bytes": 111168
+  },
+  {
+    "source": "/home/tagore_unix/repos/RandRAND/experiments/portfolio_optimization/huge_stock_market/output/osqp_daily_assets512_factors64_l32_v1/systems/system_000095.mat",
+    "copy": "data/systems/system_000095.mat",
+    "sha256": "f36250f0a183866ed0bea4691211a9dc6362ed071682f789a90a524881707cf0",
+    "bytes": 111168
+  },
+  {
+    "source": "/home/tagore_unix/repos/RandRAND/experiments/portfolio_optimization/huge_stock_market/output/osqp_daily_assets512_factors64_l32_v1/systems/system_000096.mat",
+    "copy": "data/systems/system_000096.mat",
+    "sha256": "e27acaf63cd34ee8e1e8a8398e66069254e225323c2cb1976be94260195ab075",
+    "bytes": 111168
+  },
+  {
+    "source": "/home/tagore_unix/repos/RandRAND/experiments/portfolio_optimization/huge_stock_market/output/osqp_daily_assets512_factors64_l32_v1/systems/system_000097.mat",
+    "copy": "data/systems/system_000097.mat",
+    "sha256": "8726b005a14998867ac271cf011595b503157d2f3e5556a7edb143eac4aac458",
+    "bytes": 111168
+  },
+  {
+    "source": "/home/tagore_unix/repos/RandRAND/experiments/portfolio_optimization/huge_stock_market/output/osqp_daily_assets512_factors64_l32_v1/systems/system_000098.mat",
+    "copy": "data/systems/system_000098.mat",
+    "sha256": "90f69b8fdb3e366164853e37e2a0074bb1c5d573971c4b7138f732e724267995",
+    "bytes": 111168
+  },
+  {
+    "source": "/home/tagore_unix/repos/RandRAND/experiments/portfolio_optimization/huge_stock_market/output/osqp_daily_assets512_factors64_l32_v1/systems/system_000099.mat",
+    "copy": "data/systems/system_000099.mat",
+    "sha256": "0af355f5c73774991001925602d1a1e7ec9449bc813a89097c24d5932725e3b6",
+    "bytes": 111168
+  },
+  {
+    "source": "/home/tagore_unix/repos/RandRAND/experiments/portfolio_optimization/huge_stock_market/output/osqp_daily_assets512_factors64_l32_v1/systems/system_000100.mat",
+    "copy": "data/systems/system_000100.mat",
+    "sha256": "42e7c64e7c509f68b0e15ba2b931c3b9655954cfc3fe74a687011f793d4672e6",
+    "bytes": 111168
+  },
+  {
+    "source": "/home/tagore_unix/repos/RandRAND/experiments/portfolio_optimization/huge_stock_market/output/osqp_daily_assets512_factors64_l32_v1/systems/system_000101.mat",
+    "copy": "data/systems/system_000101.mat",
+    "sha256": "a231d754f7d2fb1d48aca205e91364f6548e8066bfa873cdd7738246a72acd01",
+    "bytes": 111168
+  },
+  {
+    "source": "/home/tagore_unix/repos/RandRAND/experiments/portfolio_optimization/huge_stock_market/output/osqp_daily_assets512_factors64_l32_v1/systems/system_000102.mat",
+    "copy": "data/systems/system_000102.mat",
+    "sha256": "22f6e88f02e3676a4a655377ef3d51835c7f8bb670bbc7d6014ed5cb0bedcb55",
+    "bytes": 111168
+  },
+  {
+    "source": "/home/tagore_unix/repos/RandRAND/experiments/portfolio_optimization/huge_stock_market/output/osqp_daily_assets512_factors64_l32_v1/systems/system_000103.mat",
+    "copy": "data/systems/system_000103.mat",
+    "sha256": "454d26ce7865e5213b5773553b6f76fbf9b007ffc2511e164aa6058b33f346c1",
+    "bytes": 111168
+  },
+  {
+    "source": "/home/tagore_unix/repos/RandRAND/experiments/portfolio_optimization/huge_stock_market/output/osqp_daily_assets512_factors64_l32_v1/systems/system_000104.mat",
+    "copy": "data/systems/system_000104.mat",
+    "sha256": "1b913df9cef23f9e98a2ef6e1ba9ee22ff63252021f5cb4efd1ef1507b87f61d",
+    "bytes": 111168
+  },
+  {
+    "source": "/home/tagore_unix/repos/RandRAND/experiments/portfolio_optimization/huge_stock_market/output/osqp_daily_assets512_factors64_l32_v1/systems/system_000105.mat",
+    "copy": "data/systems/system_000105.mat",
+    "sha256": "32dcd2a21c7dd64dd98a471d54be8d577346510e97883919d67d2b657d5e890f",
+    "bytes": 111168
+  },
+  {
+    "source": "/home/tagore_unix/repos/RandRAND/experiments/portfolio_optimization/huge_stock_market/output/osqp_daily_assets512_factors64_l32_v1/systems/system_000106.mat",
+    "copy": "data/systems/system_000106.mat",
+    "sha256": "88588064d5550c0a0b0e85ee5bace95a4f4c23b766107fb346e347047c77b238",
+    "bytes": 111168
+  },
+  {
+    "source": "/home/tagore_unix/repos/RandRAND/experiments/portfolio_optimization/huge_stock_market/output/osqp_daily_assets512_factors64_l32_v1/systems/system_000107.mat",
+    "copy": "data/systems/system_000107.mat",
+    "sha256": "11fe3c4d00a31356a02f4bc3457394023545f48ba151d71572a0949df03bae25",
+    "bytes": 111168
+  },
+  {
+    "source": "/home/tagore_unix/repos/RandRAND/experiments/portfolio_optimization/huge_stock_market/output/osqp_daily_assets512_factors64_l32_v1/systems/system_000108.mat",
+    "copy": "data/systems/system_000108.mat",
+    "sha256": "d6d87c5e8c95d389837ace21626243f8697e073ddf00f6b2cb97b0c692a13446",
+    "bytes": 111168
+  },
+  {
+    "source": "/home/tagore_unix/repos/RandRAND/experiments/portfolio_optimization/huge_stock_market/output/osqp_daily_assets512_factors64_l32_v1/systems/system_000109.mat",
+    "copy": "data/systems/system_000109.mat",
+    "sha256": "9cc42e0c4614ab74286bb3c568cdbba72e565499c55c774169365384c2860a05",
+    "bytes": 111168
+  },
+  {
+    "source": "/home/tagore_unix/repos/RandRAND/experiments/portfolio_optimization/huge_stock_market/output/osqp_daily_assets512_factors64_l32_v1/systems/system_000110.mat",
+    "copy": "data/systems/system_000110.mat",
+    "sha256": "63c37b17bfab8c4e7b33d593c1f3795f41d964e682ac56511c479145b6baa1d6",
+    "bytes": 111168
+  },
+  {
+    "source": "/home/tagore_unix/repos/RandRAND/experiments/portfolio_optimization/huge_stock_market/output/osqp_daily_assets512_factors64_l32_v1/systems/system_000111.mat",
+    "copy": "data/systems/system_000111.mat",
+    "sha256": "73ca2690d01fb1c21f525667356e05cac44799775d530a66d4e138674c6af86c",
+    "bytes": 111168
+  },
+  {
+    "source": "/home/tagore_unix/repos/RandRAND/experiments/portfolio_optimization/huge_stock_market/output/osqp_daily_assets512_factors64_l32_v1/systems/system_000112.mat",
+    "copy": "data/systems/system_000112.mat",
+    "sha256": "bf28b7a591aa9109dd812c724b89764dacb24b0ad7b02727cd3e62a1974b110b",
+    "bytes": 111168
+  },
+  {
+    "source": "/home/tagore_unix/repos/RandRAND/experiments/portfolio_optimization/huge_stock_market/output/osqp_daily_assets512_factors64_l32_v1/systems/system_000113.mat",
+    "copy": "data/systems/system_000113.mat",
+    "sha256": "bb8ca298d402ccd814a34204a1c1b24fdc7b00e92ee504711ae5e1ef0ca93a55",
+    "bytes": 111168
+  },
+  {
+    "source": "/home/tagore_unix/repos/RandRAND/experiments/portfolio_optimization/huge_stock_market/output/osqp_daily_assets512_factors64_l32_v1/systems/system_000114.mat",
+    "copy": "data/systems/system_000114.mat",
+    "sha256": "ac4077e39bcca1761e992de36f2df6bda7cf91a252fc0308c50a098b11d62250",
+    "bytes": 111168
+  },
+  {
+    "source": "/home/tagore_unix/repos/RandRAND/experiments/portfolio_optimization/huge_stock_market/output/osqp_daily_assets512_factors64_l32_v1/systems/system_000115.mat",
+    "copy": "data/systems/system_000115.mat",
+    "sha256": "bc5beec54f73789beafaea96b61b00fcac580fc420869274a16cf4c35656d5f8",
+    "bytes": 111168
+  },
+  {
+    "source": "/home/tagore_unix/repos/RandRAND/experiments/portfolio_optimization/huge_stock_market/output/osqp_daily_assets512_factors64_l32_v1/systems/system_000116.mat",
+    "copy": "data/systems/system_000116.mat",
+    "sha256": "616ab6df619a00c303fd61c2caa9f25dbcd5f830de139bc4647e936b30b61726",
+    "bytes": 111168
+  },
+  {
+    "source": "/home/tagore_unix/repos/RandRAND/experiments/portfolio_optimization/huge_stock_market/output/osqp_daily_assets512_factors64_l32_v1/systems/system_000117.mat",
+    "copy": "data/systems/system_000117.mat",
+    "sha256": "f80b94fb739b5156317634543783beb8c1d649ef4c97e69adaff87e3364bf15f",
+    "bytes": 111168
+  },
+  {
+    "source": "/home/tagore_unix/repos/RandRAND/experiments/portfolio_optimization/huge_stock_market/output/osqp_daily_assets512_factors64_l32_v1/systems/system_000118.mat",
+    "copy": "data/systems/system_000118.mat",
+    "sha256": "fa0a062a11f2c1d07d1d7325ae8f84456723b8b2101df77d756d3fce8bac9d39",
+    "bytes": 111168
+  },
+  {
+    "source": "/home/tagore_unix/repos/RandRAND/experiments/portfolio_optimization/huge_stock_market/output/osqp_daily_assets512_factors64_l32_v1/systems/system_000119.mat",
+    "copy": "data/systems/system_000119.mat",
+    "sha256": "60ad6b7452c7cc0cc95ba2d17e5a745acd6a2123710bb852caebb967deb0c5f4",
+    "bytes": 111168
+  },
+  {
+    "source": "/home/tagore_unix/repos/RandRAND/experiments/portfolio_optimization/huge_stock_market/output/osqp_daily_assets512_factors64_l32_v1/systems/system_000120.mat",
+    "copy": "data/systems/system_000120.mat",
+    "sha256": "88481d18511e0dff4860c4d6a257cefeaf560b7a62d9b96e7378d057b5a9cba8",
+    "bytes": 111168
+  },
+  {
+    "source": "/home/tagore_unix/repos/RandRAND/experiments/portfolio_optimization/huge_stock_market/output/osqp_daily_assets512_factors64_l32_v1/systems/system_000121.mat",
+    "copy": "data/systems/system_000121.mat",
+    "sha256": "63bf86d5ca383191f7fd85d07285654d150c254518639222a1e4ddca8c04d8c1",
+    "bytes": 111168
+  },
+  {
+    "source": "/home/tagore_unix/repos/RandRAND/experiments/portfolio_optimization/huge_stock_market/output/osqp_daily_assets512_factors64_l32_v1/systems/system_000122.mat",
+    "copy": "data/systems/system_000122.mat",
+    "sha256": "1a244332429c0cf7b87aa079788c35cc75e1d35c75c9d31b61cacec4a03e6c74",
+    "bytes": 111168
+  },
+  {
+    "source": "/home/tagore_unix/repos/RandRAND/experiments/portfolio_optimization/huge_stock_market/output/osqp_daily_assets512_factors64_l32_v1/systems/system_000123.mat",
+    "copy": "data/systems/system_000123.mat",
+    "sha256": "a42845a22b7c09f6e1904793d4b2b65b37e039b43b8ccba78019db436e616273",
+    "bytes": 111168
+  },
+  {
+    "source": "/home/tagore_unix/repos/RandRAND/experiments/portfolio_optimization/huge_stock_market/output/osqp_daily_assets512_factors64_l32_v1/systems/system_000124.mat",
+    "copy": "data/systems/system_000124.mat",
+    "sha256": "fbeda08153296783a995a4704551d27dddecd41d3c60b049103332730aac5e5c",
+    "bytes": 111168
+  },
+  {
+    "source": "/home/tagore_unix/repos/RandRAND/experiments/portfolio_optimization/huge_stock_market/output/osqp_daily_assets512_factors64_l32_v1/systems/system_000125.mat",
+    "copy": "data/systems/system_000125.mat",
+    "sha256": "46b4b01b272c27622ba7366ef6d72cc0923dc16b1426791ddbee83ea88af382b",
+    "bytes": 111168
+  },
+  {
+    "source": "/home/tagore_unix/repos/RandRAND/experiments/portfolio_optimization/huge_stock_market/output/osqp_daily_assets512_factors64_l32_v1/systems/system_000126.mat",
+    "copy": "data/systems/system_000126.mat",
+    "sha256": "308b1ab8199944670fba8e4eade8354d568df55bb44657adb652267fcaf11c48",
+    "bytes": 111168
+  },
+  {
+    "source": "/home/tagore_unix/repos/RandRAND/experiments/portfolio_optimization/huge_stock_market/output/osqp_daily_assets512_factors64_l32_v1/systems/system_000127.mat",
+    "copy": "data/systems/system_000127.mat",
+    "sha256": "b46597b937a99e5b21894175f62cf38b6bbf22c13bbae3220c49e102ab676af1",
+    "bytes": 111168
+  },
+  {
+    "source": "/home/tagore_unix/repos/RandRAND/experiments/portfolio_optimization/huge_stock_market/output/osqp_daily_assets512_factors64_l32_v1/systems/system_000128.mat",
+    "copy": "data/systems/system_000128.mat",
+    "sha256": "d3bcf95db9ed1f9555eefa521be57cc6eb3448d460292fecad4f08e254d57200",
+    "bytes": 111168
+  },
+  {
+    "source": "/home/tagore_unix/repos/RandRAND/experiments/portfolio_optimization/huge_stock_market/output/osqp_daily_assets512_factors64_l32_v1/systems/system_000129.mat",
+    "copy": "data/systems/system_000129.mat",
+    "sha256": "e934b901041077b9bbf5cb57eaeb750f61fc5c2e8c7c42fc21b45e7d8a2656bf",
+    "bytes": 111168
+  },
+  {
+    "source": "/home/tagore_unix/repos/RandRAND/experiments/portfolio_optimization/huge_stock_market/output/osqp_daily_assets512_factors64_l32_v1/systems/system_000130.mat",
+    "copy": "data/systems/system_000130.mat",
+    "sha256": "6523b4fca9647c0146c6b5a79e9c46b25530f662f9cef11016ea35c7637cadef",
+    "bytes": 111168
+  },
+  {
+    "source": "/home/tagore_unix/repos/RandRAND/experiments/portfolio_optimization/huge_stock_market/output/osqp_daily_assets512_factors64_l32_v1/systems/system_000131.mat",
+    "copy": "data/systems/system_000131.mat",
+    "sha256": "5012e5421f13a591512b3598bc10098170c200935504e85b09c4d236fe9172a1",
+    "bytes": 111168
+  },
+  {
+    "source": "/home/tagore_unix/repos/RandRAND/experiments/portfolio_optimization/huge_stock_market/output/osqp_daily_assets512_factors64_l32_v1/systems/system_000132.mat",
+    "copy": "data/systems/system_000132.mat",
+    "sha256": "2fd9030801e78874772a8ec01b1564331ffb82161b847d6d74646b9f1494c523",
+    "bytes": 111168
+  },
+  {
+    "source": "/home/tagore_unix/repos/RandRAND/experiments/portfolio_optimization/huge_stock_market/output/osqp_daily_assets512_factors64_l32_v1/systems/system_000133.mat",
+    "copy": "data/systems/system_000133.mat",
+    "sha256": "98bea44910565c1b8611fb9b06a07c429bdfdb1fd621c7413fb8fd1e4dc7da58",
+    "bytes": 111168
+  },
+  {
+    "source": "/home/tagore_unix/repos/RandRAND/experiments/portfolio_optimization/huge_stock_market/output/osqp_daily_assets512_factors64_l32_v1/systems/system_000134.mat",
+    "copy": "data/systems/system_000134.mat",
+    "sha256": "a0965db1023120ffe74052ea8e16f69b52fe8ba9a8898f3323d87ec04cbf21fe",
+    "bytes": 111168
+  },
+  {
+    "source": "/home/tagore_unix/repos/RandRAND/experiments/portfolio_optimization/huge_stock_market/output/osqp_daily_assets512_factors64_l32_v1/systems/system_000135.mat",
+    "copy": "data/systems/system_000135.mat",
+    "sha256": "bc2ea737465f10073279efe13a37abfa61692b1ee242dee1e42093d67c6564b7",
+    "bytes": 111168
+  },
+  {
+    "source": "/home/tagore_unix/repos/RandRAND/experiments/portfolio_optimization/huge_stock_market/output/osqp_daily_assets512_factors64_l32_v1/systems/system_000136.mat",
+    "copy": "data/systems/system_000136.mat",
+    "sha256": "7623597815b6836ffe2bd781d3bf1bc472ab269830dc9061a352f2cd59f20fc3",
+    "bytes": 111168
+  },
+  {
+    "source": "/home/tagore_unix/repos/RandRAND/experiments/portfolio_optimization/huge_stock_market/output/osqp_daily_assets512_factors64_l32_v1/systems/system_000137.mat",
+    "copy": "data/systems/system_000137.mat",
+    "sha256": "ef103a74fb6cc282d845a7014a52a40ed51705dbe2dd06ca0d39086557538be2",
+    "bytes": 111168
+  },
+  {
+    "source": "/home/tagore_unix/repos/RandRAND/experiments/portfolio_optimization/huge_stock_market/output/osqp_daily_assets512_factors64_l32_v1/systems/system_000138.mat",
+    "copy": "data/systems/system_000138.mat",
+    "sha256": "f2122c246543c0efe1d3da93382e54fbd0e7c291c0ae72b1ce79490c6245a72a",
+    "bytes": 111168
+  },
+  {
+    "source": "/home/tagore_unix/repos/RandRAND/experiments/portfolio_optimization/huge_stock_market/output/osqp_daily_assets512_factors64_l32_v1/systems/system_000139.mat",
+    "copy": "data/systems/system_000139.mat",
+    "sha256": "75d0b11a57ccc73bd105588d5ab3e0116d34383235f7a67ed75c0f8f250621dd",
+    "bytes": 111168
+  },
+  {
+    "source": "/home/tagore_unix/repos/RandRAND/experiments/portfolio_optimization/huge_stock_market/output/osqp_daily_assets512_factors64_l32_v1/systems/system_000140.mat",
+    "copy": "data/systems/system_000140.mat",
+    "sha256": "85ff1266a3c29b4379c170778ac70884a88ecd194c659eafb4cc02b832538df9",
+    "bytes": 111168
+  },
+  {
+    "source": "/home/tagore_unix/repos/RandRAND/experiments/portfolio_optimization/huge_stock_market/output/osqp_daily_assets512_factors64_l32_v1/systems/system_000141.mat",
+    "copy": "data/systems/system_000141.mat",
+    "sha256": "caa2e22e55444e8061887cf16193f9abe2968683727580484fb9023199104b9c",
+    "bytes": 111168
+  },
+  {
+    "source": "/home/tagore_unix/repos/RandRAND/experiments/portfolio_optimization/huge_stock_market/output/osqp_daily_assets512_factors64_l32_v1/systems/system_000142.mat",
+    "copy": "data/systems/system_000142.mat",
+    "sha256": "b2c7e414845cc01732dee37e9b08ef1e2b798f282d24ea842187592c402a9266",
+    "bytes": 111168
+  },
+  {
+    "source": "/home/tagore_unix/repos/RandRAND/experiments/portfolio_optimization/huge_stock_market/output/osqp_daily_assets512_factors64_l32_v1/systems/system_000143.mat",
+    "copy": "data/systems/system_000143.mat",
+    "sha256": "49cd1aee3aa3016351dfb73dea6bd1b54a8dd1f5336e68d615e99b9938cf0242",
+    "bytes": 111168
+  },
+  {
+    "source": "/home/tagore_unix/repos/RandRAND/experiments/portfolio_optimization/huge_stock_market/output/osqp_daily_assets512_factors64_l32_v1/systems/system_000144.mat",
+    "copy": "data/systems/system_000144.mat",
+    "sha256": "7a68137d71e4d26f2397d79ec54e36c74bc6923596f00da4dbba20827fea3955",
+    "bytes": 111168
+  },
+  {
+    "source": "/home/tagore_unix/repos/RandRAND/experiments/portfolio_optimization/huge_stock_market/output/osqp_daily_assets512_factors64_l32_v1/systems/system_000145.mat",
+    "copy": "data/systems/system_000145.mat",
+    "sha256": "4a6173a44e1d06da0279bfbcfecfb54965fcf518c726db8e0f13291355db95ac",
+    "bytes": 111168
+  },
+  {
+    "source": "/home/tagore_unix/repos/RandRAND/experiments/portfolio_optimization/huge_stock_market/output/osqp_daily_assets512_factors64_l32_v1/systems/system_000146.mat",
+    "copy": "data/systems/system_000146.mat",
+    "sha256": "000f08038379a0324c8f7a25cf952073f37509b290589709ad8ba093d81e299d",
+    "bytes": 111168
+  },
+  {
+    "source": "/home/tagore_unix/repos/RandRAND/experiments/portfolio_optimization/huge_stock_market/output/osqp_daily_assets512_factors64_l32_v1/systems/system_000147.mat",
+    "copy": "data/systems/system_000147.mat",
+    "sha256": "30cb361939bf5a0ce3b68d19145514998e94b13f7b1b4b629a1570eccce76a55",
+    "bytes": 111168
+  },
+  {
+    "source": "/home/tagore_unix/repos/RandRAND/experiments/portfolio_optimization/huge_stock_market/output/osqp_daily_assets512_factors64_l32_v1/systems/system_000148.mat",
+    "copy": "data/systems/system_000148.mat",
+    "sha256": "24b04e6389313a0ae5d22ee89232c0114b135efd4c4d8a4a3754705f952c73d4",
+    "bytes": 111168
+  },
+  {
+    "source": "/home/tagore_unix/repos/RandRAND/experiments/portfolio_optimization/huge_stock_market/output/osqp_daily_assets512_factors64_l32_v1/systems/system_000149.mat",
+    "copy": "data/systems/system_000149.mat",
+    "sha256": "431f288c099c9f500136bb2f70de5014f38b0a57a621d32842339ddd48c3ba87",
+    "bytes": 111168
+  },
+  {
+    "source": "/home/tagore_unix/repos/RandRAND/experiments/portfolio_optimization/huge_stock_market/output/osqp_daily_assets512_factors64_l32_v1/systems/system_000150.mat",
+    "copy": "data/systems/system_000150.mat",
+    "sha256": "c60641990f801da5810c033ac42e3a27809ab1c126ad38962467fbc77d772cd6",
+    "bytes": 111168
+  },
+  {
+    "source": "/home/tagore_unix/repos/RandRAND/experiments/portfolio_optimization/huge_stock_market/output/osqp_daily_assets512_factors64_l32_v1/systems/system_000151.mat",
+    "copy": "data/systems/system_000151.mat",
+    "sha256": "bce600d0e102c1543ce331bf6f1cefbfc02ea343d32db766395275cf85f3fc6c",
+    "bytes": 111168
+  },
+  {
+    "source": "/home/tagore_unix/repos/RandRAND/experiments/portfolio_optimization/huge_stock_market/output/osqp_daily_assets512_factors64_l32_v1/systems/system_000152.mat",
+    "copy": "data/systems/system_000152.mat",
+    "sha256": "fbd302ac6c10b4ef0e852eb363349756b0afbed76750d9ba5a6040ad5f63bfd9",
+    "bytes": 111168
+  },
+  {
+    "source": "/home/tagore_unix/repos/RandRAND/experiments/portfolio_optimization/huge_stock_market/output/osqp_daily_assets512_factors64_l32_v1/systems/system_000153.mat",
+    "copy": "data/systems/system_000153.mat",
+    "sha256": "b4b545fb0b04d5913131f167f27409734c06cb2a04e557ac65e0f61f279aead0",
+    "bytes": 111168
+  },
+  {
+    "source": "/home/tagore_unix/repos/RandRAND/experiments/portfolio_optimization/huge_stock_market/output/osqp_daily_assets512_factors64_l32_v1/systems/system_000154.mat",
+    "copy": "data/systems/system_000154.mat",
+    "sha256": "769ab76cc45392f46881576c5b409c80481484c3dbe1c5ecf66d5d03f6d60611",
+    "bytes": 111168
+  },
+  {
+    "source": "/home/tagore_unix/repos/RandRAND/experiments/portfolio_optimization/huge_stock_market/output/osqp_daily_assets512_factors64_l32_v1/systems/system_000155.mat",
+    "copy": "data/systems/system_000155.mat",
+    "sha256": "80ec736d8067ad9d43cdb092e7ec2d34e471d81564bcb8ec67ebf74aad43ba0c",
+    "bytes": 111168
+  },
+  {
+    "source": "/home/tagore_unix/repos/RandRAND/experiments/portfolio_optimization/huge_stock_market/output/osqp_daily_assets512_factors64_l32_v1/systems/system_000156.mat",
+    "copy": "data/systems/system_000156.mat",
+    "sha256": "c46423c2a3359b701af71998c09dec3bbc86c4a9ed38529f751add2a3889b3e1",
+    "bytes": 111168
+  },
+  {
+    "source": "/home/tagore_unix/repos/RandRAND/experiments/portfolio_optimization/huge_stock_market/output/osqp_daily_assets512_factors64_l32_v1/systems/system_000157.mat",
+    "copy": "data/systems/system_000157.mat",
+    "sha256": "63bdad6d49c16aa708f861688afb39d5efb3c4466e3af3b249745875992267c7",
+    "bytes": 111168
+  },
+  {
+    "source": "/home/tagore_unix/repos/RandRAND/experiments/portfolio_optimization/huge_stock_market/output/osqp_daily_assets512_factors64_l32_v1/systems/system_000158.mat",
+    "copy": "data/systems/system_000158.mat",
+    "sha256": "bf6ab16d7ca8cad271129db2a277f8c82e4345b755dcdf1fdd38afd0a7ebe72e",
+    "bytes": 111168
+  },
+  {
+    "source": "/home/tagore_unix/repos/RandRAND/experiments/portfolio_optimization/huge_stock_market/output/osqp_daily_assets512_factors64_l32_v1/systems/system_000159.mat",
+    "copy": "data/systems/system_000159.mat",
+    "sha256": "4257aed89d008aff9c622a61a40ad984a1638d700b021c3897e320d5fe883db8",
+    "bytes": 111168
+  },
+  {
+    "source": "/home/tagore_unix/repos/RandRAND/experiments/portfolio_optimization/huge_stock_market/output/osqp_daily_assets512_factors64_l32_v1/systems/system_000160.mat",
+    "copy": "data/systems/system_000160.mat",
+    "sha256": "f77430f942fb04da56b8c65bed57685de6e71431cc4dc9245c7c449e079aa745",
+    "bytes": 111168
+  },
+  {
+    "source": "/home/tagore_unix/repos/RandRAND/experiments/portfolio_optimization/huge_stock_market/output/osqp_daily_assets512_factors64_l32_v1/systems/system_000161.mat",
+    "copy": "data/systems/system_000161.mat",
+    "sha256": "113483d387603cc74f52295fd4e411cc8fb2fa1e673ddfe4f60501abb98f0dc3",
+    "bytes": 111168
+  },
+  {
+    "source": "/home/tagore_unix/repos/RandRAND/experiments/portfolio_optimization/huge_stock_market/output/osqp_daily_assets512_factors64_l32_v1/systems/system_000162.mat",
+    "copy": "data/systems/system_000162.mat",
+    "sha256": "cb5c478b98026a033c2f1e1beb616693655a9d74384b7bc3e86287316c00255e",
+    "bytes": 111168
+  },
+  {
+    "source": "/home/tagore_unix/repos/RandRAND/experiments/portfolio_optimization/huge_stock_market/output/osqp_daily_assets512_factors64_l32_v1/systems/system_000163.mat",
+    "copy": "data/systems/system_000163.mat",
+    "sha256": "3f565350fe0a4867a82ccf70dd082606e774e4df2902bebb6b008b986b6a44ff",
+    "bytes": 111168
+  },
+  {
+    "source": "/home/tagore_unix/repos/RandRAND/experiments/portfolio_optimization/huge_stock_market/output/osqp_daily_assets512_factors64_l32_v1/systems/system_000164.mat",
+    "copy": "data/systems/system_000164.mat",
+    "sha256": "b15a39300bd77acc5d7aa340b0f6ecf7af97059adca608196011bddedef4e2db",
+    "bytes": 111168
+  },
+  {
+    "source": "/home/tagore_unix/repos/RandRAND/experiments/portfolio_optimization/huge_stock_market/output/osqp_daily_assets512_factors64_l32_v1/systems/system_000165.mat",
+    "copy": "data/systems/system_000165.mat",
+    "sha256": "8d90a6eb5fb5abf8aa17eaff05038bda46c793019fe99c17b142cd1495c729d6",
+    "bytes": 111168
+  },
+  {
+    "source": "/home/tagore_unix/repos/RandRAND/experiments/portfolio_optimization/huge_stock_market/output/osqp_daily_assets512_factors64_l32_v1/systems/system_000166.mat",
+    "copy": "data/systems/system_000166.mat",
+    "sha256": "7212a0ee92c170077b8861a76b12000cfa8a1f3e10dd9c0ae28bb7c25949ab0b",
+    "bytes": 111168
+  },
+  {
+    "source": "/home/tagore_unix/repos/RandRAND/experiments/portfolio_optimization/huge_stock_market/output/osqp_daily_assets512_factors64_l32_v1/systems/system_000167.mat",
+    "copy": "data/systems/system_000167.mat",
+    "sha256": "d619ce092404caefdc0244146ca64d02fafd8818bcd1c89292d5614fc553a67d",
+    "bytes": 111168
+  },
+  {
+    "source": "/home/tagore_unix/repos/RandRAND/experiments/portfolio_optimization/huge_stock_market/output/osqp_daily_assets512_factors64_l32_v1/systems/system_000168.mat",
+    "copy": "data/systems/system_000168.mat",
+    "sha256": "5480956fa1c60dd4caefb8f2c25d90bfeab6badf563328343a51ee7468de037f",
+    "bytes": 111160
+  },
+  {
+    "source": "/home/tagore_unix/repos/RandRAND/experiments/portfolio_optimization/huge_stock_market/output/osqp_daily_assets512_factors64_l32_v1/trajectory/history.csv",
+    "copy": "data/history.csv",
+    "sha256": "87647834990831a70e288fe969d7160e5a6f7321f0ff832acb82afe1d121b817",
+    "bytes": 74186
+  },
+  {
+    "source": "/home/tagore_unix/repos/RandRAND/experiments/portfolio_optimization/huge_stock_market/output/osqp_daily_assets512_factors64_l32_v1/report/portfolio_weights.csv",
+    "copy": "data/portfolio_weights.csv",
+    "sha256": "8dd08374fc301e670fb1b8ccd56bd9e713c206e49fd7175ddfa08144175d6e77",
+    "bytes": 17223
+  },
+  {
+    "source": "/home/tagore_unix/repos/RandRAND/experiments/portfolio_optimization/huge_stock_market/output/osqp_daily_assets512_factors64_l32_v1/provenance.json",
+    "copy": "data/provenance.json",
+    "sha256": "c30967cea9b34ff0fd3bb1d737e5b6c149e7de95c8c1865f2ae3197071e1696a",
+    "bytes": 375701
+  },
+  {
+    "source": "/home/tagore_unix/repos/RandRAND/experiments/portfolio_optimization/huge_stock_market/output/osqp_daily_assets512_factors64_l32_v1/settings.json",
+    "copy": "data/settings.json",
+    "sha256": "bf730a004814be6ec8e2149baf4a4b1a7b0c6d10cc5cdb743cb8eef8a6d5c1a7",
+    "bytes": 3564
+  },
+  {
+    "source": "/home/tagore_unix/repos/RandRAND/experiments/portfolio_optimization/huge_stock_market/portfolio_reduction.m",
+    "copy": "original/portfolio_reduction.m",
+    "sha256": "fd8bbb51dd765a22605bea4b3f9d5accd7343525c6f8665e34e5c8288fc0c7e2",
+    "bytes": 1690
+  },
+  {
+    "source": "/home/tagore_unix/repos/RandRAND/experiments/portfolio_optimization/huge_stock_market/portfolio_construction_key_matches.m",
+    "copy": "original/portfolio_construction_key_matches.m",
+    "sha256": "d60f5b5dcb3f5d9530eda65a8281703d21e8c872ac1921b95d3d25156e30ca74",
+    "bytes": 204
+  },
+  {
+    "source": "/home/tagore_unix/repos/RandRAND/experiments/portfolio_optimization/huge_stock_market/prepare_matrix.m",
+    "copy": "original/prepare_matrix.m",
+    "sha256": "f0cc75fa2de478f1fbd1db1f09e3f8e910f487a14c7cd915b4b0cc46cb5a9b74",
+    "bytes": 258
+  },
+  {
+    "source": "/home/tagore_unix/repos/RandRAND/experiments/portfolio_optimization/huge_stock_market/portfolio_matrix_properties.m",
+    "copy": "original/portfolio_matrix_properties.m",
+    "sha256": "cca293d7902c8fa33d62d30bbda28dda567b172f12b4545ec2cf82c025796bba",
+    "bytes": 2476
+  },
+  {
+    "source": "/home/tagore_unix/repos/RandRAND/experiments/portfolio_optimization/huge_stock_market/prepare_reference.m",
+    "copy": "original/prepare_reference.m",
+    "sha256": "4589126db2d075f6567031baf5510fa82a5f34eb8552815eff5e1c96d240b0ca",
+    "bytes": 263
+  },
+  {
+    "source": "/home/tagore_unix/repos/RandRAND/experiments/portfolio_optimization/huge_stock_market/solve_systems.m",
+    "copy": "original/solve_systems.m",
+    "sha256": "7a0a8eca0997a30c43d8c8589ad4c489e0565495ec0f8c270e399967c3d66151",
+    "bytes": 255
+  },
+  {
+    "source": "/home/tagore_unix/repos/RandRAND/experiments/portfolio_optimization/huge_stock_market/portfolio_benchmark_operator.m",
+    "copy": "original/portfolio_benchmark_operator.m",
+    "sha256": "13ce6b384281fc2331ffcf84b4b840e49440ad9537887d93aca1ce975c6eb95d",
+    "bytes": 1353
+  },
+  {
+    "source": "/home/tagore_unix/repos/RandRAND/experiments/portfolio_optimization/huge_stock_market/portfolio_file_hash.m",
+    "copy": "original/portfolio_file_hash.m",
+    "sha256": "748b5592ef3cd0b5789ad63bae62901c3dd71193215256a0a9860b59ae1ed31a",
+    "bytes": 513
+  },
+  {
+    "source": "/home/tagore_unix/repos/RandRAND/experiments/portfolio_optimization/huge_stock_market/portfolio_save.m",
+    "copy": "original/portfolio_save.m",
+    "sha256": "bbf100581d6cfdf0b82ad9d194c64303e1d18989da6fb3ec606dd7ea4f16407c",
+    "bytes": 297
+  },
+  {
+    "source": "/home/tagore_unix/repos/RandRAND/experiments/portfolio_optimization/huge_stock_market/portfolio_report.m",
+    "copy": "original/portfolio_report.m",
+    "sha256": "13a44f9fc79a586549bb10ee2d25b6de99fd373fdc13d932e8038aabd29b5a6e",
+    "bytes": 16108
+  },
+  {
+    "source": "/home/tagore_unix/repos/RandRAND/experiments/portfolio_optimization/huge_stock_market/portfolio_capture.m",
+    "copy": "original/portfolio_capture.m",
+    "sha256": "312591923f5dabb59ceb2feaffd5c5ebe8db4ff05bd58d0d274c0fe420d74c5e",
+    "bytes": 8283
+  },
+  {
+    "source": "/home/tagore_unix/repos/RandRAND/experiments/portfolio_optimization/huge_stock_market/portfolio_verify.m",
+    "copy": "original/portfolio_verify.m",
+    "sha256": "eee202a027d1b3b5d25720aa4267f6a0576d6ad1be76eaba77a0a423d986e266",
+    "bytes": 4369
+  },
+  {
+    "source": "/home/tagore_unix/repos/RandRAND/experiments/portfolio_optimization/huge_stock_market/portfolio_methods.m",
+    "copy": "original/portfolio_methods.m",
+    "sha256": "51df639a9e592bd376570a8d5416d8b53a3797fd28face17e69b0862ca080ab1",
+    "bytes": 502
+  },
+  {
+    "source": "/home/tagore_unix/repos/RandRAND/experiments/portfolio_optimization/huge_stock_market/portfolio_preconditioned_spectrum.m",
+    "copy": "original/portfolio_preconditioned_spectrum.m",
+    "sha256": "eb15a893b81f390bf7474ca66d6217d5fa253debc59b5f8b83c6d7aabab94c28",
+    "bytes": 3341
+  },
+  {
+    "source": "/home/tagore_unix/repos/RandRAND/experiments/portfolio_optimization/huge_stock_market/portfolio_config.m",
+    "copy": "original/portfolio_config.m",
+    "sha256": "a7f68b3541375e1b9514cde3904e3edb1c7deb3892a9398ab37806885e7415ea",
+    "bytes": 10535
+  },
+  {
+    "source": "/home/tagore_unix/repos/RandRAND/experiments/portfolio_optimization/huge_stock_market/construct_preconditioners.m",
+    "copy": "original/construct_preconditioners.m",
+    "sha256": "c86305630fbd7435b44b1404412dca9172ca1db1bd24043fe762bf758117f336",
+    "bytes": 2080
+  },
+  {
+    "source": "/home/tagore_unix/repos/RandRAND/experiments/portfolio_optimization/huge_stock_market/portfolio_plot_legend_block.m",
+    "copy": "original/portfolio_plot_legend_block.m",
+    "sha256": "045f3c9691da43b9ce65c2c8d1deed88dcc5c8682f6c4074a3cd31e8941097a7",
+    "bytes": 831
+  },
+  {
+    "source": "/home/tagore_unix/repos/RandRAND/experiments/portfolio_optimization/huge_stock_market/portfolio_load_reference.m",
+    "copy": "original/portfolio_load_reference.m",
+    "sha256": "d3d18969bc4a83ea232fd057b880f314667f8c39ee3f8aefa06d7e5cab757d47",
+    "bytes": 139
+  },
+  {
+    "source": "/home/tagore_unix/repos/RandRAND/experiments/portfolio_optimization/huge_stock_market/portfolio_load_sketches.m",
+    "copy": "original/portfolio_load_sketches.m",
+    "sha256": "37e8e0f5b2a6904baaab6e4bf53785d86debea8c0acdb686bfa8d806deabb8d7",
+    "bytes": 165
+  },
+  {
+    "source": "/home/tagore_unix/repos/RandRAND/experiments/portfolio_optimization/huge_stock_market/portfolio_operator_context.m",
+    "copy": "original/portfolio_operator_context.m",
+    "sha256": "145a5b1574466f2d6fe47c51c57f5b2f5ef29690dbe22640eee4c8d81cba9ab6",
+    "bytes": 607
+  },
+  {
+    "source": "/home/tagore_unix/repos/RandRAND/experiments/portfolio_optimization/huge_stock_market/export_monitor_config.m",
+    "copy": "original/export_monitor_config.m",
+    "sha256": "b88c947e5073f727b87f0f84989e9555290adbb1f8dfa274dbbeafe0e6cfd0ae",
+    "bytes": 770
+  },
+  {
+    "source": "/home/tagore_unix/repos/RandRAND/experiments/portfolio_optimization/huge_stock_market/portfolio_key_equal.m",
+    "copy": "original/portfolio_key_equal.m",
+    "sha256": "4db08a1cb029ecec3bf22ca4736e525246a1c15f5196e1c65072364653ff2fb1",
+    "bytes": 685
+  },
+  {
+    "source": "/home/tagore_unix/repos/RandRAND/experiments/portfolio_optimization/huge_stock_market/portfolio_run.m",
+    "copy": "original/portfolio_run.m",
+    "sha256": "76ffc87e6e0a15cf23a68007be27b11d04573220e48893b649084cbbcc894d6a",
+    "bytes": 2298
+  },
+  {
+    "source": "/home/tagore_unix/repos/RandRAND/experiments/portfolio_optimization/huge_stock_market/load_preconditioner.m",
+    "copy": "original/load_preconditioner.m",
+    "sha256": "deaa3629007e2e11dea84c8677831670ccb4fdfb223092a3119af0b95d4a8552",
+    "bytes": 1903
+  },
+  {
+    "source": "/home/tagore_unix/repos/RandRAND/experiments/portfolio_optimization/huge_stock_market/write_report.m",
+    "copy": "original/write_report.m",
+    "sha256": "a7187a52bcec6ee496e0290a080b7ad69c9d3d548455e5b448a0ad5324dcc514",
+    "bytes": 255
+  },
+  {
+    "source": "/home/tagore_unix/repos/RandRAND/experiments/portfolio_optimization/huge_stock_market/portfolio_build_sketches.m",
+    "copy": "original/portfolio_build_sketches.m",
+    "sha256": "482359a0f7cc51d1efc78c42ce22ec974c889fc63275889d54ccd1859285a5e5",
+    "bytes": 2783
+  },
+  {
+    "source": "/home/tagore_unix/repos/RandRAND/experiments/portfolio_optimization/huge_stock_market/portfolio_replay_plots.m",
+    "copy": "original/portfolio_replay_plots.m",
+    "sha256": "149bec21a1b11c4fef4ddd06d6796bccc7bf2206c6f06e4bfba61bed6bfd1885",
+    "bytes": 7885
+  },
+  {
+    "source": "/home/tagore_unix/repos/RandRAND/experiments/portfolio_optimization/huge_stock_market/portfolio_equilibrate.m",
+    "copy": "original/portfolio_equilibrate.m",
+    "sha256": "480e2731ff194d5ca8ab63758794fa84c4739e8a163dbf97f5c87d036a323bd9",
+    "bytes": 1012
+  },
+  {
+    "source": "/home/tagore_unix/repos/RandRAND/experiments/portfolio_optimization/huge_stock_market/portfolio_metric_plots.m",
+    "copy": "original/portfolio_metric_plots.m",
+    "sha256": "d3b57b8a41641c98a5b10ba3f362ddaa063b60be21f98a6b2666189647c83fcb",
+    "bytes": 3625
+  },
+  {
+    "source": "/home/tagore_unix/repos/RandRAND/experiments/portfolio_optimization/huge_stock_market/portfolio_select_systems.m",
+    "copy": "original/portfolio_select_systems.m",
+    "sha256": "beaa9ee1037ff7750d20eee7cda2040fdadf0ef49786b3b306bd8521a72ce99c",
+    "bytes": 523
+  },
+  {
+    "source": "/home/tagore_unix/repos/RandRAND/experiments/portfolio_optimization/huge_stock_market/portfolio_operator_plots.m",
+    "copy": "original/portfolio_operator_plots.m",
+    "sha256": "70fe0ddba7e8ec6c05c56d63062de0805ad8fbb2908cb217fc15749904955cd8",
+    "bytes": 17961
+  },
+  {
+    "source": "/home/tagore_unix/repos/RandRAND/experiments/portfolio_optimization/huge_stock_market/portfolio_reference.m",
+    "copy": "original/portfolio_reference.m",
+    "sha256": "a495771668eacb1f0041bebfa746f9bb4cc32de5e26c41a1d84365bfcd516b5b",
+    "bytes": 847
+  },
+  {
+    "source": "/home/tagore_unix/repos/RandRAND/experiments/portfolio_optimization/huge_stock_market/portfolio_operator.m",
+    "copy": "original/portfolio_operator.m",
+    "sha256": "275b75db55228f6b812b5a091609ebdbfe4b34d37cc09edce6e4f2e0715f2b7a",
+    "bytes": 757
+  },
+  {
+    "source": "/home/tagore_unix/repos/RandRAND/experiments/portfolio_optimization/huge_stock_market/run_experiment.m",
+    "copy": "original/run_experiment.m",
+    "sha256": "8ecc51359228ea80e850f1c0cbc321d24c2bc3e3ee4ea58dedf091d13d0b30f4",
+    "bytes": 404
+  },
+  {
+    "source": "/home/tagore_unix/repos/RandRAND/experiments/portfolio_optimization/huge_stock_market/diagnose_preconditioners.m",
+    "copy": "original/diagnose_preconditioners.m",
+    "sha256": "7a1d4ef6d4252281d3dd805916c27f1e571067a9e7e1f23f53ba98526cd97062",
+    "bytes": 5454
+  },
+  {
+    "source": "/home/tagore_unix/repos/RandRAND/experiments/portfolio_optimization/huge_stock_market/portfolio_replay.m",
+    "copy": "original/portfolio_replay.m",
+    "sha256": "00ad15f6e46fda713af1dc5f851f8ce6018244f10ae307fbe3bc52d25430720d",
+    "bytes": 6974
+  },
+  {
+    "source": "/home/tagore_unix/repos/RandRAND/experiments/portfolio_optimization/huge_stock_market/portfolio_source_provenance.m",
+    "copy": "original/portfolio_source_provenance.m",
+    "sha256": "0e03b7bb05cbdb5b6967c1a22d1ce7d2a8e0dbadc6554e4bb0c59d29ac4bfe19",
+    "bytes": 786
+  },
+  {
+    "source": "/home/tagore_unix/repos/RandRAND/experiments/portfolio_optimization/huge_stock_market/portfolio_prepare_model.m",
+    "copy": "original/portfolio_prepare_model.m",
+    "sha256": "3d55271d20ea03458b9d08f098ef0542d82e8e0d9e3d8e8a8e9a2aecaae6de42",
+    "bytes": 3887
+  },
+  {
+    "source": "/home/tagore_unix/repos/RandRAND/experiments/portfolio_optimization/huge_stock_market/portfolio_weights_plot.m",
+    "copy": "original/portfolio_weights_plot.m",
+    "sha256": "e320c0662559c62c2122370b341738c22d047f92dd1eb32e8d87404d432f8f3c",
+    "bytes": 948
+  },
+  {
+    "source": "/home/tagore_unix/repos/RandRAND/experiments/portfolio_optimization/huge_stock_market/portfolio_admm_step.m",
+    "copy": "original/portfolio_admm_step.m",
+    "sha256": "289f730dd0466b5f7f1279312033bfc3f4e58d434d5b08e200fc95cd71b9bc8b",
+    "bytes": 1617
+  },
+  {
+    "source": "/home/tagore_unix/repos/RandRAND/experiments/portfolio_optimization/huge_stock_market/portfolio_penalty_update.m",
+    "copy": "original/portfolio_penalty_update.m",
+    "sha256": "a53cb7e7b9705980d993bb20c8764b3bd3a1c07e37e7121acc64d15abb7e640b",
+    "bytes": 1264
+  },
+  {
+    "source": "/home/tagore_unix/repos/RandRAND/experiments/portfolio_optimization/huge_stock_market/portfolio_sketch_key.m",
+    "copy": "original/portfolio_sketch_key.m",
+    "sha256": "7578eb372dd47c865d45d243bf189f6f955e571d1491d78f8281b3d82d6a4737",
+    "bytes": 215
+  },
+  {
+    "source": "/home/tagore_unix/repos/RandRAND/experiments/portfolio_optimization/huge_stock_market/portfolio_hash.m",
+    "copy": "original/portfolio_hash.m",
+    "sha256": "eb1db50e5146db910569c8518c0141634b7d46efc537a161ccf8b7aecb006a76",
+    "bytes": 319
+  },
+  {
+    "source": "/home/tagore_unix/repos/RandRAND/experiments/portfolio_optimization/huge_stock_market/portfolio_input.m",
+    "copy": "original/portfolio_input.m",
+    "sha256": "c2de902eaf81395f3085d7de865dafe080ef596e38d82d3d50d0436427252608",
+    "bytes": 2045
+  }
+]

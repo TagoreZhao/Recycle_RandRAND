@@ -1,0 +1,28 @@
+# LaTeX build products and exported presentation packages.
+/build/
+/01-uiuc-theme*.pdf
+/01-uiuc-theme*.pptx
+/01-uiuc-theme*.zip
+/01-uiuc-theme-browser.html
+/animation-preview.html
+
+# Copied computation caches and intermediate data stay local for reproduction.
+/Code/**/data/
+/Code/**/.venv/
+/Code/**/.cache/
+
+# Slide artwork, cropped GIF copies, SVG exports, and native PDF frame inputs.
+# The four original GIFs, their metadata, and required static figures are kept.
+/assets/powerpoint/
+/assets/beamer_animation/
+/assets/**/frames/
+/assets/**/contact_sheet.png
+/assets/**/poster.png
+
+# Duplicate plot PNGs; sphere_mesh/plot.png is required by the LaTeX deck.
+/assets/**/plot.png
+!/assets/sphere_mesh/plot.png
+
+# Rendered review images/logs are reproducible. Keep the written reviews/JSONs.
+/review/**/*.png
+/review/**/*.txt

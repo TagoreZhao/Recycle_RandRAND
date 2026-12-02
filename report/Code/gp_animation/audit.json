@@ -1,0 +1,8 @@
+{
+  "subset_n": 120,
+  "selection": "first 120 saved training positions; fixed sort by feature 1",
+  "canonical_method": "defl_exact_fresh_oracle",
+  "matrix": "sf2 * ARD_RBF + sn2 * I",
+  "n_states": 30,
+  "new_training_runs": 0
+}

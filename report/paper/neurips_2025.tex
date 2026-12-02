@@ -1,0 +1,1075 @@
+\documentclass{article}
+
+% if you need to pass options to natbib, use, e.g.:
+%     \PassOptionsToPackage{numbers, compress}{natbib}
+% before loading neurips_2025
+
+% The authors should use one of these tracks.
+% Before accepting by the NeurIPS conference, select one of the options below.
+% 0. "default" for submission
+ % \usepackage{neurips_2025}
+% the "default" option is equal to the "main" option, which is used for the Main Track with double-blind reviewing.
+% 1. "main" option is used for the Main Track
+ % \usepackage[main]{neurips_2025}
+% 2. "position" option is used for the Position Paper Track
+%  \usepackage[position]{neurips_2025}
+% 3. "dandb" option is used for the Datasets & Benchmarks Track
+ % \usepackage[dandb]{neurips_2025}
+% 4. "creativeai" option is used for the Creative AI Track
+%  \usepackage[creativeai]{neurips_2025}
+% 5. "sglblindworkshop" option is used for the Workshop with single-blind reviewing
+ % \usepackage[sglblindworkshop]{neurips_2025}
+% 6. "dblblindworkshop" option is used for the Workshop with double-blind reviewing
+%  \usepackage[dblblindworkshop]{neurips_2025}
+
+% After being accepted, the authors should add "final" behind the track to compile a camera-ready version.
+% 1. Main Track
+\usepackage[main, final]{neurips_2025}
+% 2. Position Paper Track
+%  \usepackage[position, final]{neurips_2025}
+% 3. Datasets & Benchmarks Track
+ % \usepackage[dandb, final]{neurips_2025}
+% 4. Creative AI Track
+%  \usepackage[creativeai, final]{neurips_2025}
+% 5. Workshop with single-blind reviewing
+%  \usepackage[sglblindworkshop, final]{neurips_2025}
+% 6. Workshop with double-blind reviewing
+%  \usepackage[dblblindworkshop, final]{neurips_2025}
+% Note. For the workshop paper template, both \title{} and \workshoptitle{} are required, with the former indicating the paper title shown in the title and the latter indicating the workshop title displayed in the footnote.
+% For workshops (5., 6.), the authors should add the name of the workshop, "\workshoptitle" command is used to set the workshop title.
+% \workshoptitle{WORKSHOP TITLE}
+
+% "preprint" option is used for arXiv or other preprint submissions
+ % \usepackage[preprint]{neurips_2025}
+
+% to avoid loading the natbib package, add option nonatbib:
+% \usepackage[nonatbib]{neurips_2025}
+
+\usepackage[utf8]{inputenc} % allow utf-8 input
+\usepackage[T1]{fontenc}    % use 8-bit T1 fonts
+\usepackage{hyperref}       % hyperlinks
+\usepackage{url}            % simple URL typesetting
+\usepackage{booktabs}       % professional-quality tables
+\usepackage{amsfonts}       % blackboard math symbols
+\usepackage{nicefrac}       % compact symbols for 1/2, etc.
+\usepackage{microtype}      % microtypography
+\usepackage{xcolor}         % colors
+\usepackage{graphicx}
+\usepackage{amsmath,amssymb}
+\usepackage{subcaption}
+
+\newcommand{\michael}[1]{{\color{red}\sf{[Michael: #1]}}}
+\newcommand{\michaeladdressed}[1]{{\color{orange}\sf{[Michael addressed: #1]}}}
+
+
+% Note. For the workshop paper template, both \title{} and \workshoptitle{} are required, with the former indicating the paper title shown in the title and the latter indicating the workshop title displayed in the footnote. 
+\title{Recycle Randomized Range Deflation}
+
+
+% The \author macro works with any number of authors. There are two commands
+% used to separate the names and addresses of multiple authors: \And and \AND.
+%
+% Using \And between authors leaves it to LaTeX to determine where to break the
+% lines. Using \AND forces a line break at that point. So, if LaTeX puts 3 of 4
+% authors names on the first line, and the last on the second line, try using
+% \AND instead of \And before the third author name.
+
+
+\author{
+    Songlin Zhao \\
+    \vspace{0.5em}
+    \textit{Mentored by:} Oleg Balabanov, Michael Mahoney, Quyuan Lin
+}
+  % examples of more authors
+  % \And
+  % Coauthor \\
+  % Affiliation \\
+  % Address \\
+  % \texttt{email} \\
+  % \AND
+  % Coauthor \\
+  % Affiliation \\
+  % Address \\
+  % \texttt{email} \\
+  % \And
+  % Coauthor \\
+  % Affiliation \\
+  % Address \\
+  % \texttt{email} \\
+  % \And
+  % Coauthor \\
+  % Affiliation \\
+  % Address \\
+  % \texttt{email} \\
+
+
+
+\begin{document}
+
+
+\maketitle
+
+
+\begin{abstract}
+Implicit time-marching methods for PDEs and SPDEs generate sequences of large, sparse linear systems whose matrices evolve over time. 
+Standard preconditioners such as incomplete Cholesky and algebraic multigrid can accelerate each solve, but their setup cost and loss of effectiveness under mesh refinement make them difficult to apply efficiently over long trajectories. 
+\michael{Do we address the loss of effectiveness under mesh refinement?}
+We study a randomized deflation preconditioner that targets the low-eigenvalue subspace responsible for slow Krylov convergence and recycles this subspace across time steps. The method combines a first-level incomplete Cholesky preconditioner with a randomized, polynomial-filtered deflation space constructed from a sketched tentative prolongator. 
+\michael{We should mention RandRAND once or twice in the abstract, since it will help to get the name out.}
+\michael{FYI: the restriction/prolongation operation notion is something we should think through, since this may help us to couple RandRAND to other threads.}
+On time-varying stochastic heat equation experiments over multiple geometries and coefficient fields, the proposed method 
+\michael{Speaking of names, we need a name for our method?}
+achieves the lowest mean PCG iteration count in most tested settings, remains stable under mesh refinement, and substantially reduces iteration counts, without rebuilding the full preconditioner at every step.
+\michael{If I'm understanding what we are doing, we are varying (or could vary) geometries and/or time and/or physical properties and/or mesh refinement (and we can recycle with basically the same method in each case)? If so, let's be explicit.}
+\end{abstract}
+
+
+\section{Introduction}
+
+\michael{Before getting started, about the title, if this is RandRAND, maybe ``Recycled RandRAND preconditioning for time-varying linear systems''?  Also, it looks like some of the recycling we do below is or could be for things other than time variation, in which case we may want to frame this more broadly.}
+
+Modern physical AI and scientific machine learning pipelines increasingly rely on numerical simulation to generate training and evaluation trajectories
+\citep{karniadakis2021physics,freeman2021brax}. 
+\michael{Let's discuss that sentence; is that what they actually do.}
+\michael{Somewhere in the intro, we should point out our three failure mode papers, and that motivated better NLA methods, which is what we are doing.  I can do this later.}
+In many regimes, including stiff dynamics, contact, deformable bodies, multiphysics coupling, and PDE- or SPDE-governed systems, stable simulation often requires implicit or semi-implicit time integration
+\citep{wanner1996solving,lord2014introduction}. These schemes produce sequences of linear or nonlinear algebraic systems over long time horizons, where the system matrix may evolve from step to step.
+
+For large-scale discretizations, 
+\michael{Does ``large-scale'' mean spatially fine, and thus big?]}
+these algebraic systems are typically solved by iterative methods. However, the resulting matrices can be ill-conditioned, especially under mesh refinement, leading to slow Krylov convergence. Preconditioners are therefore introduced to improve the effective conditioning of the system and reduce iteration counts. Standard choices such as incomplete Cholesky and algebraic multigrid are widely used for SPD systems\citep{meijerink1977iterative,ruge1987algebraic}. 
+\michael{I usually think of algebraic multigrid and Cholesky as taxonomically/categorically different; so let's sync to discuss why they are put together here.  I think I know, in which case we can put a few sentences here or there to make some connections.}
+Applying preconditioning to sequences of time-varying linear systems, however, raises two central challenges:
+\begin{itemize}
+    \item \textbf{Scalability.} As the mesh is refined, the condition number of finite element discretizations typically grows, which can degrade preconditioned Krylov solver convergence
+    \citep{ern2006evaluation}.
+    \item \textbf{Recyclability.} Rebuilding a preconditioner from scratch at every time step can be expensive. This repeated setup cost can erode the computational advantage of iterative methods and limit the practicality of preconditioning over long time horizons \citep{tunnell2025empirical}.
+\end{itemize}
+
+These challenges motivate preconditioners that remain effective under mesh refinement while recycling useful information across consecutive systems. 
+In this report, we study a randomized deflation preconditioner for time-varying SPD linear systems. 
+\michael{What is the canonical example of this?  And of time-varying non-SPD systems?  And what is the pain point in generalizing our method here to the latter?  (We don't need to solve everything, I just want to know for the framing.)}
+The method targets the slowly converging low-eigenvalue subspace using randomized subspace construction, enabling both improved scalability and efficient recycling across time steps.
+\michael{Can we show that the methods can be used to recycle preconditioners, as one varies physical parameters.}
+
+The rest of the report is organized as follows. Section~\ref{sec:background} introduces the problem setting and baseline preconditioners. Section~\ref{sec:methodology} presents the deflation preconditioner and the randomized approximation of the smallest-eigenvector subspace. Section~\ref{experiment} reports the main experimental results, and Section~\ref{ablation} studies the recyclability and scalability of the proposed method.
+
+
+\section{Background}
+\label{sec:background}
+
+\subsection{Time Marching Solver for Differential Equation}
+\label{she_equation}
+
+Implicit and semi-implicit time-stepping methods are widely used when stability is constrained by stiffness, diffusion, contact, deformation, or multiphysics coupling \citep{wanner1996solving,lord2014introduction}. They arise across computational fluid dynamics, heat transfer, structural mechanics, geophysical simulation, and other PDE-governed applications \citep{kloeden1977numerical, thomee2007galerkin}. They are also increasingly relevant to AI pipelines, where physical AI, robotics, digital twins, and scientific machine learning rely on simulated trajectories for training, evaluation, control, and planning. After spatial discretization, implicit time stepping for PDEs or SPDEs produces a sequence of linear or nonlinear algebraic systems whose matrices evolve over time. This repeated-solve structure is the main object studied in this report.
+
+As a representative test problem, we consider the stochastic heat equation on a bounded domain 
+\(D \subset \mathbb{R}^2\) with temporal and spatial dependent diffusivity \(\kappa(t,x)\):
+\[
+\begin{cases}
+\partial_t u(t,x)
+=
+\nabla \cdot \big(\kappa(t,x)\nabla u(t,x)\big)
++
+\sigma \dot W(t,x),
+& t>0,\ x\in D,\\
+u(t,x)=0,
+& t>0,\ x\in \partial D,\\
+u(0,x)=u_0(x),
+& x\in D .
+\end{cases}
+\]
+Here \(x=(x_1,x_2)\), and
+\(
+\nabla \cdot (\kappa \nabla u)
+=
+\partial_{x_1}(\kappa \partial_{x_1}u)
++
+\partial_{x_2}(\kappa \partial_{x_2}u).
+\)
+
+Let \(V=H_0^1(D)\). \textcolor{blue}{Denote by $(\cdot,\cdot)$ the spatial $L^2$ inner product.} The weak form seeks \(u(t)\in V\) such that, for all \(v\in V\),
+\[\textcolor{blue}{
+d(u(t),v)
++
+\left(\int_D \kappa(t,x)\nabla u(t,x)\cdot \nabla v(x)\,dx\right) dt
+=
+\sigma (dW(t),v)
+}
+\]
+\textcolor{blue}{on $[0,T]$ in the It\^o sense.}
+
+We discretize in space using a finite element space \(V_h\subset V\) with basis
+\(\{\phi_i\}_{i=1}^m\), and writing
+\(
+u_h(t)=\sum_{j=1}^m U_j(t)\phi_j .
+\)
+This gives the mass and stiffness matrices
+\[
+M_{ij}=(\phi_j,\phi_i),
+\qquad
+K_{ij}(t)
+=
+\int_D \kappa(t,x)\nabla \phi_j\cdot \nabla \phi_i\,dx .
+\]
+If the noise is represented by a truncated KL expansion
+\michael{Say what KL is and/or connect to PCs/SVD.}
+\(
+W(t,x)=\sum_{k=1}^r \sqrt{\lambda_k}\,e_k(x)\beta_k(t),
+\)
+\textcolor{blue}{where $\{\beta_k\}$ are independent standard Brownian motions,}
+then the corresponding noise matrix is
+\(
+B_{ik}=\sqrt{\lambda_k}(e_k,\phi_i)
+\).
+After spatial discretization, the semi-discrete dynamics are
+\[
+M\,dU(t)+K(t)\,U(t)\,dt=\sigma\,B\,d\beta(t),\qquad t\in(0,T].
+\]
+\textcolor{blue}{(should define initial condition $U_0$.)} Introduce the grid $t_n=n\Delta t$ and Brownian increments
+$\Delta\beta_n:=\beta(t_{n+1})-\beta(t_n)\sim\mathcal N(0,\Delta t\,I_r)$.
+A generic one–step $\theta$–method with evaluation time $\tau_n\in[t_n,t_{n+1}]$
+leads, at each step, to the linear system
+\[
+\boxed{\,A_{n+1}U^{n+1}=b_n\,},
+\]
+with
+\(
+A_{n+1}:=M+\theta\,\Delta t\,K(\tau_n),
+b_n:=\big(M-(1-\theta)\,\Delta t\,K(t_n)\big)U^{n}+\sigma\,B\,\Delta\beta_n.
+\)
+\textcolor{blue}{(should the $t_n$ in $b_n$ be $\tau_n$ instead?)}
+This template presents the per–step linear solve without committing to a specific time integrator. For $\kappa\ge \kappa_{\min}>0$ and homogeneous Dirichlet BCs, both the mass matrix $M$
+and the stiffness matrix $K(t)$ are \textbf{symmetric positive definite (SPD)}. Hence, for \(\theta \ge 0\), the matrix
+\(
+A_{n+1}=M+\theta\Delta t K(\tau_n)
+\)
+is SPD.
+\michael{What are categories of ways non-SPD can arise?  Are they all the same, from our perspective here; or are they interestingly different.}
+\michael{BTW, most of this subsection and the next are about time-varying; and even if that is the main point of the paper, we should know how our method varies with other things like varying physical parameters or geometry or whatever.}
+
+\subsection{Preconditioning for Time-Varying Linear Systems}
+\label{sec:preconditioning}
+
+Large-scale PDE and SPDE discretizations often produce sparse linear systems that are solved by iterative methods. Since Krylov convergence is strongly affected by conditioning, preconditioning is essential \citep{saad2003iterative, meijerink1977iterative}. Incomplete Cholesky (iChol) and algebraic multigrid (AMG) are widely used for SPD systems: iChol gives a sparse approximate factorization; while AMG builds a multilevel hierarchy to reduce smooth error modes.
+\michael{Are we morally closer to Cholesky or AMG}
+
+For time-varying problems, however, these standard preconditioners face two limitations. First, the system matrix changes across time steps, so iChol factorizations and AMG hierarchies often need to be rebuilt to remain effective. This repeated setup cost can dominate long simulations and makes the preconditioner difficult to recycle. Second, as the mesh is refined, the conditioning of the discretized operator typically worsens. Low-cost iChol can lose effectiveness on finer meshes, while AMG performance can depend sensitively on the hierarchy, smoother, and coefficient structure.
+
+Recent developments in randomized numerical linear algebra (RandNLA) provide tools for constructing low-dimensional approximations to important spectral subspaces at reduced cost \citep{drineas2016randnla,mahoney2016lecture,balabanov2025preconditioning}. 
+\michael{We should add a couple of sentences to say that the main use case of classical RandNLA was low-rank; but now there are new tools, etc., and we are going fundamentlaly beyond that; and RandRAND and what we are going here is fundamentally different and new.}
+This motivates randomized deflation preconditioners, which accelerate Krylov convergence by identifying and correcting the low-eigenvalue subspace responsible for slow convergence. 
+\michael{Why not mention RandRAND here -- we need to get the name out, etc.}
+In this report, we study a randomized deflation preconditioner for sequences of SPD systems arising from implicit time stepping. Although our numerical testbed is a stochastic heat equation, the setting is representative of a broader class of time-dependent PDE and SPDE discretizations. 
+We find that the proposed deflation preconditioner remains effective under mesh refinement and can be recycled across time steps, 
+\michael{We can also similar things are physical parameters are changed.}
+substantially reducing iteration counts without rebuilding the full preconditioner at every step.
+
+
+\section{Methodology}
+\label{sec:methodology}
+
+\michael{We need a name for out method; saying it in the abstract, defining it in the intro, using it throughout the paper, and then the title of this section should be something like ``Overview of the NAME method''}
+
+We consider a sequence of symmetric positive definite (SPD) linear systems
+\[
+    A_j x_j = b_j,
+    \qquad
+    A_j \in \mathbb{R}^{n\times n},
+    \qquad
+    j=1,2,\ldots,N .
+\]
+Such sequences arise naturally in implicit or semi-implicit time-marching methods, where each timestep requires the solution of a related SPD system. 
+Although the matrices \(A_j\) may change from one step to the next, their low-eigenvalue eigenspaces often evolve slowly. 
+\michael{To make it easier for a broad range of readers, we should explain what are ``low-eigenvalue eigenspaces'' (versus ``high'') and how that relates to PCA/SVD.}
+\michael{BTW, we are looking at time evolution, so it there any connection in the literature with the polar decomposition.  If yes, let's discuss and highlight, even if it's not a huge deal; since that is something that will help with the problem framing.}
+This motivates a recycled deflation strategy: construct a deflation subspace at selected reference steps and reuse it across subsequent linear systems.
+
+\subsection{Deflation Preconditioner and Two-Level Formulation}
+
+For each SPD system
+\[
+    A_j x_j=b_j,
+\]
+we apply deflation to a target SPD operator \(B_j\). Deflation can be applied directly or to symmetrically preconditioned operator. 
+Thus,
+\[
+    B_j =
+    \begin{cases}
+        A_j, & \text{direct deflation},\\[3pt]
+        R_j^{-1}A_jR_j^{-\top}, & \text{two-level deflation}.
+    \end{cases}
+\] where \(C_j=R_jR_j^\top \approx A_j\).
+
+Let
+\(
+    Z\in\mathbb{R}^{n\times d},
+    Z^\top Z=I,
+\)
+approximate the invariant subspace associated with the smallest eigenvalues of \(B_j\). We define the deflation preconditioner
+\[
+    E_{\tau,j}
+    =
+    I-ZZ^\top
+    +
+    \tau Z(Z^\top B_jZ)^{-1}Z^\top,
+    \qquad
+    \tau>0 .
+\]
+
+If \(Z\) spans an exact invariant subspace of \(B_j\), then the corresponding eigenvalues of \(B_jE_{\tau,j}\) are shifted to \(\tau\), while the remaining eigenvalues are unchanged.
+
+In the direct setting, \(E_{\tau,j}\) is used directly as the deflation preconditioner. In the two-level setting, the full preconditioner for the original system is
+\[
+    P_j
+    =
+    R_j^{-\top}E_{\tau,j}R_j^{-1}.
+\]
+Applying \(P_j\) to \(A_j\) is spectrally equivalent to applying \(E_{\tau,j}\) to \(B_j\). 
+Therefore, the first-level preconditioner improves the bulk spectrum, while the deflation layer removes the remaining isolated small eigenvalues.
+\michael{Expand that sentence and explain more.}
+
+\subsection{Recycling Across a Sequence of Linear Systems}
+
+A key innovation of the method is that the deflation basis does not need to be recomputed for every system in the sequence. Suppose a deflation basis \(Z_s\) is constructed at a reference step \(s\). For nearby systems \(j>s\), we reuse \(Z_s\) and define
+\[
+    E_{\tau,j}(Z_s)
+    =
+    I - Z_s Z_s^\top
+    +
+    \tau Z_s (Z_s^\top B_j Z_s)^{-1} Z_s^\top .
+\]
+Only the small coarse matrix \(Z_s^\top B_j Z_s \in \mathbb{R}^{d\times d}\) needs to be updated for the current system. 
+\michael{We need a figure illustrating out method.  It should be in the intro and highlight the basic points, including this ``small coarse matrix'' and how it gets updated versus the rest of the eigeninformation.}
+Thus, the expensive construction of the deflation subspace can be amortized over multiple Krylov solves. 
+The recycled basis remains effective when the low-eigenvalue subspaces of \(B_j\) vary slowly across the sequence. 
+If the iteration count begins to increase, the basis can be refreshed by recomputing or refining \(Z_j\) using the current target operator \(B_j\).
+\michael{This is a nice paragraph; but can I explain in in a way that makde sense from the PDE perspective (which it does) as well as from the perspective on an ML person (who does know about PDEs but who knows SVD and top/bottom eigensapces).  For exaple, I have an SPD matrix, which is an ML kernel, and it can be varied in a few ways: the points going into it can move; or it could be defined in terms of a physical parameter that changes; or I might double the number of rows/columns, where I think that I am resolving a geometry).  This intuition should probably go in the intro.}
+
+\subsection{Construction of the Deflation Subspace}
+
+It remains to construct the deflation basis \(Z\). Since the exact low-eigenvalue invariant subspace of \(B_j\) is expensive to compute, we approximate it using randomized filtering methods. 
+\michael{At this point, it should be clear to a person who does not know PDEs what a delation basis is.}
+We assume that the target operator \(B_j\) is accessed through a matrix-vector product function handle.
+
+Let \(\Omega \in \mathbb{R}^{n\times d}\) be an initial test block. The block \(\Omega\) may be chosen as a random test matrix, such as a Gaussian or SJLT matrix, or as a structured initial subspace, such as a tentative prolongator obtained from aggregation. We consider two filtering strategies.
+
+\paragraph{Polynomial filtering.}
+The first strategy constructs the deflation basis by applying a polynomial filter to the initial block:
+\[
+    Z_{\mathrm{poly}}
+    =
+    \operatorname{orth}\!\left(p_m(B_j)\Omega\right),
+\]
+where \(p_m\) is a degree-\(m\) polynomial chosen to attenuate components associated with large eigenvalues of \(B_j\), while preserving components associated with small eigenvalues.
+
+A simple choice is the shifted-power, or damped Richardson, filter
+\[
+    p_m(B_j)
+    =
+    (I-\omega B_j)^m,
+\]
+where \(\omega\) is chosen so that high-eigenvalue modes are strongly damped. A sharper alternative is a Chebyshev filter
+\[
+    q_m(B_j)
+    =
+    \frac{
+        T_m\!\left(\frac{B_j-cI}{e}\right)
+    }{
+        T_m\!\left(\frac{\lambda_\star-c}{e}\right)
+    },
+\]
+and the corresponding basis is
+\[
+    Z_{\mathrm{poly}}
+    =
+    \operatorname{orth}\!\left(q_m(B_j)\Omega\right).
+\]
+Here \(T_m\) is the degree-\(m\) Chebyshev polynomial, and \(c\) and \(e\) are determined from estimates of the spectral interval to be damped. Compared with the shifted-power filter, the Chebyshev filter can provide stronger spectral separation with fewer applications of \(B_j\).
+
+\paragraph{Approximate-inverse filtering.}
+The second strategy uses an approximate inverse of \(B_j\) as a filter. Let
+\(
+    H_j \approx B_j^{-1}
+\)
+denote an approximate inverse operator. 
+In practice, \(H_j\) can be implemented by one AMG cycle applied to \(B_j\). 
+\michael{BTW, Oleg, we should sync on this. I suspect it conencts to some of the other threads we have, and if so then it would be good to do epsilon more work here to make that connection more explicit.}
+Since the smallest eigenvalues of \(B_j\) correspond to the largest eigenvalues of \(B_j^{-1}\), repeated application of \(H_j\) amplifies the low-eigenvalue components.
+
+Given the test block \(\Omega\), we construct
+\[
+    Z_{\mathrm{inv}}
+    =
+    \operatorname{orth}\!\left(H_j^q \Omega\right),
+\]
+where \(q\) is the number of randomized inverse-iteration steps. When \(H_j\) is implemented by AMG, this becomes randomized subspace iteration with an AMG approximate inverse. If \(H_j\) is an effective approximation of \(B_j^{-1}\), then \(Z_{\mathrm{inv}}\) approximates the low-eigenvalue invariant subspace of \(B_j\). This basis can then be used in the deflation preconditioner and recycled across subsequent systems.
+
+
+\section{Experiment}
+\label{experiment}
+
+\begin{figure}[t]
+\centering
+
+% ===================== Table =====================
+{\captionsetup{type=table}
+\caption{Iteration counts and maximum speedup factors across geometries and $\kappa$ functions.
+The AMG, iChol, Chol., and Ours columns report PCG iteration counts as mean $\pm$ standard deviation.
+\michael{We need a name that is not ``Ours''}
+Bold indicates the lowest mean iteration count in each row.
+The speedup columns report the maximum observed speedup factor of our method relative to the corresponding baseline over the time trajectory.}
+\label{tab:geometry_kappa_results}
+}
+
+\vspace{1mm}
+\scriptsize
+\setlength{\tabcolsep}{2pt}
+\renewcommand{\arraystretch}{0.95}
+\resizebox{\linewidth}{!}{%
+\begin{tabular}{@{}llccccccc@{}}
+\toprule
+Geometry
+& $\kappa$ function
+& \shortstack{AMG\\iter.}
+& \shortstack{iChol\\iter.}
+& \shortstack{Chol.\\iter.}
+& \shortstack{Ours\\iter.}
+& \shortstack{Max speedup\\vs. AMG}
+& \shortstack{Max speedup\\vs. iChol}
+& \shortstack{Max speedup\\vs. Chol.} \\
+\midrule
+
+
+& latitude\_banding
+& $30.82 \pm 1.53$
+& $127.73 \pm 5.50$
+& $158.74 \pm 39.22$
+& $\mathbf{19.73 \pm 0.98}$
+& $2.38$
+& $10.15$
+& $11.33$ \\
+
+ball\_surface
+& polar\_cap\_migration
+& $27.27 \pm 1.25$
+& $114.23 \pm 2.93$
+& $362.51 \pm 216.98$
+& $\mathbf{15.03 \pm 0.77}$
+& $2.07$
+& $8.62$
+& $37.93$ \\
+
+(N = 7446)
+& rotating\_dipole
+& $26.15 \pm 0.54$
+& $110.57 \pm 1.27$
+& $191.21 \pm 137.88$
+& $\mathbf{14.24 \pm 0.67}$
+& $2.00$
+& $8.54$
+& $28.64$ \\
+
+
+& spherical\_harmonic\_perturbation
+& $30.08 \pm 0.96$
+& $125.21 \pm 2.35$
+& $495.24 \pm 149.13$
+& $\mathbf{16.43 \pm 0.75}$
+& $2.23$
+& $9.38$
+& $42.81$ \\
+
+
+& tectonic\_hotspots
+& $29.25 \pm 1.30$
+& $120.52 \pm 4.74$
+& $384.46 \pm 131.91$
+& $\mathbf{14.83 \pm 0.45}$
+& $2.23$
+& $9.08$
+& $42.87$ \\
+\midrule
+
+
+& fjord\_flooding
+& $\mathbf{9.62 \pm 2.86}$
+& $44.63 \pm 10.65$
+& $31.15 \pm 12.89$
+& $13.99 \pm 3.90$
+& $1.71$
+& $6.71$
+& $3.17$ \\
+
+koch\_snowflake
+& fractal\_corner\_activation
+& $7.32 \pm 0.84$
+& $30.37 \pm 4.85$
+& $34.74 \pm 7.21$
+& $\mathbf{6.11 \pm 1.18}$
+& $2.00$
+& $9.50$
+& $10.00$ \\
+
+(N = 7946)
+& multiscale\_checkerboard
+& $10.27 \pm 0.65$
+& $50.79 \pm 2.30$
+& $120.95 \pm 33.87$
+& $\mathbf{9.00 \pm 0.28}$
+& $1.33$
+& $6.11$
+& $18.44$ \\
+
+
+& rotating\_symmetry\_breaker
+& $10.91 \pm 0.65$
+& $56.51 \pm 2.04$
+& $52.15 \pm 21.57$
+& $\mathbf{7.56 \pm 1.10}$
+& $1.71$
+& $8.43$
+& $13.71$ \\
+
+
+& stochastic\_hotspots
+& $9.73 \pm 0.55$
+& $39.30 \pm 2.54$
+& $328.29 \pm 60.95$
+& $\mathbf{8.13 \pm 0.65}$
+& $1.43$
+& $5.86$
+& $55.29$ \\
+\midrule
+
+
+& circulation
+& $15.68 \pm 0.71$
+& $69.27 \pm 3.35$
+& $183.94 \pm 121.71$
+& $\mathbf{10.54 \pm 0.78}$
+& $1.67$
+& $7.40$
+& $33.55$ \\
+
+naca0012
+& pressure\_s
+& $\mathbf{16.01 \pm 1.17}$
+& $72.79 \pm 4.91$
+& $48.30 \pm 57.05$
+& $16.55 \pm 5.75$
+& $2.00$
+& $9.00$
+& $7.14$ \\
+
+(N = 24590)
+& wake\_drift
+& $18.77 \pm 0.63$
+& $82.04 \pm 2.23$
+& $112.49 \pm 71.07$
+& $\mathbf{17.53 \pm 2.82}$
+& $1.70$
+& $8.10$
+& $11.38$ \\
+
+\bottomrule
+\end{tabular}%
+}
+
+\vspace{3mm}
+
+% ===================== Four-panel figure =====================
+\captionsetup{type=figure}
+\captionsetup[subfigure]{font=scriptsize}
+
+\begin{subfigure}{0.23\textwidth}
+    \centering
+    \includegraphics[width=\linewidth]{assets/ball_surface_latitude_banding.pdf}
+    \caption{Ball surface, latitude banding}
+    \label{fig:ball_latitude_banding}
+\end{subfigure}
+\hfill
+\begin{subfigure}{0.23\textwidth}
+    \centering
+    \includegraphics[width=\linewidth]{assets/ball_surface_spherical_harmonic_perturbation.pdf}
+    \caption{Ball surface, spherical harmonic perturbation}
+    \label{fig:ball_spherical_harmonic}
+\end{subfigure}
+\hfill
+\begin{subfigure}{0.23\textwidth}
+    \centering
+    \includegraphics[width=\linewidth]{assets/koch_snowflake_multiscale_checkerboard.pdf}
+    \caption{Koch snowflake, multiscale checkerboard}
+    \label{fig:koch_checkerboard}
+\end{subfigure}
+\hfill
+\begin{subfigure}{0.23\textwidth}
+    \centering
+    \includegraphics[width=\linewidth]{assets/koch_snowflake_rotating_symmetry_breaker.pdf}
+    \caption{Koch snowflake, rotating symmetry breaker}
+    \label{fig:koch_symmetry_breaker}
+\end{subfigure}
+
+\caption{Representative PCG iteration traces for four geometry--coefficient pairs.
+\michael{Lots of great info in this and the other figures, but the fext and figures are way too small.  We should be able to read and understand on a printed 8.5 x 11 piece of paper.}
+Lower iteration count is better.
+The plotted single-level baselines are \texttt{chol}, \texttt{ichol}, and \texttt{amg-ichol}, corresponding to the Chol., iChol, and AMG columns in Table~\ref{tab:geometry_kappa_results}.
+Our method is \texttt{two\_level\_sketch\_tent\_chebychev},
+\michael{Give it a more memorable name, and use it throughout.}
+corresponding to the Ours column in Table~\ref{tab:geometry_kappa_results}; it constructs a randomized deflation subspace using a sketched tentative prolongator followed by Chebyshev filtering.
+\michael{We should have a pointer here to the signature figure that I refer to above, and in that figure we should explain this pipeline.}
+The \texttt{two\_level\_amg\_*} curves are two-level variants that use AMG as an approximate inverse in the subspace-iteration procedure used to construct the deflation subspace.
+The suffixes \texttt{exact}, \texttt{gaussian}, and \texttt{sjlt} indicate different choices of reference or randomized test subspaces.}
+\label{fig:representative_experiments}
+
+\vspace{-7mm}
+\end{figure}
+We evaluate the proposed preconditioner on a two-dimensional stochastic heat equation with additive noise, discretized by the finite element method, and advanced in time using the backward Euler--Maruyama scheme. Each time step requires the solution of an SPD linear system whose matrix changes with the time-dependent coefficient field $\kappa$. 
+We consider three geometries: a ball-surface mesh (\(N=7446\)), a Koch snowflake mesh (\(N=7946\)), and a NACA0012 mesh (\(N=24590\)). 
+We test five time-varying coefficient fields for the first two geometries (the ball-surface mesh and the Koch snowflake mesh) and three for the third (NACA0012). 
+The equation is advanced for $100$ time steps with time step size $\Delta t=1$, additive noise magnitude $\sigma=0.3$, and $10$ KL cosine modes for the stochastic forcing.
+
+All linear systems are solved using PCG with relative residual tolerance $10^{-8}$ and maximum iteration count $10^5$. We compare three baseline preconditioners: a Cholesky-based preconditioner, denoted \texttt{chol}; an incomplete Cholesky preconditioner, denoted \texttt{ichol}; and an AMG preconditioner with iChol smoothing, denoted \texttt{amg-ichol}. In Table~\ref{tab:geometry_kappa_results}, these are reported as Chol., iChol, and AMG, respectively.
+
+Our method is the curve labeled \texttt{two\_level\_sketch\_tent\_chebychev} in Figure~\ref{fig:representative_experiments}, and it is reported as Ours in Table~\ref{tab:geometry_kappa_results}. It uses incomplete Cholesky as the first-level preconditioner and applies a randomized deflation correction constructed from a sketched tentative prolongator followed by Chebyshev filtering. The deflation subspace targets the smallest $500$ eigenmodes of the preconditioned operator, with no largest-mode deflation. In the main \(100\)-step experiments, the deflation subspace is constructed once at the beginning and reused throughout the trajectory. The deflation damping parameter is set to $\tau=0.5$, and two rounds of subspace iteration are used. For the sketched tentative prolongator, we use strength threshold $0.05$, target coarse dimension equal to twice the deflation dimension, and Chebyshev degree $12$. The symmetrically preconditioned operator is sparsified using relative drop tolerance $10^{-8}$. The iChol and AMG baseline preconditioners are rebuilt at every time step, while the deflation subspace in our method is built only once at the beginning, so its construction cost is amortized across the full trajectory.
+
+Figure~\ref{fig:representative_experiments} shows representative PCG iteration traces over time. 
+The single-level baselines are \texttt{chol}, \texttt{ichol}, and \texttt{amg-ichol}, which correspond to the Chol., iChol, and AMG columns in Table~\ref{tab:geometry_kappa_results}. 
+Our method is labeled \texttt{two\_level\_sketch\_tent\_chebychev} in the plots and is reported as Ours in Table~\ref{tab:geometry_kappa_results}. 
+It constructs the deflation space from a sketched tentative prolongator and improves it using Chebyshev filtering. 
+\michael{Can we do an ablation that separates the effect of those two.}
+We also include several two-level diagnostic variants. 
+The \texttt{two\_level\_amg\_*} methods use AMG as an approximate inverse within subspace iteration to construct the deflation subspace, with the suffix indicating whether the test space is exact, Gaussian, or SJLT-based. 
+These curves help separate the effect of the first-level inverse approximation from the effect of the randomized deflation-space construction.
+
+Table~\ref{tab:geometry_kappa_results} summarizes the main comparison. Across the thirteen geometry--coefficient settings, our method achieves the lowest mean PCG iteration count in eleven cases. On the ball-surface geometry, our method is best for all five $\kappa$ functions, reducing the average iteration count from $28.72$ for AMG, $119.65$ for iChol, and $318.43$ for Cholesky to $16.05$. On the Koch snowflake geometry, our method is best in four out of five cases and remains competitive in the remaining case, \texttt{fjord\_flooding}, where AMG gives the lowest mean iteration count. On the larger NACA0012 geometry, our method is best in two out of three cases and remains close to AMG in the remaining case. Averaged over all settings, our method reduces the mean iteration count to $13.05$, compared with $18.61$ for AMG, $80.30$ for iChol, and $192.63$ for Cholesky. The maximum speedup factors further show that our method can yield large time-local gains, reaching up to $2.38\times$ over AMG, $10.15\times$ over iChol, and $55.29\times$ over Cholesky. These results indicate that the recycled randomized deflation subspace remains effective across time-varying systems and substantially improves PCG convergence without rebuilding the full deflation structure at every time step.
+\michael{This is nice. I guess the main thing I would say is: can we make sure that the ablations are performed and/or explained in a way that non-PDE/numerical people can follow.  Relatedly, can we show where the method fails (even if it's obvious to PDE/numerical people, it may not be obvious to non-PDE/numerical people).}
+
+
+\section{Ablation}
+\label{ablation}
+\begin{figure}[t]
+    \centering
+
+    % ---------------- Row 1: solver/experiment examples ----------------
+    \begin{minipage}{0.235\linewidth}
+        \centering
+        \includegraphics[width=\linewidth]{assets/ball_surface_mesh.pdf}
+        \vspace{1mm}
+        {\scriptsize (a) Ball-surface mesh}
+    \end{minipage}
+    \hfill
+    \begin{minipage}{0.235\linewidth}
+        \centering
+        \includegraphics[width=\linewidth]{assets/iters_vs_timestep.pdf}
+        \vspace{1mm}
+        {\scriptsize (b) Iterations over time}
+    \end{minipage}
+    \hfill
+    \begin{minipage}{0.235\linewidth}
+        \centering
+        \includegraphics[width=\linewidth]{assets/iters_vs_contrast.pdf}
+        \vspace{1mm}
+        {\scriptsize (c) Iterations vs. $\kappa$ contrast}
+    \end{minipage}
+    \hfill
+    \begin{minipage}{0.235\linewidth}
+        \centering
+        \includegraphics[width=\linewidth]{assets/iters_vs_h0.pdf}
+        \vspace{1mm}
+        {\scriptsize (d) Iterations vs. mesh size}
+    \end{minipage}
+
+    \par\medskip
+
+    % ---------------- Row 2: deflation-subspace diagnostics ----------------
+    \begin{minipage}{0.235\linewidth}
+        \centering
+        \includegraphics[width=\linewidth]{assets/capture_fraction_A.pdf}
+        \vspace{1mm}
+        {\scriptsize (e) Capture fraction for $A$}
+    \end{minipage}
+    \hfill
+    \begin{minipage}{0.235\linewidth}
+        \centering
+        \includegraphics[width=\linewidth]{assets/max_residual_A.pdf}
+        \vspace{1mm}
+        {\scriptsize (f) Max residual for $A$}
+    \end{minipage}
+    \hfill
+    \begin{minipage}{0.235\linewidth}
+        \centering
+        \includegraphics[width=\linewidth]{assets/capture_fraction_Tsym.pdf}
+        \vspace{1mm}
+        {\scriptsize (g) Capture fraction for $T_{\rm sym}$}
+    \end{minipage}
+    \hfill
+    \begin{minipage}{0.235\linewidth}
+        \centering
+        \includegraphics[width=\linewidth]{assets/max_residual_Tsym.pdf}
+        \vspace{1mm}
+        {\scriptsize (h) Max residual for $T_{\rm sym}$}
+    \end{minipage}
+    \caption{Representative ablation results on the ball-surface latitude-banding problem. 
+    \michael{Why are we showing the ball mesh and not the others.}
+    \michael{Here, too, figs are too small.}
+    Panel (a) shows a coarse ball-surface mesh only for visualization; the main experiments use the finer mesh with \(h_0=0.05\). 
+    Panels (b)--(d) evaluate solver behavior under long-time recycling, increasing coefficient contrast, and mesh refinement. 
+    The plotted baselines are \texttt{chol}, \texttt{ichol}, and \texttt{amg-ichol}; our method is \texttt{two\_level\_sketch\_tent\_chebychev}. 
+    Panels (e)--(h) evaluate the quality of the randomized deflation subspace using capture fraction and maximum projection residual for the original operator \(A\) and the symmetrically preconditioned operator \(T_{\rm sym}=L^{-1}AL^{-T}\).}
+    \label{fig:representative_results}
+    
+\vspace{-7mm}
+\end{figure}
+
+We conduct ablation studies on the ball-surface geometry with the latitude-banding coefficient field. 
+This setting is used to isolate three questions: whether the deflation space can be recycled over long time horizons, whether the method remains effective under increasing coefficient contrast and mesh refinement, and whether the proposed polynomial-filtered randomized construction accurately captures the low-eigenvalue subspace. 
+\michael{Can we do it for varying physical parameters also, even a hello-world illustration.}
+\michael{For each of these ablations, can we ahve a figure or table showing how matrix properties change, to make it more intuitive for non-PDE/numerical people.  Something like Table 4 and 5 of Gittens 1303.1849.}
+Unless otherwise stated, the production experiments use the finer ball-surface mesh with \(h_0 = 0.05\). The mesh shown in Figure~\ref{fig:representative_results}(a), with \(h_0=0.15\) and \(N=828\), is included only as a visual example of the ball-surface discretization.
+
+\subsection{Recyclability over Long Time Horizons and Large Coefficient Contrast}
+
+We first test whether a deflation space constructed at the beginning of the trajectory remains useful over many subsequent time steps. We use \(\Delta t=1\) and run the system for \(600\) time steps. The deflation space in our method is constructed only once at the initial time step and then reused throughout the trajectory. We compare against three baselines: a Cholesky-based preconditioner built from the initial matrix and recycled over time, an incomplete Cholesky preconditioner rebuilt at each time step, and an AMG--iChol preconditioner rebuilt at each time step. In the plots, these baselines are labeled \texttt{chol}, \texttt{ichol}, and \texttt{amg-ichol}, respectively. Our method is labeled \texttt{two\_level\_sketch\_tent\_chebychev}.
+
+Figure~\ref{fig:representative_results}(b) shows that our recycled deflation preconditioner maintains a low and stable PCG iteration count over the full trajectory. In contrast, the recycled Cholesky preconditioner deteriorates substantially as the operator evolves, even though it is initially constructed from an exact factorization. This indicates that directly recycling an inverse factor is not robust to time variation in the matrix. The iChol and AMG--iChol baselines are more stable because they are rebuilt at every time step, but they still require more iterations than our method and incur repeated setup cost.
+
+We further test robustness under increasing coefficient contrast, measured by
+\(
+    \frac{\kappa_{\max}}{\kappa_{\min}} .
+\)
+As shown in Figure~\ref{fig:representative_results}(c), the recycled Cholesky preconditioner becomes ineffective as the contrast grows, while our method remains stable even at high contrast. This suggests that the low-eigenvalue deflation space captures structural information that is more transferable across changing coefficients than a recycled direct inverse factor.
+
+\subsection{Scalability under Mesh Refinement}
+
+We next evaluate how the methods behave as the spatial mesh is refined. Mesh refinement typically increases the condition number of elliptic and parabolic discretizations, which can slow down Krylov methods and degrade standard preconditioners. 
+\michael{Can we show this.  This is obvious to some people and not others.  It's related to my comment about about a table/figure showing matrix properties.}
+Figure~\ref{fig:representative_results}(d) reports the mean PCG iteration count as a function of the mesh size parameter \(h_0\), where smaller \(h_0\) corresponds to a finer mesh and a larger linear system.
+
+The iChol baseline is the most sensitive to mesh refinement, with iteration counts increasing sharply on finer meshes. AMG--iChol scales better, but still shows nontrivial growth as the mesh becomes finer. In contrast, our deflation preconditioner remains nearly flat across the tested mesh sizes. Importantly, we use the same deflation target dimension, \(d=500\), and the same sketch dimension, \(1000\), across all mesh resolutions. This indicates that the deflation correction captures a low-dimensional spectral component that remains effective as the problem size grows, making the method suitable for larger and more ill-conditioned discretizations.
+
+\subsection{Quality of the Polynomial-Filtered Deflation Space}
+
+\michael{Does it make sense to split this into two parts: one more general; and the other more specific to RandNLA where we look at different sketches, etc.}
+
+We finally study how accurately the randomized construction captures the target low-eigenvalue subspace. Let \(B\) denote either the original operator \(A\) or the symmetrically preconditioned operator
+\[
+    T_{\rm sym} = L^{-1} A L^{-T},
+\]
+where \(L\) is the incomplete Cholesky factor used in the first-level preconditioner. Let
+\[
+    U_k = [u_1,\ldots,u_k]
+\]
+be the exact invariant subspace associated with the \(k\) smallest eigenvalues of \(B\), and let \(Z\) be the computed deflation basis with orthonormal columns. For each target eigenvector \(u_i\), we measure its relative projection residual onto the computed subspace by
+\[
+    r_i(Z;B)
+    =
+    \frac{\|(I-ZZ^\top)u_i\|_2}{\|u_i\|_2}.
+\]
+Since the eigenvectors are normalized, this is the Euclidean distance from \(u_i\) to the computed subspace. We define the capture fraction at tolerance \(\varepsilon=10^{-2}\) as
+\[
+    \mathrm{Capture}(Z;B)
+    =
+    \frac{1}{k}
+    \left|
+    \left\{
+    i \in \{1,\ldots,k\}
+    :
+    r_i(Z;B) \leq \varepsilon
+    \right\}
+    \right|,
+\]
+and the maximum projection residual as
+\[
+    r_{\max}(Z;B)
+    =
+    \max_{1 \leq i \leq k} r_i(Z;B).
+\]
+Thus, a higher capture fraction and a lower maximum projection residual indicate a more accurate approximation to the target low-eigenvalue invariant subspace.
+\michael{Nice. Can we include a few other NLA/RandNLA metrics.}
+
+Figures~\ref{fig:representative_results}(e)--(h) compare different randomized subspace constructions. We evaluate Gaussian random test matrices and sketched tentative prolongator initializations, combined with either Richardson-style power filtering or Chebyshev polynomial filtering. Polynomial filtering improves the initial random subspace by applying a polynomial \(p_m(B)\) that amplifies components in the low-eigenvalue eigenspace relative to the remaining spectrum. For filters such as \((I-\omega B)^m\) or Chebyshev filters, the convergence rate depends on the spectral separation between the target low modes and the unwanted part of the spectrum, as well as on the size of the upper spectral interval. When applied to the original operator \(A\), a large \(\lambda_{\max}(A)\) constrains the admissible damping parameter and makes low-degree filtering less effective. In contrast, the preconditioned operator \(T_{\rm sym}\) has a compressed spectrum and a smaller effective condition number, so the same polynomial degree can suppress the unwanted high-eigenvalue components more aggressively. This explains why polynomial filtering is more effective on the preconditioned operator than on the original operator.
+
+The results show that Chebyshev filtering captures the target subspace more rapidly than the Richardson-style filter, especially for \(T_{\rm sym}\). 
+\michael{Evaluate this.}
+The tentative-prolongator initialization also improves the quality of the filtered subspace compared with an unstructured Gaussian initialization. In our experiments, a degree-\(12\) Chebyshev filter is sufficient to obtain a deflation space whose solver performance is close to that obtained using exact eigenvectors, while avoiding the cost of explicitly computing the eigenspace.
+
+
+\bibliographystyle{plainnat}
+\bibliography{references}
+
+\newpage
+
+\appendix
+\section{Summarized Answers to Questions}
+\label{app:question_answers}
+
+This appendix summarizes the main questions raised during manuscript revision. Each item is organized as a question, followed by space for a summarized answer and the corresponding planned revision.
+
+\subsection{Paper Framing, Method Name, and Scope}
+
+\paragraph{Question.}
+What should we call the method? Should the title be closer to ``Recycled RandRAND Preconditioning for Time-Varying Linear Systems''? Should the paper be framed more broadly than time variation, since the same recycling idea may apply to changes in geometry, physical parameters, and mesh refinement?
+
+\paragraph{Answer.}
+At this stage, we are still narrowing the algorithmic design space in order to make the preconditioner construction as efficient and robust as possible. We will choose a method name once the final variant is fixed and we know which version we want to emphasize.
+
+We would like to frame the paper more broadly than time-varying linear systems, including both PDE/SPDE simulation settings and machine learning settings. In principle, the same recycling idea can apply when the operator changes because of physical parameters, geometry, mesh refinement, moving data points, changing kernel parameters, or evolving feature representations. However, this broader framing relies on the assumption that part of the target deflation subspace remains stable under these changes. Theoretically bounding this subspace drift is problem-dependent and difficult. Therefore, before making this broader claim strongly, we need to add more benchmarks and test whether the method works empirically beyond the current PDE/SPDE setting.
+
+The closest ML analogy is a streaming or time-evolving kernel problem, where one repeatedly solves kernel linear systems under distribution shift over time. For example, the matrix may take the form
+\[
+    A_t = K_{\theta_t}(X_t,X_t) + \lambda_t I,
+\]
+where the data distribution, kernel parameters, or regularization parameter changes with \(t\). In this setting, recycling could be useful if the small-eigenvalue subspace responsible for slow Krylov convergence changes slowly. However, it is not yet clear that this will provide a strong advantage in typical ML problems, since many kernel matrices already have rapidly decaying spectra and may be well handled by standard low-rank or Nyström-type methods. Thus, ML/kernel problems are a promising direction for broadening the benchmark, but we should treat them as exploratory until we have empirical evidence that the recycled deflation space provides additional benefit.
+
+\subsection{Motivation from Simulation, Physical AI, and Scientific Machine Learning}
+
+\paragraph{Question.}
+Verify the statement that modern physical AI and scientific ML pipelines rely on numerical simulation to generate training/evaluation trajectories. Even if time variation is the main setting, explain how the method behaves when physical parameters, geometry, or mesh resolution vary. Make the intuition accessible from both the PDE perspective and the ML/kernel perspective: moving data points, changing kernel/physical parameters, or increasing matrix size to resolve a geometry. Show where the method fails or is less effective, even if the reason is obvious to numerical PDE readers.
+
+\paragraph{Answer.}
+Implicit solvers are widely used in commercial simulation software such as Ansys \citep{reverberi2024simai}, Synopsys\citep{synopsys2026edt}, and COMSOL\citep{comsol2025timedependent}, and they are becoming increasingly important for high-fidelity synthetic data generation, digital twins, and surrogate modeling. 
+
+From an ML perspective, one can view \(B_j\) as an SPD kernel matrix whose entries change as data points move, kernel parameters vary, or the sample resolution increases. The method assumes that although the matrix entries change, the spectral subspace responsible for slow iterative convergence changes more slowly. Therefore, a deflation basis constructed for one system can remain useful for nearby systems, with only the small projected matrix \(Z^\top B_j Z\) updated.
+
+There are two main failure modes. The first is empirical: the method does not uniformly dominate AMG. In some benchmark settings, AMG gives lower iteration counts than the recycled deflation method (even we use the exact invariant subspace), suggesting that the multilevel hierarchy already captures the dominant slow-to-converge error components effectively. In such cases, the additional randomized deflation layer may provide limited benefit relative to its construction and application cost.
+
+The second failure mode is structural. The method relies on the assumption that the target low-eigenvalue subspace remains sufficiently stable across the sequence of operators. If changes in the coefficient field, geometry, mesh, physical parameters, or kernel/data distribution cause the smallest-eigenvalue eigenspace to rotate substantially, then a recycled deflation basis may no longer approximate the current troublesome modes. In that regime, the small coarse matrix \(Z^\top B_j Z\) can still be updated, but the recycled basis \(Z\) itself is stale, and the method must either refresh or recompute the deflation subspace. This failure mode has not yet been isolated in our current experiments, but it is the main expected limitation when the operator variation is large or non-smooth.
+
+\subsection{Method Figure and Presentation}
+
+\paragraph{Question.}
+Add an intro-level figure illustrating the method. The figure should show the large operator, first-level preconditioner, randomized deflation basis, small coarse matrix, and how the coarse matrix is updated while the expensive eigen/subspace information is recycled. Add pointers to this figure from the experiment/figure captions. Make the figures and text large enough to read on a printed 8.5 x 11 page.
+
+\paragraph{Answer.}
+Will do when the method is finalized.
+
+
+\subsection{Relationship to RandRAND and Classical RandNLA}
+
+\paragraph{Question.}
+Mention RandRAND in the abstract and introduction. Explain how this work relates to classical RandNLA: classical RandNLA focused mainly on low-rank approximation, while RandRAND and this method go beyond that. Clarify why the present method is fundamentally different/new relative to standard randomized low-rank methods. Add the ``three failure mode'' papers in the introduction and explain how those motivate better NLA methods.
+
+\paragraph{Answer.}
+We will discuss the relationship to RandRAND more thoroughly once the final methodology is fixed. 
+
+This differs from conventional randomized low-rank methods, which usually emphasize dominant large-eigenvalue or large-singular-value directions. In our setting, the randomized subspace is used to construct a deflation basis for the small-eigenvalue modes that slow Krylov convergence.
+
+A key observation is that these small-eigenvalue modes, although harder to compute and often not emphasized in standard low-rank approximation, can carry reusable structural information across related systems. By contrast, standard preconditioners such as incomplete Cholesky or AMG can be difficult to recycle because their factorization, hierarchy, or bulk spectral correction may change substantially as the operator evolves.
+
+Under inverse or approximate-inverse filtering, the small-eigenvalue modes of the original SPD operator become dominant modes of the filtered operator, creating a connection to randomized subspace iteration. However, the goal here is not only to approximate a subspace of one fixed matrix, but to identify spectral information that can be recycled across a sequence of related systems.
+
+\subsection{Relationship to Incomplete Cholesky and AMG}
+
+\paragraph{Question.}
+Explain why incomplete Cholesky and AMG are discussed together even though they are taxonomically different. Clarify whether this method is morally closer to Cholesky, AMG, or a hybrid/two-level spectral correction.
+
+\paragraph{Answer.}
+We compare directly with incomplete Cholesky because our method uses iChol as the first-level preconditioner. In this sense, iChol is both a baseline and a component of the proposed method.
+
+We also compare with AMG because the proposed method is conceptually closer to a two-level divide-and-conquer strategy. The first-level preconditioner improves the bulk spectrum and handles the easier error components, while the deflation layer targets the small-eigenvalue modes responsible for slow Krylov convergence. Thus, the method is best viewed as a hybrid two-level spectral correction: iChol provides the local first-level preconditioning, and randomized deflation provides the coarse spectral correction.
+
+\subsection{Spectral Intuition, Low Modes, and Deflation}
+
+\paragraph{Question.}
+Explain what ``low-eigenvalue eigenspace'' means. Contrast low versus high eigenspaces. Make clear what a deflation basis is before introducing its construction. Show explicitly that mesh refinement changes the matrix properties in the expected way. In particular, show that finer meshes increase condition number or otherwise worsen the spectral properties that affect Krylov convergence. Connect this to PCA/SVD terminology for ML readers.
+
+\begin{figure}[t]
+    \centering
+
+    \begin{minipage}{0.48\linewidth}
+        \centering
+        \includegraphics[width=\linewidth]{assets/eig_spectrum_large_mesh_refine.pdf}
+        \vspace{1mm}
+        {\scriptsize (a) Large-eigenvalue behavior under mesh refinement}
+    \end{minipage}
+    \hfill
+    \begin{minipage}{0.48\linewidth}
+        \centering
+        \includegraphics[width=\linewidth]{assets/eig_spectrum_mesh_refine.pdf}
+        \vspace{1mm}
+        {\scriptsize (b) Low-eigenvalue behavior under mesh refinement}
+    \end{minipage}
+
+    \caption{Spectral effect of mesh refinement for the ball-surface latitude-banding problem.
+    The plots show how the eigenvalue distribution changes as the mesh is refined.
+    Finer meshes increase the matrix dimension and can worsen the spectral properties that control Krylov convergence, for example by increasing the spread between the smallest and largest eigenvalues.
+    Panel (a) highlights the behavior of the large-eigenvalue portion of the spectrum, while panel (b) highlights the low-eigenvalue portion associated with slow PCG convergence and targeted by the deflation basis.}
+    \label{fig:spectral_mesh_refinement}
+
+    \vspace{-5mm}
+\end{figure}
+
+\begin{figure}[t]
+    \centering
+    \includegraphics[width=0.75\linewidth]{assets/spy.pdf}
+    \vspace{1mm}
+
+    \caption{Sparsity pattern of a representative finite-element system matrix.
+    The matrix remains sparse after discretization, which makes Krylov methods and sparse preconditioners attractive.
+    However, sparsity alone does not guarantee fast convergence: under mesh refinement, the spectrum can become more ill-conditioned, motivating a deflation correction for the small-eigenvalue modes.}
+    \label{fig:matrix_sparsity_pattern}
+
+    \vspace{-5mm}
+\end{figure}
+
+\paragraph{Answer.}
+Figure~\ref{fig:spectral_mesh_refinement} shows that mesh refinement changes the spectrum in a way that directly affects Krylov convergence. As the mesh becomes finer, the spectrum of the original operator \(A\) becomes more spread out: the large-eigenvalue portion grows, while the small-eigenvalue portion develops a more pronounced near-zero tail. This increases the effective condition number and makes the linear systems harder for PCG.
+
+Incomplete Cholesky preconditioning substantially compresses the large-eigenvalue portion of the spectrum, which explains why it improves convergence over the unpreconditioned system. However, it does not fully remove the small-eigenvalue outliers; the preconditioned operator still contains very small isolated eigenvalues. These remaining small modes are precisely the components that slow Krylov convergence and motivate the second-level deflation correction.
+
+
+\subsection{SPD and Non-SPD Problem Classes}
+
+\paragraph{Question.}
+Give the canonical example of a time-varying SPD system. Explain what makes extension from SPD to non-SPD difficult. Give examples of time-varying non-SPD systems. Explain what makes extension from SPD to non-SPD difficult.
+
+\paragraph{Answer.}
+Dr. Oleg mentioned that the methodology may be even more useful for symmetric indefinite systems. Extending the current method to this setting would require new benchmarks, a different Krylov solver, and modifications to the deflation-preconditioner implementation.
+
+We would need to decide which subspace should be deflated, how to compute it robustly, and which solver should replace PCG, for example MINRES or another method compatible with symmetric indefinite systems. At this stage, I am not yet aware of the best construction for the deflation subspace in this setting, so this should be treated as future work.
+
+
+\subsection{AMG as an Approximate Inverse and Additional Diagnostics}
+
+\paragraph{Question.}
+Think through the restriction/prolongation interpretation. Explain whether this connection helps couple the method to RandRAND or other related threads. Clarify how using AMG as an approximate inverse in randomized inverse iteration connects to other related threads. Decide whether an additional short explanation is needed to make this connection explicit. For each ablation, add a figure or table showing how matrix properties change. Use this to make the numerical behavior more intuitive, similar in spirit to Tables 4 and 5 of Gittens 1303.1849. Add more numerical linear algebra or randomized NLA metrics beyond capture fraction and maximum projection residual.
+
+\paragraph{Answer.}
+The use of a restriction--prolongation pair is motivated by algebraic multigrid. In the AMG viewpoint, the prolongation space is designed to approximate the algebraically smooth error components, which often correspond to the low-eigenvalue modes of the SPD operator. Therefore, when an AMG V-cycle is used as an approximate inverse, its ability to amplify the smallest-eigenvalue eigenspace depends strongly on whether the prolongation space captures these modes.
+
+\paragraph{Algebraic multigrid preconditioner.}
+Let \(A\in\mathbb{R}^{n\times n}\) be SPD. A two-grid AMG preconditioner is defined by a smoother \(S\approx A^{-1}\), a prolongation operator
+\[
+    P\in\mathbb{R}^{n\times n_c},
+    \qquad n_c<n,
+\]
+and the Galerkin coarse operator
+\[
+    A_c = P^\top A P .
+\]
+In our setting, the smoother can be chosen as an incomplete Cholesky smoother,
+\[
+    S = L^{-\top}L^{-1},
+    \qquad
+    LL^\top \approx A .
+\]
+
+A two-grid V-cycle with one pre-smoothing step, one coarse-grid correction, and one post-smoothing step has error-propagation operator
+\[
+    E_{\mathrm{2g}}
+    =
+    (I-S_{\mathrm{post}}A)
+    \left(
+        I - P(P^\top A P)^{-1}P^\top A
+    \right)
+    (I-S_{\mathrm{pre}}A).
+\]
+The first and third factors correspond to smoothing, while the middle factor is the coarse-grid correction. The smoother damps error components that are easy to reduce locally, whereas the coarse-grid correction targets the low-energy components represented by \(\operatorname{range}(P)\).
+
+If the smallest eigenvectors of \(A\) are well approximated by \(\operatorname{range}(P)\), then repeated AMG applications can amplify these modes effectively in randomized inverse iteration. If the prolongation space misses these modes, the AMG inverse may fail to recover the desired deflation subspace, even if the smoother is effective for high-frequency error.
+
+Theoretically, we do not yet have a complete explanation for why the restriction--prolongation initialization works so well. Empirically, however, it often achieves the lowest maximum projection residual among the tested initializations. One representative example is shown in Figure~\ref{fig:ball_polar_cap_t1_polyfilter}. 
+
+I will add tables and figures describing the matrix property. We had a lot of metrics along the way but haven't decide what is central to show. Not just the property of the linear operator, the property of the inverse operator can also be shown effectively through randomized methods.
+
+\begin{figure}[t]
+    \centering
+    \includegraphics[width=0.75\linewidth]{assets/ball_polar_cap_t1_polyfilter.png}
+    \vspace{1mm}
+
+    \caption{Comparison of randomized subspace constructions for the ball-surface polar-cap problem at \(t=1\). The top two panels show that the restriction--prolongation initialization gives the lowest maximum projection residual at initialization for both the original operator and the symmetrically preconditioned operator. This indicates that it provides the best worst-case initial approximation among the tested subspaces. To check that this improvement is not only due to oversampling, we further sketch the restriction--prolongation space down to dimension \(1000\) using a single Gaussian projection. Even after sketching, it continues to outperform a Gaussian random initialization.}
+    \label{fig:ball_polar_cap_t1_polyfilter}
+
+    \vspace{-5mm}
+\end{figure}
+
+
+
+
+\subsection{Polynomial Filtering, and Ablation Readability}
+
+\paragraph{Question.}
+Evaluate and support the claim that Chebyshev filtering captures the target subspace faster than Richardson-style filtering, especially for the symmetrically preconditioned operator. Make clear whether this is empirically demonstrated, theoretically expected, or both. Make sure ablations are explained so non-PDE / non-numerical readers can follow them.
+
+\paragraph{Answer.} This is theocratically justified behavior. For the Richardson-style polynomial filter, let \(B\) be SPD with eigen-decomposition
+\[
+    B = U\Lambda U^\top,
+    \qquad
+    0 < \lambda_1 \leq \cdots \leq \lambda_k < \lambda_{k+1} \leq \cdots \leq \lambda_n = \lambda_{\max}.
+\]
+The target deflation subspace is the span of the \(k\) smallest eigenvectors,
+\[
+    U_k = [u_1,\ldots,u_k].
+\]
+Given an initial test matrix \(\Omega\), Richardson filtering constructs
+\[
+    Y_m = (I-\omega B)^m \Omega,
+    \qquad
+    Z_m = \operatorname{orth}(Y_m).
+\]
+Using the damping parameter
+\[
+    \omega = \frac{1}{\lambda_{\max}},
+\]
+the scalar filter applied to an eigenmode with eigenvalue \(\lambda\) is
+\[
+    p_m(\lambda)
+    =
+    \left(1-\frac{\lambda}{\lambda_{\max}}\right)^m .
+\]
+Thus, small-eigenvalue modes are preserved, while larger-eigenvalue modes are damped more strongly.
+
+To see the convergence rate, write the initial test matrix in the eigenbasis of \(B\):
+\[
+    \Omega = U_k C_1 + U_\perp C_2 .
+\]
+After filtering,
+\[
+    Y_m
+    =
+    U_k p_m(\Lambda_k)C_1
+    +
+    U_\perp p_m(\Lambda_\perp)C_2 .
+\]
+The relative size of the unwanted component compared with the target component is controlled by
+\[
+    \rho_m
+    =
+    \frac{
+        \max_{i>k} |p_m(\lambda_i)|
+    }{
+        \min_{i\leq k} |p_m(\lambda_i)|
+    }
+    =
+    \left(
+    \frac{
+        1-\lambda_{k+1}/\lambda_{\max}
+    }{
+        1-\lambda_k/\lambda_{\max}
+    }
+    \right)^m .
+\]
+Therefore, the subspace error decays roughly as
+\[
+    \|(I-Z_m Z_m^\top)U_k\|
+    \;\lesssim\;
+    \|C_2 C_1^\dagger\|
+    \left(
+    \frac{
+        1-\lambda_{k+1}/\lambda_{\max}
+    }{
+        1-\lambda_k/\lambda_{\max}
+    }
+    \right)^m .
+\]
+This expression shows that Richardson filtering is faster when there is a clear spectral gap between \(\lambda_k\) and \(\lambda_{k+1}\), and slower when \(\lambda_{\max}\) is large or when the target and non-target eigenvalues are poorly separated.
+
+This also explains why filtering is more effective on the symmetrically preconditioned operator. If preconditioning compresses the spectrum and reduces the effective \(\lambda_{\max}\), then the same polynomial degree \(m\) produces stronger separation between the target small-eigenvalue modes and the unwanted modes. Chebyshev filtering is expected to improve this further because it is designed to suppress an unwanted spectral interval more aggressively than the simple Richardson polynomial. In our current results, the faster capture of the target subspace by Chebyshev filtering is therefore both theoretically expected and empirically observed. Dr. Oleg shared with me a paper by Yousef Saad and collaborators~\cite{li2016thick}, which studies how different polynomial filters can be used to extract selected regions of the eigenspectrum. This suggests a possible way to target the relevant eigenspace more efficiently and potentially reduce the number of filtering iterations required.
+
+
+\subsection{Relationship to Polar Decomposition}
+
+The deflation preconditioner does not care which basis we are using. Polar decomposition can detect rotation of basis, but if the subspace overlap, it will still be fine. 
+
+\end{document}

@@ -1,0 +1,38 @@
+[
+  {
+    "source": "/home/tagore_unix/repos/RandRAND/experiments/plotting/report/generate_figures.py",
+    "copy": "original/randrand_style_reference.py",
+    "sha256": "14efe0387e49d05127d2e2e365f3b22140eb407955bfaab58293e54285f90a82",
+    "bytes": 23783
+  },
+  {
+    "source": "/home/tagore_unix/repos/Preconditioner_Recycle/report/ball_surface/ablation_subspace_capture/results.csv",
+    "copy": "data/results.csv",
+    "sha256": "c61717de1c1f071692fc5f0cd4f320678989152bebbc8754cc416589b31ff9b6",
+    "bytes": 13569
+  },
+  {
+    "source": "/home/tagore_unix/repos/Preconditioner_Recycle/report/ball_surface/ablation_subspace_capture/results.mat",
+    "copy": "data/results.mat",
+    "sha256": "f66002e6fc423ed246eca61994cd9acd7758b33664bd9519d05aeb8ab80c13d2",
+    "bytes": 13696
+  },
+  {
+    "source": "/home/tagore_unix/repos/Preconditioner_Recycle/minsubspace_iteration/test_subspace_capture.m",
+    "copy": "original/test_subspace_capture.m",
+    "sha256": "29be04631b2dcd7f200c6f1549a413ac078a27839d57440a3dc9eccbf90be66c",
+    "bytes": 23645
+  },
+  {
+    "source": "/home/tagore_unix/repos/Preconditioner_Recycle/minsubspace_iteration/subspace_capture.m",
+    "copy": "original/subspace_capture.m",
+    "sha256": "ff04a6935389854c5cd5672c0eb5841b37e5c1767407b0e4061fc58103a3a805",
+    "bytes": 5261
+  },
+  {
+    "source": "/home/tagore_unix/repos/Preconditioner_Recycle/minsubspace_iteration/chebyshev_apply.m",
+    "copy": "original/chebyshev_apply.m",
+    "sha256": "431f192f7d469ab661929f718a06d196c071b4b2c158d56ff79a096ead3a4d7f",
+    "bytes": 2757
+  }
+]

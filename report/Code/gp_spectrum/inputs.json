@@ -1,0 +1,158 @@
+[
+  {
+    "source": "/home/tagore_unix/repos/RandRAND/experiments/plotting/report/generate_figures.py",
+    "copy": "original/randrand_style_reference.py",
+    "sha256": "14efe0387e49d05127d2e2e365f3b22140eb407955bfaab58293e54285f90a82",
+    "bytes": 23783
+  },
+  {
+    "source": "/home/tagore_unix/repos/Recycle_RandRAND/GP_train/ccpp/standardize_data.m",
+    "copy": "original/standardize_data.m",
+    "sha256": "eb55dda2b8177bb47ba84e26a66327683736c2982e2636574906a93321b3824c",
+    "bytes": 1614
+  },
+  {
+    "source": "/home/tagore_unix/repos/Recycle_RandRAND/GP_train/ccpp/extract_spectrum_tails.m",
+    "copy": "original/extract_spectrum_tails.m",
+    "sha256": "41d6787846bf09d04adfe840d87fb2e05deaf404f2e42eef1ac3ef1ce43ce2cc",
+    "bytes": 836
+  },
+  {
+    "source": "/home/tagore_unix/repos/Recycle_RandRAND/GP_train/ccpp/pairwise_sq_dist.m",
+    "copy": "original/pairwise_sq_dist.m",
+    "sha256": "00fd8e04c3e7110b31cfd3b4190bca2230f06f4bb7af3b7d87b02c0874b56649",
+    "bytes": 802
+  },
+  {
+    "source": "/home/tagore_unix/repos/Recycle_RandRAND/GP_train/ccpp/ideal_deflated_spectrum.m",
+    "copy": "original/ideal_deflated_spectrum.m",
+    "sha256": "b46ae35781f20674705c9408ec96da848deae1ff9010260b9162e612bec1d833",
+    "bytes": 1295
+  },
+  {
+    "source": "/home/tagore_unix/repos/Recycle_RandRAND/GP_train/ccpp/run_pcg_sequence.m",
+    "copy": "original/run_pcg_sequence.m",
+    "sha256": "833effad01426dda6fa012aa5c379b3b2ffa58fe61096a0171aa7b55ec249570",
+    "bytes": 4458
+  },
+  {
+    "source": "/home/tagore_unix/repos/Recycle_RandRAND/GP_train/ccpp/estimate_median_lengthscale.m",
+    "copy": "original/estimate_median_lengthscale.m",
+    "sha256": "20707816a96d9f340e60f5dee8202fdeb0380fc663814bc74e84db2b9d4a4d58",
+    "bytes": 1563
+  },
+  {
+    "source": "/home/tagore_unix/repos/Recycle_RandRAND/GP_train/ccpp/run_benchmark.m",
+    "copy": "original/run_benchmark.m",
+    "sha256": "57c969a0be2a25fa785fb7bd75ccdc34baa6235199f49eefb321fa8258ad2686",
+    "bytes": 14272
+  },
+  {
+    "source": "/home/tagore_unix/repos/Recycle_RandRAND/GP_train/ccpp/download_ccpp.m",
+    "copy": "original/download_ccpp.m",
+    "sha256": "c5c4601bad8501ffb87b8603a640a81bcc3d4d2ed304eb35e65c0b84fc1bebce",
+    "bytes": 1770
+  },
+  {
+    "source": "/home/tagore_unix/repos/Recycle_RandRAND/GP_train/ccpp/load_dataset_csv_or_mat.m",
+    "copy": "original/load_dataset_csv_or_mat.m",
+    "sha256": "ca29174f4ef79a1e33b75f0dd367b9c222690ac1a3987aa95bd0d567f3b14571",
+    "bytes": 2802
+  },
+  {
+    "source": "/home/tagore_unix/repos/Recycle_RandRAND/GP_train/ccpp/ard_rbf_cross_kernel.m",
+    "copy": "original/ard_rbf_cross_kernel.m",
+    "sha256": "123ac51a1a2450c531e71e388468b2eaad701f9091c4a4329848c21bd1aaea70",
+    "bytes": 708
+  },
+  {
+    "source": "/home/tagore_unix/repos/Recycle_RandRAND/GP_train/ccpp/plot_kernel_spectrum.m",
+    "copy": "original/plot_kernel_spectrum.m",
+    "sha256": "fc3f7965c06ca780333cd5b443f2cef16af1990a17e72a97a39be1bf3f3363f1",
+    "bytes": 10381
+  },
+  {
+    "source": "/home/tagore_unix/repos/Recycle_RandRAND/GP_train/ccpp/ard_rbf_kernel.m",
+    "copy": "original/ard_rbf_kernel.m",
+    "sha256": "7355df82c02e4fb36ac9a9055ef97f145fd6d26676bc618d2bf321c9374c6088",
+    "bytes": 1751
+  },
+  {
+    "source": "/home/tagore_unix/repos/Recycle_RandRAND/GP_train/ccpp/rbf_kernel_matrix.m",
+    "copy": "original/rbf_kernel_matrix.m",
+    "sha256": "37ec1be9b97105f577757354598f9782caf722ad9508d4e58b760481d70fb486",
+    "bytes": 951
+  },
+  {
+    "source": "/home/tagore_unix/repos/Recycle_RandRAND/GP_train/ccpp/plot_ard_training_spectra.m",
+    "copy": "original/plot_ard_training_spectra.m",
+    "sha256": "b9bc5916d90c5ab667e5a0eb433d789a4c9c212eb79db176cfff69b0e914ce75",
+    "bytes": 13024
+  },
+  {
+    "source": "/home/tagore_unix/repos/Recycle_RandRAND/GP_train/ccpp/run_ard_training_benchmark.m",
+    "copy": "original/run_ard_training_benchmark.m",
+    "sha256": "b9bfe6869c5e63b7bfc185435759fe36a8bcd8124988ffd7789c0f003ac5fc36",
+    "bytes": 24833
+  },
+  {
+    "source": "/home/tagore_unix/repos/Recycle_RandRAND/GP_train/ccpp/plot_pcg_results.m",
+    "copy": "original/plot_pcg_results.m",
+    "sha256": "b40d61b14bf892830c868d7e1170da19ceff6540248fab1a01a1c2ac80f703ab",
+    "bytes": 3168
+  },
+  {
+    "source": "/home/tagore_unix/repos/Recycle_RandRAND/GP_train/ccpp/build_ichol_robust.m",
+    "copy": "original/build_ichol_robust.m",
+    "sha256": "b8e6b7be855dcc08566a2b0908c992bd603c5eeafffb5dffbb9b8cd1ea9dd798",
+    "bytes": 1902
+  },
+  {
+    "source": "/home/tagore_unix/repos/Recycle_RandRAND/GP_train/ccpp/run_kernel_pcg_benchmark.m",
+    "copy": "original/run_kernel_pcg_benchmark.m",
+    "sha256": "1bdc3d99e390d8751ae0e09ca4bffe115b89b14e966a9926c648909d59f6ad13",
+    "bytes": 3980
+  },
+  {
+    "source": "/home/tagore_unix/repos/Recycle_RandRAND/GP_train/ccpp/ard_gp_gradient.m",
+    "copy": "original/ard_gp_gradient.m",
+    "sha256": "d35a04022b8ced39d4669c8071c9a1d8f8d4ea0ae2a1da32875575d3f63af60f",
+    "bytes": 1336
+  },
+  {
+    "source": "/home/tagore_unix/repos/Recycle_RandRAND/GP_train/ccpp/benchmark_ard_training/run_config.json",
+    "copy": "data/run_config.json",
+    "sha256": "c2e6d5f49f50699c37ab95ce7201c62217a4dc257871b727cae77d1710287259",
+    "bytes": 42363
+  },
+  {
+    "source": "/home/tagore_unix/repos/Recycle_RandRAND/GP_train/ccpp/benchmark_ard_training/training_results.csv",
+    "copy": "data/training_results.csv",
+    "sha256": "aa824466cf4fc7e575c43f8ae6bf62c89201ddf09542d87bd120274e65a5bad7",
+    "bytes": 93622
+  },
+  {
+    "source": "/home/tagore_unix/repos/Recycle_RandRAND/GP_train/ccpp/benchmark_ard_training/summary.csv",
+    "copy": "data/summary.csv",
+    "sha256": "f928fbf93370ce162b1589d2bf92a68b506e9798f27a6ab99e80ff669a493659",
+    "bytes": 1880
+  },
+  {
+    "source": "/home/tagore_unix/repos/Recycle_RandRAND/GP_train/ccpp/benchmark_ard_training/spectrum_values.csv",
+    "copy": "data/spectrum_values.csv",
+    "sha256": "4284e0cc96543bd0098a65fdf18f9e98d713c1a198a5213de0a201e1e722e2d2",
+    "bytes": 1927465
+  },
+  {
+    "source": "/home/tagore_unix/repos/Recycle_RandRAND/GP_train/ccpp/benchmark_ard_training/spectrum_summary.csv",
+    "copy": "data/spectrum_summary.csv",
+    "sha256": "ebaeec629a6d9264a14fa86dfd41104cfb6adda190e6e4df5dbf2c0f330843bd",
+    "bytes": 3848
+  },
+  {
+    "source": "/home/tagore_unix/repos/Recycle_RandRAND/GP_train/ccpp/benchmark_ard_training/spectrum_full.mat",
+    "copy": "data/spectrum_full.mat",
+    "sha256": "ef6b0860d24ba81fe95fcbf73f99a79fa1cebdfd7827be2a500db11cc3a801cd",
+    "bytes": 329618
+  }
+]

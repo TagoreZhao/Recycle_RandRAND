@@ -1,0 +1,187 @@
+{
+  "series": [
+    {
+      "operator": "A",
+      "kind": "gaussian",
+      "filter": "power_iz",
+      "degree": [
+        0,
+        1,
+        2,
+        3,
+        5,
+        8,
+        12,
+        16,
+        20,
+        30,
+        50
+      ]
+    },
+    {
+      "operator": "A",
+      "kind": "gaussian",
+      "filter": "chebyshev",
+      "degree": [
+        0,
+        1,
+        2,
+        3,
+        5,
+        8,
+        12,
+        16,
+        20,
+        30,
+        50
+      ]
+    },
+    {
+      "operator": "A",
+      "kind": "sketched_tent_A",
+      "filter": "power_iz",
+      "degree": [
+        0,
+        1,
+        2,
+        3,
+        5,
+        8,
+        12,
+        16,
+        20,
+        30,
+        50
+      ]
+    },
+    {
+      "operator": "A",
+      "kind": "sketched_tent_A",
+      "filter": "chebyshev",
+      "degree": [
+        0,
+        1,
+        2,
+        3,
+        5,
+        8,
+        12,
+        16,
+        20,
+        30,
+        50
+      ]
+    },
+    {
+      "operator": "Tsym",
+      "kind": "gaussian",
+      "filter": "power_iz",
+      "degree": [
+        0,
+        1,
+        2,
+        3,
+        5,
+        8,
+        12,
+        16,
+        20,
+        30,
+        50
+      ]
+    },
+    {
+      "operator": "Tsym",
+      "kind": "gaussian",
+      "filter": "chebyshev",
+      "degree": [
+        0,
+        1,
+        2,
+        3,
+        5,
+        8,
+        12,
+        16,
+        20,
+        30,
+        50
+      ]
+    },
+    {
+      "operator": "Tsym",
+      "kind": "sketched_tent_A",
+      "filter": "power_iz",
+      "degree": [
+        0,
+        1,
+        2,
+        3,
+        5,
+        8,
+        12,
+        16,
+        20,
+        30,
+        50
+      ]
+    },
+    {
+      "operator": "Tsym",
+      "kind": "sketched_tent_A",
+      "filter": "chebyshev",
+      "degree": [
+        0,
+        1,
+        2,
+        3,
+        5,
+        8,
+        12,
+        16,
+        20,
+        30,
+        50
+      ]
+    },
+    {
+      "operator": "Tsym",
+      "kind": "sketched_tent_T",
+      "filter": "power_iz",
+      "degree": [
+        0,
+        1,
+        2,
+        3,
+        5,
+        8,
+        12,
+        16,
+        20,
+        30,
+        50
+      ]
+    },
+    {
+      "operator": "Tsym",
+      "kind": "sketched_tent_T",
+      "filter": "chebyshev",
+      "degree": [
+        0,
+        1,
+        2,
+        3,
+        5,
+        8,
+        12,
+        16,
+        20,
+        30,
+        50
+      ]
+    }
+  ],
+  "retained_degrees": "all recorded; no thinning",
+  "selected_initializers": "Gaussian and sketched prolongators",
+  "full_results_preserved": true
+}

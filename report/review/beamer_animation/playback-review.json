@@ -1,0 +1,52 @@
+{
+  "native_pdf": {
+    "file": "01-uiuc-theme-animated.pdf",
+    "sha256": "20a73f99af3c0d7b7582265ed5077350557ba451c41a64c211ed2da241c8f5bb",
+    "pages": 16,
+    "vector_text_matches_static_pdf": true,
+    "javascript_objects": 8,
+    "animated_slides": [
+      2,
+      5
+    ],
+    "latex_issues": [],
+    "adobe_reader_playback_verified": false
+  },
+  "chrome_browser_deck": {
+    "file": "01-uiuc-theme-browser.html",
+    "sha256": "7a04783f14ccaa9a1e8d3b1fb7855c9c66f8a749a8416215df4cf31e3ef6fca7",
+    "chrome_version": "147.0.7727.15",
+    "offline_file_open_verified": true,
+    "slides_checked": 16,
+    "fullscreen_and_arrow_keys_verified": true,
+    "svg_ids_unique": true,
+    "external_requests": [],
+    "javascript_errors": [],
+    "animations": {
+      "pde_solution": {
+        "actual_chrome_frame_changed": true,
+        "wait_ms": 400,
+        "start_sha256": "bfce16852aa3d476c2f71eb07be223f25d6a80a7186fa4018babd3ddae6d7421",
+        "later_sha256": "ba6864ebf2a1f7b857a860c858834ba645daef968e3249a2231d7eb11d29056c"
+      },
+      "gp_animation": {
+        "actual_chrome_frame_changed": true,
+        "wait_ms": 400,
+        "start_sha256": "e915777c930a2558a05a376ef4628f3fee58de350b73783eafc6bc5cbc2b20d5",
+        "later_sha256": "adb5696f0a8892e94f16191bf39a693040f7435cdad9d0c12f99b614febf5749"
+      },
+      "portfolio_animation": {
+        "actual_chrome_frame_changed": true,
+        "wait_ms": 400,
+        "start_sha256": "70cd6214b3aa16e8367def241b0e725569783cbc0441d56c09baaeb1b7a0cf22",
+        "later_sha256": "9da4e64c7346875cd2b99dfe7ccb3c4eceac7bdf5599677bbab9e061dc34133d"
+      },
+      "latitude_banding": {
+        "actual_chrome_frame_changed": true,
+        "wait_ms": 400,
+        "start_sha256": "a6d22c542f6b1a6494af348622320ffc363a2e4fb4037d74d0206033e28ffb2b",
+        "later_sha256": "3954fb0b0ddf61135186da2f2dc202cd931949dd86ea315e0cbacb62ea6fdd8c"
+      }
+    }
+  }
+}

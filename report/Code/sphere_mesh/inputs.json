@@ -1,0 +1,50 @@
+[
+  {
+    "source": "/home/tagore_unix/repos/RandRAND/experiments/plotting/report/generate_figures.py",
+    "copy": "original/randrand_style_reference.py",
+    "sha256": "14efe0387e49d05127d2e2e365f3b22140eb407955bfaab58293e54285f90a82",
+    "bytes": 23783
+  },
+  {
+    "source": "/home/tagore_unix/repos/Preconditioner_Recycle/report/ball_surface/benchmark_final/run_config.mat",
+    "copy": "data/run_config.mat",
+    "sha256": "56f6ea49b50bf1cc5d9bfd74a4e3d96c5c6701a3f2c7a63178841c749db1e9cf",
+    "bytes": 2951818
+  },
+  {
+    "source": "/home/tagore_unix/repos/Preconditioner_Recycle/report/ball_surface/benchmark_final/run_config.json",
+    "copy": "data/run_config.json",
+    "sha256": "4713d33b634062a5b201256faa18f2bca2aabdea5c069d4e122e8e9f6604cd41",
+    "bytes": 2161
+  },
+  {
+    "source": "/home/tagore_unix/repos/Preconditioner_Recycle/report/ball_surface/define_kappa_list.m",
+    "copy": "original/define_kappa_list.m",
+    "sha256": "3d2c4f6457b26315ac6c235124d4f6230c65d9bede114521c9c8422362be79c0",
+    "bytes": 9937
+  },
+  {
+    "source": "/home/tagore_unix/repos/Preconditioner_Recycle/report/ball_surface/solve_deflate_M_P_surface.m",
+    "copy": "original/solve_deflate_M_P_surface.m",
+    "sha256": "a7e5fe3368783454a651849a0926df7d811b83da4271ba9bb85d84e3b74fa9e1",
+    "bytes": 34424
+  },
+  {
+    "source": "/home/tagore_unix/repos/Preconditioner_Recycle/report/ball_surface/build_sphere_mesh.m",
+    "copy": "original/build_sphere_mesh.m",
+    "sha256": "24e42d2354ece4f5b030ad71db011bd02e9ba14e70824ce4c708c787c1d63a19",
+    "bytes": 1436
+  },
+  {
+    "source": "/home/tagore_unix/repos/Preconditioner_Recycle/report/ball_surface/assemble_fem_struct_surface.m",
+    "copy": "original/assemble_fem_struct_surface.m",
+    "sha256": "2a3a2c0314c0053908bc48d630def18bec88dd8d23ce8d923e63338146eae781",
+    "bytes": 3611
+  },
+  {
+    "source": "/home/tagore_unix/repos/Preconditioner_Recycle/report/ball_surface/make_mesh_paper.m",
+    "copy": "original/make_mesh_paper.m",
+    "sha256": "ae07a8affe6e5167defff5fb8be5b8a700a027bf9c80de61f195235923f3175c",
+    "bytes": 1401
+  }
+]
